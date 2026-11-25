@@ -79,7 +79,7 @@
                 </node>
                 <node id="LevelMapSeries">
                     <attribute id="Level1" type="LSString" value="1d6"/>
-                    <attribute id="Level11" type="LSString" value="7d6"/>
+                    <attribute id="Level11" type="LSString" value="6d6"/>
                     <attribute id="Level3" type="LSString" value="2d6"/>
                     <attribute id="Level5" type="LSString" value="3d6"/>
                     <attribute id="Level7" type="LSString" value="4d6"/>
@@ -156,6 +156,13 @@
                     <attribute id="Name" type="FixedString" value="PsiWarrior"/>
                     <attribute id="PreferredClassUUID" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
                     <attribute id="UUID" type="guid" value="9c626287-4b69-49a8-ac79-bcc0befdd255"/>
+                </node>
+                <node id="LevelMapSeries">
+                    <attribute id="Level10" type="LSString" value="1d8"/>
+                    <attribute id="Level3" type="LSString" value="1d6"/>
+                    <attribute id="Name" type="FixedString" value="GiantsMight"/>
+                    <attribute id="PreferredClassUUID" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
+                    <attribute id="UUID" type="guid" value="216edfed-ef82-4b22-87a8-0e6c56a3b9bd"/>
                 </node>
                 <node id="LevelMapSeries">
                     <attribute id="Level1" type="LSString" value="1d4"/>
@@ -307,6 +314,20 @@
                     <attribute id="Name" type="FixedString" value="FaceOfRage"/>
                     <attribute id="PreferredClassUUID" type="guid" value="d8cadb42-0ff9-4049-afaf-e5d78d06a399"/>
                     <attribute id="UUID" type="guid" value="bc49a5ae-e2de-41f1-9130-8cc6b3141165"/>
+                </node>
+                <node id="LevelMapSeries">
+                    <attribute id="Level10" type="LSString" value="1d10"/>
+                    <attribute id="Level3" type="LSString" value="1d8"/>
+                    <attribute id="Name" type="FixedString" value="SorrowKnight"/>
+                    <attribute id="PreferredClassUUID" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
+                    <attribute id="UUID" type="guid" value="03e0ef7d-1060-4e8c-bd64-4f1e276291b1"/>
+                </node>
+                <node id="LevelMapSeries">
+                    <attribute id="Level10" type="LSString" value="10"/>
+                    <attribute id="Level3" type="LSString" value="5"/>
+                    <attribute id="Name" type="FixedString" value="Samurai"/>
+                    <attribute id="PreferredClassUUID" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
+                    <attribute id="UUID" type="guid" value="94cd2cfd-ee68-4ca8-9c39-2c747239f543"/>
                 </node>
             </children>
         </node>

@@ -488,6 +488,14 @@
         <field name="PassivesOffHand" type="StringTableFieldDefinition" value="WeaponMasteryNick;MAG_TheClover_OffHand_Passive;" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4191ef8e-e70e-4ad7-8f7b-14a97c0256e0" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Dart" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="148dedd8-9b3a-4497-99ec-5f82a03409d2" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2700" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b2be9041-726f-461b-9ae2-fbcd15fbd310" />
@@ -564,7 +572,7 @@
         <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="9b6a4ab2-323b-4030-89ab-030252bb6214" />
         <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
-        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="DealDamage(ProficiencyBonus, Acid);CreateSurface(1.5, 3, Acid);" />
+        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="DealDamage(ProficiencyBonus, Acid,,,0,,true,true);CreateSurface(1.5, 3, Acid);" />
         <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="WeaponMasterySap;MAG_Corrosive_Flail_Passive;" />
       </fields>
     </stat_object>
@@ -938,7 +946,7 @@
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="fddc251b-22d8-4036-a9fb-85fba8635cf0" />
         <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="86e7e503-a225-4b48-819e-2e24de1f904a" />
-        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="DealDamage(ProficiencyBonus, Poison);CreateSurface(1.5, 3, PoisonCloud);" />
+        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="DealDamage(ProficiencyBonus, Poison,,,0,,true,true);CreateSurface(1.5, 3, PoisonCloud);" />
         <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(1);WeaponProperty(Magical)" />
         <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="WeaponMasteryPush;MAG_Poison_Greatclub_Passive;" />
       </fields>
@@ -953,7 +961,7 @@
         <field name="PassivesMainHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="PassivesOffHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
-        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="DealDamage(1d6,Piercing)" />
+        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="DealDamage(1d6,Piercing,,,0,,true,true)" />
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="9b6a4ab2-323b-4030-89ab-030252bb6214" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="7ee0b513-403b-4fe3-a445-b599defa9331" />
         <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(1);WeaponProperty(Magical)" />
@@ -1325,7 +1333,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="37cee654-fa7a-475b-8a6d-97254951444c" />
         <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
         <field name="Damage" type="DiceTableFieldDefinition" value="1d6" />
-        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="1500" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2250" />
         <field name="Projectile" type="StringTableFieldDefinition" value="ff93ba9c-124c-454e-ac8c-436c136bcef2" />
         <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="MartialRangedWeapon" enumeration_type_name="Weapon Group" version="1" />
         <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Ammunition;Loading;Light;Dippable" enumeration_type_name="WeaponFlags" version="1" />
@@ -1511,7 +1519,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="37cee654-fa7a-475b-8a6d-97254951444c" />
         <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
         <field name="Damage" type="DiceTableFieldDefinition" value="1d10" />
-        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="1800" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2700" />
         <field name="Projectile" type="StringTableFieldDefinition" value="ff93ba9c-124c-454e-ac8c-436c136bcef2" />
         <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="MartialRangedWeapon" enumeration_type_name="Weapon Group" version="1" />
         <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Ammunition;Loading;Heavy;Twohanded;Dippable" enumeration_type_name="WeaponFlags" version="1" />
@@ -1741,7 +1749,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="37cee654-fa7a-475b-8a6d-97254951444c" />
         <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
         <field name="Damage" type="DiceTableFieldDefinition" value="1d8" />
-        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="1800" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2700" />
         <field name="Projectile" type="StringTableFieldDefinition" value="ff93ba9c-124c-454e-ac8c-436c136bcef2" />
         <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="SimpleRangedWeapon" enumeration_type_name="Weapon Group" version="1" />
         <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Ammunition;Loading;Twohanded;Dippable" enumeration_type_name="WeaponFlags" version="1" />
@@ -1892,7 +1900,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="f5ad219b-e851-4b09-9787-05cbde47ee6b" />
         <field name="Name" type="NameTableFieldDefinition" value="MOO_WulbrenHammer" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b828576a-9449-4c89-a690-f62c1689fafe" />
-        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="IF(Item()):DealDamage(2d4,Force)" />
+        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="IF(Item()):DealDamage(2d4,Force,,,0,,true,true)" />
         <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="86e7e503-a225-4b48-819e-2e24de1f904a" />
         <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(1);WeaponProperty(Magical)" />
@@ -1923,7 +1931,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="37cee654-fa7a-475b-8a6d-97254951444c" />
         <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
         <field name="Damage" type="DiceTableFieldDefinition" value="1d8" />
-        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="1800" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2700" />
         <field name="Projectile" type="StringTableFieldDefinition" value="ff93ba9c-124c-454e-ac8c-436c136bcef2" />
         <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="MartialRangedWeapon" enumeration_type_name="Weapon Group" version="1" />
         <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Ammunition;Heavy;Twohanded;Dippable" enumeration_type_name="WeaponFlags" version="1" />
@@ -3464,6 +3472,14 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="92c1b5f8-7122-4545-be7b-681d8a52b999" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_HAV_Sylvan_Scimitar" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c55bfec-4b98-4b14-8a5f-3d4f9a10e54e" />
+        <field name="BoostsOnEquipMainHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1fff0722-9577-4759-b7d8-02171f607b26" />
         <field name="Name" type="NameTableFieldDefinition" value="MAG_LC_BurnOnDamage_Scimitar" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b0f83f41-fddd-4a7a-aa3f-fa1d81f1df75" />
@@ -3599,7 +3615,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="37cee654-fa7a-475b-8a6d-97254951444c" />
         <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
         <field name="Damage" type="DiceTableFieldDefinition" value="1d6" />
-        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="1800" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2700" />
         <field name="Projectile" type="StringTableFieldDefinition" value="ff93ba9c-124c-454e-ac8c-436c136bcef2" />
         <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="SimpleRangedWeapon" enumeration_type_name="Weapon Group" version="1" />
         <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Ammunition;Twohanded;Dippable" enumeration_type_name="WeaponFlags" version="1" />
@@ -3871,6 +3887,78 @@
         <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="Shortswords;SimpleWeapons" enumeration_type_name="ProficiencyGroupFlags" version="1" />
         <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="86e7e503-a225-4b48-819e-2e24de1f904a" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2cfb2646-c37a-4a6e-8acd-f5f5c6cb01a5" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_CrimsonLash_D6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7b854117-660e-4f29-8677-2032221bb41e" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="f9c1bcdf-9141-4994-938e-322b0c727b28" />
+        <field name="Damage" type="DiceTableFieldDefinition" value="1d6" />
+        <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);CannotBeDisarmed();HiddenDuringCinematic();" />
+        <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="WEAPON_COATED_WITH_POISON;POISON_BASIC;POISON_SERPENT_VENOM;POISON_WYVERN;POISON_WYVERN_DIPPED;POISON_PURPLE_WORM;DIPPED_FIRE;DIPPED_POISON;DIPPED_WATER" />
+        <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="SimpleMeleeWeapon" enumeration_type_name="Weapon Group" version="1" />
+        <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Finesse;Light;Melee;Reach" enumeration_type_name="WeaponFlags" version="1" />
+        <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="Sickles;SimpleWeapons" enumeration_type_name="ProficiencyGroupFlags" version="1" />
+        <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="250" />
+        <field name="PassivesOffHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0047f9aa-4a85-4395-9c64-218f54679603" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_CrimsonLash_D8" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7b854117-660e-4f29-8677-2032221bb41e" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="fc4000a8-77e6-4a25-a071-bc6ea1645a54" />
+        <field name="Damage" type="DiceTableFieldDefinition" value="1d8" />
+        <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);CannotBeDisarmed();HiddenDuringCinematic();" />
+        <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="WEAPON_COATED_WITH_POISON;POISON_BASIC;POISON_SERPENT_VENOM;POISON_WYVERN;POISON_WYVERN_DIPPED;POISON_PURPLE_WORM;DIPPED_FIRE;DIPPED_POISON;DIPPED_WATER" />
+        <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="SimpleMeleeWeapon" enumeration_type_name="Weapon Group" version="1" />
+        <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Finesse;Light;Melee;Reach" enumeration_type_name="WeaponFlags" version="1" />
+        <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="Sickles;SimpleWeapons" enumeration_type_name="ProficiencyGroupFlags" version="1" />
+        <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="250" />
+        <field name="PassivesOffHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="327f5d63-4ae2-4586-ad4c-0d2bcec20615" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_CrimsonLash_D10" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7b854117-660e-4f29-8677-2032221bb41e" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="72198cd7-0c5e-42ae-81a1-37689481851d" />
+        <field name="Damage" type="DiceTableFieldDefinition" value="1d10" />
+        <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);CannotBeDisarmed();HiddenDuringCinematic();" />
+        <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="WEAPON_COATED_WITH_POISON;POISON_BASIC;POISON_SERPENT_VENOM;POISON_WYVERN;POISON_WYVERN_DIPPED;POISON_PURPLE_WORM;DIPPED_FIRE;DIPPED_POISON;DIPPED_WATER" />
+        <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="SimpleMeleeWeapon" enumeration_type_name="Weapon Group" version="1" />
+        <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Finesse;Light;Melee;Reach" enumeration_type_name="WeaponFlags" version="1" />
+        <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="Sickles;SimpleWeapons" enumeration_type_name="ProficiencyGroupFlags" version="1" />
+        <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="250" />
+        <field name="PassivesOffHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ebf4c4ad-f6ca-46d2-8fd8-7399c3b3395a" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_CrimsonLash_D12" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7b854117-660e-4f29-8677-2032221bb41e" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="5aa62c5f-2447-4b06-b87d-42abd99d9165" />
+        <field name="Damage" type="DiceTableFieldDefinition" value="1d12" />
+        <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);CannotBeDisarmed();HiddenDuringCinematic();" />
+        <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="WEAPON_COATED_WITH_POISON;POISON_BASIC;POISON_SERPENT_VENOM;POISON_WYVERN;POISON_WYVERN_DIPPED;POISON_PURPLE_WORM;DIPPED_FIRE;DIPPED_POISON;DIPPED_WATER" />
+        <field name="Weapon Group" type="EnumerationTableFieldDefinition" value="SimpleMeleeWeapon" enumeration_type_name="Weapon Group" version="1" />
+        <field name="Weapon Properties" type="EnumerationListTableFieldDefinition" value="Finesse;Light;Melee;Reach" enumeration_type_name="WeaponFlags" version="1" />
+        <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="Sickles;SimpleWeapons" enumeration_type_name="ProficiencyGroupFlags" version="1" />
+        <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="250" />
+        <field name="PassivesOffHand" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4163,6 +4251,14 @@
         <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="MAG_MoonSickle_Passive;MAG_ArcaneEnchantment_Lesser_Passive;" />
         <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="525c0011-0c35-4f0a-8c07-c791090095a9" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Sling" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="16b53342-0d76-41a5-8744-e8462c40d205" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="2700" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -4771,6 +4867,18 @@
         <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(2);WeaponProperty(Magical);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0f48fbc8-e6c5-4544-95a9-39534ce27e17" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Pistol_Thunderbuss" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="48089769-d90e-4c45-81a0-aac431566682" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="e9b231ef-7640-4b79-83da-d49806b798c0" />
+        <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Thunder" enumeration_type_name="Damage Type" version="1" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="81764c3c-c7a9-49a7-b145-d31ffd5aebe1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="VeryRare" enumeration_type_name="Rarity" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_UND_MonkAmulet_Ability);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="27fa05ba-144e-4b85-a652-9e08ff9afa77" />
@@ -4784,7 +4892,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="7e762844-5e9e-4653-8006-107b77f5d0f3" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="be9a692a-d41b-4e11-9c15-6b0aabad2462" />
         <field name="Damage" type="DiceTableFieldDefinition" value="2d6" />
-        <field name="PassivesMainHand" type="StringTableFieldDefinition" value="Firearm_MainHand_Musket;" />
+        <field name="PassivesMainHand" type="StringTableFieldDefinition" value="Firearm_MainHand;" />
         <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="HeavyWeapon_Ranged;WeaponMasterySlow;" />
       </fields>
     </stat_object>
@@ -4806,6 +4914,66 @@
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="9b6a4ab2-323b-4030-89ab-030252bb6214" />
         <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
         <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(2);WeaponProperty(Magical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8f44a14a-bb5d-4858-a770-034edb8fffc9" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Musket_LucentDestroyer" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9ce00171-9da5-495e-b7a5-6eb078f94e99" />
+        <field name="Damage Type" type="EnumerationTableFieldDefinition" value="Acid" enumeration_type_name="Damage Type" version="1" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="81764c3c-c7a9-49a7-b145-d31ffd5aebe1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="VeryRare" enumeration_type_name="Rarity" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DEN_DancingLights_Arabella_Locket);UnlockSpell(Zone_MAG_BloodOfLathander_Sunbeam);" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="e52d3a78-f6a3-4591-87f1-2bcc184b167d" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dfad0dfc-e430-4bad-8651-3d2d39e733a8" />
+        <field name="Name" type="NameTableFieldDefinition" value="__BLUNDERBUSS__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cc97eec4-8f4e-4f0c-9b07-7826d825a9df" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Blunderbuss" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="42126588-6320-4cdd-8b14-2b8337099b26" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="1fa8b6be-1b8d-49dc-9919-cb39e538b5ba" />
+        <field name="Damage" type="DiceTableFieldDefinition" value="1d12" />
+        <field name="WeaponRange" type="IntegerTableFieldDefinition" value="1800" />
+        <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="HeavyWeapon_Ranged;WeaponMasteryPush;Scatter;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3b4f4c07-3150-44e0-a011-ab422ca9ea3a" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Blunderbuss_1" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cc97eec4-8f4e-4f0c-9b07-7826d825a9df" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="86e7e503-a225-4b48-819e-2e24de1f904a" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Uncommon" enumeration_type_name="Rarity" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(1);WeaponProperty(Magical)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9a9b5566-d7d8-4940-9834-41be09adca7f" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Blunderbuss_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cc97eec4-8f4e-4f0c-9b07-7826d825a9df" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="9b6a4ab2-323b-4030-89ab-030252bb6214" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(2);WeaponProperty(Magical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5686c662-8931-41a0-9e58-20a120f65f5b" />
+        <field name="Name" type="NameTableFieldDefinition" value="WPN_Blunderbuss_GiantSlayer" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3b4f4c07-3150-44e0-a011-ab422ca9ea3a" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="b5a5df52-cc0e-4f8f-b961-86bb4dabca40" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="81764c3c-c7a9-49a7-b145-d31ffd5aebe1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="VeryRare" enumeration_type_name="Rarity" version="1" />
+        <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="HeavyWeapon_Ranged;WeaponMasteryPush;Scatter;Blunderbuss_GiantSlayer_Passive;" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -4887,7 +5055,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;HolyAvenger:1" />
         <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="d24c441f-7ebe-4229-8522-cf34c257ff20" />
         <field name="Rarity" type="EnumerationTableFieldDefinition" value="Legendary" enumeration_type_name="Rarity" version="1" />
-        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="IF(Tagged('FIEND') or Tagged('UNDEAD')):DealDamage(1d10,Radiant);" />
+        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="IF(Tagged('FIEND') or Tagged('UNDEAD')):DealDamage(1d10,Radiant,,,0,,true,true);" />
         <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="WeaponMasterySap;MAG_HolyAvenger_Passive;" />
         <field name="StatusOnEquip" type="StringTableFieldDefinition" value="HOLY_AVENGER_AURA;" />
       </fields>

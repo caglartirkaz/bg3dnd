@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D&amp;D 5.5e All-in-One BEYOND · Species</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#15110d">
+<script src="pwa.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-037T9M5JG6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-037T9M5JG6');
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1 data-i18n="title">Species</h1>
+    <span class="sub" data-i18n="subtitle">D&amp;D 5.5e All-in-One BEYOND · Baldur's Gate 3 mod</span>
+  </div>
+  <div class="top-actions">
+    <nav class="pages">
+      <a class="link" href="./" data-i18n="nav_home">Home</a>
+      <a class="link" href="backgrounds.html" data-i18n="nav_backgrounds">Backgrounds</a>
+      <a class="link" href="builder.html" data-i18n="nav_builder">Build Simulator</a>
+      <a class="link" href="classes.html" data-i18n="nav_classes">Classes</a>
+      <a class="link" href="feats.html" data-i18n="nav_feats">Feats</a>
+      <a class="link" href="fighting-styles.html" data-i18n="nav_fighting">Fighting Styles</a>
+      <a class="link" href="rules.html" data-i18n="nav_rules">Rules</a>
+      <a class="link current" aria-current="page" href="species.html" data-i18n="nav_species">Species</a>
+      <a class="link" href="spells.html" data-i18n="nav_spells">Spells</a>
+      <a class="link" href="weapon-mastery.html" data-i18n="nav_mastery">Weapon Mastery</a>
+      <a class="link" href="weapons.html" data-i18n="nav_weapons">Weapons</a>
+    </nav>
+    <a class="link support-nav" href="https://github.com/Yoonmoonsik/bg3dnd/discussions" target="_blank" rel="noopener" data-support-lang="en">Contact</a>
+    <a class="link support-nav" href="https://github.com/Yoonmoonsik/bg3dnd/discussions" target="_blank" rel="noopener" data-support-lang="ko">문의하기</a>
+    <a class="link support-nav" data-support-lang="en" href="https://ko-fi.com/yoonmoonsik" target="_blank" rel="noopener">Support</a>
+    <a class="link support-nav" data-support-lang="ko" href="https://toon.at/donate/yoonmoonsick" target="_blank" rel="noopener">후원</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3book/" data-support-lang="en">BG3 Book Library</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3book/" data-support-lang="ko">BG3 책 열람실</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3quest/" data-support-lang="en">BG3 Quest Journal</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3quest/" data-support-lang="ko">BG3 퀘스트 일지</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ko">한국어</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="search">
+    <input id="q" type="search" autocomplete="off" data-i18n-placeholder="search">
+    <button type="button" id="toggle-filters" class="ghost" aria-expanded="true" data-i18n="filters">Filters</button>
+    <button type="button" id="reset" class="ghost" data-i18n="reset">Reset</button>
+  </section>
+
+  <section id="filters" class="filters"></section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <div class="table-wrap">
+    <table id="species">
+      <thead>
+        <tr>
+          <th data-sort="name" data-i18n="col_name">Name</th>
+          <th class="hide-sm" data-i18n="col_parent">Parent Species</th>
+          <th data-i18n="col_speed">Speed</th>
+          <th class="hide-sm" data-i18n="col_darkvision">Darkvision</th>
+          <th class="hide-md" data-i18n="col_spells">Spells</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="empty" id="empty" hidden data-i18n="empty">No species match these filters.</p>
+</main>
+
+<footer>
+  <span data-i18n="footer">Generated from the mod's game data.</span>
+  <span id="generated"></span>
+</footer>
+
+<script src="species.js"></script>
+</body>
+</html>

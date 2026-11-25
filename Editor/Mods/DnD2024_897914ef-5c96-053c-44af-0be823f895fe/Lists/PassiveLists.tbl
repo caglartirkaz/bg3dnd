@@ -26,7 +26,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="eb5672b5-ee56-4aed-a7aa-208f3092c432" />
         <field name="Name" type="NameTableFieldDefinition" value="PrimalOrderList" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Cleric_PrimalOrder_Warden,Cleric_PrimalOrder_Magician_1,Cleric_PrimalOrder_Magician_2,Cleric_PrimalOrder_Magician_10,Cleric_PrimalOrder_Magician_3,Cleric_PrimalOrder_Magician_4,Cleric_PrimalOrder_Magician_5,Cleric_PrimalOrder_Magician_6,Cleric_PrimalOrder_Magician_7,Cleric_PrimalOrder_Magician_8,Cleric_PrimalOrder_Magician_9," />
+        <field name="Passives" type="StringTableFieldDefinition" value="Cleric_PrimalOrder_Warden,Cleric_PrimalOrder_Magician_11,Cleric_PrimalOrder_Magician_1,Cleric_PrimalOrder_Magician_2,Cleric_PrimalOrder_Magician_10,Cleric_PrimalOrder_Magician_3,Cleric_PrimalOrder_Magician_4,Cleric_PrimalOrder_Magician_5,Cleric_PrimalOrder_Magician_6,Cleric_PrimalOrder_Magician_7,Cleric_PrimalOrder_Magician_8,Cleric_PrimalOrder_Magician_9," />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -286,21 +286,21 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8738b757-88a6-424b-bec4-7807c7af8f70" />
         <field name="Name" type="NameTableFieldDefinition" value="Elf Keen Sense List" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Insight,Perception,Survival " />
+        <field name="Passives" type="StringTableFieldDefinition" value="Insight,Perception,Survival" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="e9c5cb8f-1dc5-4118-be31-ff2ce2569917" />
         <field name="Name" type="NameTableFieldDefinition" value="All Skill List" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Acrobatics, AnimalHandling, Arcana, Athletics, Deception, History, Insight, Intimidation, Investigation, Medicine, Nature, Perception, Performance, Persuasion, Religion, SleightOfHand, Stealth, Survival" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Acrobatics,AnimalHandling,Arcana,Athletics,Deception,History,Insight,Intimidation,Investigation,Medicine,Nature,Perception,Performance,Persuasion,Religion,SleightOfHand,Stealth,Survival" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="4f027368-7aa6-4a3a-a1ce-d5195ba2ba27" />
         <field name="Name" type="NameTableFieldDefinition" value="Barbarlian Skill List" />
-        <field name="Passives" type="StringTableFieldDefinition" value="AnimalHandling, Athletics, Intimidation, Nature, Perception, Survival, NoSkillProficiency" />
+        <field name="Passives" type="StringTableFieldDefinition" value="AnimalHandling,Athletics,Intimidation,Nature,Perception,Survival,Barbarian_3_PrimalKnowledge_NoSelection" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -342,35 +342,42 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="04324705-5bef-4df1-95aa-9a1d75103339" />
         <field name="Name" type="NameTableFieldDefinition" value="Fey Touched Feat" />
-        <field name="Passives" type="StringTableFieldDefinition" value="FeyTouched_AnimalFriendship,FeyTouched_Bane,FeyTouched_Bless,FeyTouched_CharmPerson,FeyTouched_Command,FeyTouched_CompelledDuel,FeyTouched_DissonantWhispers,FeyTouched_Heroism,FeyTouched_Hex,FeyTouched_HideousLaughter,FeyTouched_HuntersMark,FeyTouched_Sleep,FeyTouched_SpeakWithAnimals" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FeyTouched_AnimalFriendship,FeyTouched_Bane,FeyTouched_Bless,FeyTouched_CharmPerson,FeyTouched_Command,FeyTouched_CompelledDuel,FeyTouched_DissonantWhispers,FeyTouched_Heroism,FeyTouched_Hex,FeyTouched_HideousLaughter,FeyTouched_HuntersMark,FeyTouched_Sleep,FeyTouched_Somnolence,FeyTouched_SpeakWithAnimals" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="ea067b3a-46cc-4f74-9b84-3a2fd2aa5945" />
         <field name="Name" type="NameTableFieldDefinition" value="Shadow Touched Feat" />
-        <field name="Passives" type="StringTableFieldDefinition" value="ShadowTouched_CloakOfShadow,ShadowTouched_ColorSpray,ShadowTouched_DisguiseSelf,ShadowTouched_FalseLife,ShadowTouched_HungeringBlade,ShadowTouched_InflictWounds,ShadowTouched_RayOfSickness,ShadowTouched_WrathfulSmite" />
+        <field name="Passives" type="StringTableFieldDefinition" value="ShadowTouched_CloakOfShadow,ShadowTouched_ColorSpray,ShadowTouched_DisguiseSelf,ShadowTouched_FalseLife,ShadowTouched_HungeringBlade,ShadowTouched_InflictWounds,ShadowTouched_RayOfSickness,ShadowTouched_ShroudBlood,ShadowTouched_WrathfulSmite" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="73167547-b5ef-49ee-9273-eecc73f130ae" />
+        <field name="Name" type="NameTableFieldDefinition" value="Spell Resistant Feat" />
+        <field name="Passives" type="StringTableFieldDefinition" value="ResistancePassive_Necrotic,ResistancePassive_Psychic,ResistancePassive_Radiant,ResistancePassive_Thunder" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="af60a937-0ecf-4038-9dfa-14e08b9ea75b" />
         <field name="Name" type="NameTableFieldDefinition" value="Magic Initiate Cleric Spell" />
-        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Cleric_Bane,MagicInitiate_Cleric_Bless,MagicInitiate_Cleric_Command,MagicInitiate_Cleric_CreateDestroyWater,MagicInitiate_Cleric_CureWounds,MagicInitiate_Cleric_GuidingBolt,MagicInitiate_Cleric_HealingWord,MagicInitiate_Cleric_InflictWounds,MagicInitiate_Cleric_ProtectionFromEvilAndGood,MagicInitiate_Cleric_Sanctuary,MagicInitiate_Cleric_ShieldOfFaith,MagicInitiate_Cleric_Wardaway" />
+        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Cleric_Bane,MagicInitiate_Cleric_Bless,MagicInitiate_Cleric_BloodbaneRune,MagicInitiate_Cleric_BoilBlood,MagicInitiate_Cleric_Command,MagicInitiate_Cleric_CreateDestroyWater,MagicInitiate_Cleric_CureWounds,MagicInitiate_Cleric_GuidingBolt,MagicInitiate_Cleric_HealingWord,MagicInitiate_Cleric_InflictWounds,MagicInitiate_Cleric_ProtectionFromEvilAndGood,MagicInitiate_Cleric_Sanctuary,MagicInitiate_Cleric_ShieldOfFaith,MagicInitiate_Cleric_Wardaway" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6d10deb2-c54f-452c-aa96-4f2e2c9b3991" />
         <field name="Name" type="NameTableFieldDefinition" value="Magic Initiate Druid Spell" />
-        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Druid_AbsorbElements,MagicInitiate_Druid_AnimalFriendship,MagicInitiate_Druid_CharmPerson,MagicInitiate_Druid_CreateDestroyWater,MagicInitiate_Druid_CureWounds,MagicInitiate_Druid_EarthTremor,MagicInitiate_Druid_Jump,MagicInitiate_Druid_Entangle,MagicInitiate_Druid_FaerieFire,MagicInitiate_Druid_FogCloud,MagicInitiate_Druid_Goodberry,MagicInitiate_Druid_HealingWord,MagicInitiate_Druid_IceKnife,MagicInitiate_Druid_Longstrider,MagicInitiate_Druid_ProtectionFromEvilAndGood,MagicInitiate_Druid_SpeakWithAnimals,MagicInitiate_Druid_ThornArmor,MagicInitiate_Druid_Thunderwave" />
+        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Druid_AbsorbElements,MagicInitiate_Druid_AnimalFriendship,MagicInitiate_Druid_BloodRush,MagicInitiate_Druid_BoilBlood,MagicInitiate_Druid_CharmPerson,MagicInitiate_Druid_Consumption,MagicInitiate_Druid_CreateDestroyWater,MagicInitiate_Druid_CureWounds,MagicInitiate_Druid_EarthTremor,MagicInitiate_Druid_Jump,MagicInitiate_Druid_Entangle,MagicInitiate_Druid_FaerieFire,MagicInitiate_Druid_FogCloud,MagicInitiate_Druid_Goodberry,MagicInitiate_Druid_HealingWord,MagicInitiate_Druid_IceKnife,MagicInitiate_Druid_Longstrider,MagicInitiate_Druid_ProtectionFromEvilAndGood,MagicInitiate_Druid_ShroudBlood,MagicInitiate_Druid_SpeakWithAnimals,MagicInitiate_Druid_ThornArmor,MagicInitiate_Druid_Thunderwave" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="9d8e6ce0-f51a-47c4-abc4-af7dec3303dd" />
         <field name="Name" type="NameTableFieldDefinition" value="Magic Initiate Wizard Spell" />
-        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Wizard_AbsorbElements,MagicInitiate_Wizard_BodyWarpingOfGorgoroth,MagicInitiate_Wizard_BurningHands,MagicInitiate_Wizard_Catapult,MagicInitiate_Wizard_CharmPerson,MagicInitiate_Wizard_ChromaticOrb,MagicInitiate_Wizard_CloakOfShadow,MagicInitiate_Wizard_ColorSpray,MagicInitiate_Wizard_DisguiseSelf,MagicInitiate_Wizard_EarthTremor,MagicInitiate_Wizard_Jump,MagicInitiate_Wizard_ExpeditiousRetreat,MagicInitiate_Wizard_FalseLife,MagicInitiate_Wizard_FeatherFall,MagicInitiate_Wizard_FindFamiliar,MagicInitiate_Wizard_FogCloud,MagicInitiate_Wizard_Grease,MagicInitiate_Wizard_HellsLash,MagicInitiate_Wizard_IceKnife,MagicInitiate_Wizard_Longstrider,MagicInitiate_Wizard_MageArmor,MagicInitiate_Wizard_MagicMissile,MagicInitiate_Wizard_ProtectionFromEvilAndGood,MagicInitiate_Wizard_RayOfSickness,MagicInitiate_Wizard_Shield,MagicInitiate_Wizard_Sleep,MagicInitiate_Wizard_SpellfireFlare,MagicInitiate_Wizard_HideousLaughter,MagicInitiate_Wizard_Thunderwave,MagicInitiate_Wizard_TideOfDarkness,MagicInitiate_Wizard_UmbralTendril,MagicInitiate_Wizard_Wardaway,MagicInitiate_Wizard_WitchBolt" />
+        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Wizard_AbsorbElements,MagicInitiate_Wizard_BodyWarpingOfGorgoroth,MagicInitiate_Wizard_BurningHands,MagicInitiate_Wizard_Catapult,MagicInitiate_Wizard_CharmPerson,MagicInitiate_Wizard_ChromaticOrb,MagicInitiate_Wizard_CloakOfShadow,MagicInitiate_Wizard_ColorSpray,MagicInitiate_Wizard_Consumption,MagicInitiate_Wizard_CrimsonLash,MagicInitiate_Wizard_DisguiseSelf,MagicInitiate_Wizard_EarthTremor,MagicInitiate_Wizard_Jump,MagicInitiate_Wizard_ExpeditiousRetreat,MagicInitiate_Wizard_FalseLife,MagicInitiate_Wizard_FeatherFall,MagicInitiate_Wizard_FindFamiliar,MagicInitiate_Wizard_FogCloud,MagicInitiate_Wizard_FrostNova,MagicInitiate_Wizard_Grease,MagicInitiate_Wizard_HellsLash,MagicInitiate_Wizard_IceKnife,MagicInitiate_Wizard_Longstrider,MagicInitiate_Wizard_MageArmor,MagicInitiate_Wizard_MagicMissile,MagicInitiate_Wizard_ProtectionFromEvilAndGood,MagicInitiate_Wizard_RayOfSickness,MagicInitiate_Wizard_Shield,MagicInitiate_Wizard_ShroudBlood,MagicInitiate_Wizard_Sleep,MagicInitiate_Wizard_SpellfireFlare,MagicInitiate_Wizard_HideousLaughter,MagicInitiate_Wizard_Thunderwave,MagicInitiate_Wizard_TideOfDarkness,MagicInitiate_Wizard_UmbralTendril,MagicInitiate_Wizard_VibratingHumors,MagicInitiate_Wizard_Wardaway,MagicInitiate_Wizard_WitchBolt" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -384,7 +391,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="28657ca3-eab0-44d5-b1ac-1fae260dd486" />
         <field name="Name" type="NameTableFieldDefinition" value="Fractured Mask of Civility List" />
-        <field name="Passives" type="StringTableFieldDefinition" value="Arcana,History,Investigation,Medicine,Nature,Persuasion,Religion" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Arcana,History,Investigation,Medicine,Nature,Persuasion,Religion,Fractured_3_MaskOfCivility_NoSelection" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -399,6 +406,41 @@
         <field name="UUID" type="IdTableFieldDefinition" value="ba723f53-ea12-40aa-ba54-f11698e9a18a" />
         <field name="Name" type="NameTableFieldDefinition" value="Enchanter Enchanting Conversationalist" />
         <field name="Passives" type="StringTableFieldDefinition" value="Deception,Intimidation,Persuasion,NoSkillProficiency_1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5af8047d-ced8-4558-8d38-3b91188f2e70" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneKnight Level 3" />
+        <field name="Passives" type="StringTableFieldDefinition" value="RuneKnight_3_FireRune,RuneKnight_3_CloudRune,RuneKnight_3_FrostRune,RuneKnight_3_StoneRune" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="22922e4f-4e69-4287-a52e-1285d5c04434" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneKnight Level 7" />
+        <field name="Passives" type="StringTableFieldDefinition" value="RuneKnight_3_FireRune,RuneKnight_3_CloudRune,RuneKnight_3_FrostRune,RuneKnight_3_StoneRune,RuneKnight_7_HillRune,RuneKnight_7_StormRune" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ea1680f2-2030-40cb-9d3c-ce0d7a82ed76" />
+        <field name="Name" type="NameTableFieldDefinition" value="Samurai Skill List" />
+        <field name="Passives" type="StringTableFieldDefinition" value="History,Insight,Performance,Persuasion,Samurai_3_BonusProficiency_NoSelection" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8729409e-c60b-4f81-a0a0-a359819e5258" />
+        <field name="Name" type="NameTableFieldDefinition" value="Pride Skill List" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Deception,Intimidation,Performance,Persuasion,Pride_3_TallTales_NoSelection" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e51a2ef5-3663-43f9-8e74-5e28520323f1" />
+        <field name="Name" type="NameTableFieldDefinition" value="Battlemaster Maneuvers" />
+        <field name="Passives" type="StringTableFieldDefinition" value="BattleMaster_Ambush,BattleMaster_BaitAndSwitch,BattleMaster_BattleShout,CommanderStrike_Maneuver,BattleMaster_CommandingPresence,BattleMaster_DemoralizingShout,DisarmingAttack,DistractingStrike,EvasiveFootwork,FeintingAttack,GoadingAttack,BattleMaster_HeroicLeap,BattleMaster_LungingAttack,ManeuveringAttack,MenacingAttack,BattleMaster_MortalStrike,BattleMaster_Parry,PrecisionAttack,PushingAttack,Rally,Riposte,SweepingAttack,BattleMaster_TacticalAssessment,TripAttack,BattleMaster_WardingManeuver" />
       </fields>
     </stat_object>
   </stat_objects>

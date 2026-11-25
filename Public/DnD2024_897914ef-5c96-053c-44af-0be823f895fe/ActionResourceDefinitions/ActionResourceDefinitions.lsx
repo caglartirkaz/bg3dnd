@@ -19,7 +19,7 @@
                     <attribute id="UUID" type="guid" value="f1ad2f26-e5f5-4938-9504-b0a54c2c3489"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h8bfb7f80g721ag09e2gdb7dg65a174f7dcc5" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hccd9a187g5ef0g2ac6g358dg004b907a372c" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="he7cabbf1ge807gac91g4abcgfb35ab2c9647" version="1"/>
                     <attribute id="Name" type="FixedString" value="HitPointDice06"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -27,7 +27,7 @@
                     <attribute id="UUID" type="guid" value="beb90e41-bdda-4a05-966a-d792fb0eb618"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h67791a1age70fg0b79gb82fgb57afe86a787" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hccd9a187g5ef0g2ac6g358dg004b907a372c" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h5ef2c7b9g9a55g39f5g3136gac436a7a1d84" version="1"/>
                     <attribute id="Name" type="FixedString" value="HitPointDice08"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -35,7 +35,7 @@
                     <attribute id="UUID" type="guid" value="aa73a714-2d60-4c9a-be53-029a56c4de69"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h9d8184d6gf0c0ga54fg90cdgd24b60276c11" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hccd9a187g5ef0g2ac6g358dg004b907a372c" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hc0a574f2g927fg6104gda6dg115f48564c90" version="1"/>
                     <attribute id="Name" type="FixedString" value="HitPointDice10"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -56,18 +56,34 @@
                     <attribute id="UUID" type="guid" value="afcc4c04-bf4b-4bb7-832b-d629129ec696"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h188a058cgcea3g60b0g633fg27cdd4e0978e" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h44dbb66dgd470g6c38gca18gf0222f0eedba" version="1"/>
+                    <attribute id="Name" type="FixedString" value="HasteActionPoint"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
+                    <attribute id="UUID" type="guid" value="2034b8d1-ebf6-40c2-a521-fee466a63acd"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6cfafd49g4db7g407ag83e5g60a9a685bef1" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="BloodWisp"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="a8f1bd6a-4852-4380-94df-c804c2c7296c"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="BloodWispTurn"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
+                    <attribute id="UUID" type="guid" value="dc5d7f06-92fd-454b-9ebe-116d1504b5de"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__BARBARIAN__"/>
                     <attribute id="UUID" type="guid" value="dec23621-7b1f-446c-96ce-36c8cae3210f"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="IsHidden" type="bool" value="true"/>
-                    <attribute id="Name" type="FixedString" value="RecklessAttack"/>
-                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
-                    <attribute id="UUID" type="guid" value="81c91b5d-1f84-4f3d-839e-3a02e31ec75e"/>
-                </node>
-                <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h5059c8f8g9435g5e50g19c7g899613e62b54" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h9ae5d499g6937g51d5g2d3eg9854133655cd" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8561dec8g58feg3afcgc909g7b495a11aeec" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="WarriorOfTheGods"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -75,12 +91,34 @@
                     <attribute id="UUID" type="guid" value="20256438-c967-424c-bd65-3d91ea98f229"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="he97e3b0fg6f9cg22aag0fc7gb7945f9ceb17" version="2"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="ConsumeDarkness"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="a7d66caf-12c0-4173-9562-b97f9ff96830"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="MuscleWizardCantrip"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
+                    <attribute id="UUID" type="guid" value="17bddf71-35cd-4b42-bf7a-48f07df35441"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="MuscleWizardShield"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="cc3f28a5-931b-4d4c-a55d-9af87c3696c5"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__BARD__"/>
                     <attribute id="UUID" type="guid" value="e4e4d529-5386-489f-b547-57425041cfe9"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hc939b12eg2ee5g197bgc522ga5abc592a4b0" version="1"/>
-                    <attribute id="Name" type="FixedString" value="LunarVitality"/>
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="Name" type="FixedString" value="LunarVitalityTurn"/>
                     <attribute id="ReplenishType" type="FixedString" value="Turn"/>
                     <attribute id="UUID" type="guid" value="707b34bf-aa14-461c-8a38-19bd0ee9b76e"/>
                 </node>
@@ -89,8 +127,8 @@
                     <attribute id="UUID" type="guid" value="6c281aa0-c218-4137-86d3-adc4baa29248"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h62870381g3b8dgbb2cgfc78gf6ba26bd778f" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h12e63398gc863ged08g09d8g9e2fffc91af3" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hdfa5c2e4ge64ag4e66g8c04gd211d1e1762f" version="3"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2830ddb0g6112g4557gb701gaaa65998837b" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="ChannelDivinity"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -99,7 +137,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h6c1ab5a0g8a40g1755g2eacg01f53db2903f" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h772e3772g49fdg8cf4g0f02g893153584b30" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1ae0fb50ge66ag446cg93aegca2fafe166e1" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="WardingFlare"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -107,8 +145,8 @@
                     <attribute id="UUID" type="guid" value="556776f2-e8ef-44e4-8f9d-12098c0da6f5"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="ha96c97feg6fd1gc562g799fgde13a4800459" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h7ea2f219gec23g1a96ga5efgce5d1bc88951" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h1839885agdd92g42a6gac45gf96f9ea0eda0" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8cc0935fg68b5g47f8ga3b5gca464609021c" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="WarPriestActionPoint"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
@@ -116,7 +154,7 @@
                     <attribute id="UUID" type="guid" value="30cca4c5-a808-4c96-bd1c-f57bbb92dc1d"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h9ce455eag578bgd8baged3cg2295ac52dd7b" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf2358cb4g9ac5g070fg4962g945473af7540" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="PlanarReach"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -124,7 +162,7 @@
                     <attribute id="UUID" type="guid" value="9a8fa384-30b8-4c08-a731-6fa41ed7dac9"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h35cd62dfga45eg5034g1f95gaecba58e13b1" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h28e871c2gfcbag2b14g8a07g144683a3a46e" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="VisionsOfAnnihilation"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -132,7 +170,7 @@
                     <attribute id="UUID" type="guid" value="3681bdb6-affb-4c73-88e8-5aa904fb1b48"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h75e81993g498fgad1ag49c0g16b6f5c596f1" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h345ec71fg8b14gc4a2ge4f4g2ae275d3a891" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="SentinelAtDeathsDoor"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -140,7 +178,7 @@
                     <attribute id="UUID" type="guid" value="c0fda9c8-a148-4863-b1ad-04f20f83441f"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h7eca827eg60a1g2e15ga615g5750ad9f5621" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc2dd73deg615cg8bd1g4aeagcf05e9e5d0ff" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="FadeToBlack"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -156,7 +194,7 @@
                     <attribute id="UUID" type="guid" value="64337b25-b5fa-4422-b146-c8e66d5e1e76"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h4b5feaf6g9b01g5ee4gd966g55a524693904" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h917c7e4ag19b5g9911g778dgac0c75a9bba9" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="ChromaticAffinity"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -174,8 +212,8 @@
                     <attribute id="UUID" type="guid" value="1a855711-a234-412c-b00d-9d2e8d239ba4"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h0e2c2a49gb8a7g78d8gf687gb0cdc6987be7" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hb670c3bdg0b18g5834g24e2gce9406adf925" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="ha585d015g08f6g4c58ga0cdg5770377eb7e8" version="2"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h45705dcag8d68g4422gbc7bg84c727aaf1b7" version="3"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="WildShape"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -192,14 +230,14 @@
                     <attribute id="UUID" type="guid" value="0d0197f0-2602-4811-ab78-583ea21362b5"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h2871d8a1gc38dg55beg842agaf4d3298bdd3" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8ae6911fg454ag4837gb124g3854cf3dde9a" version="1"/>
                     <attribute id="Name" type="FixedString" value="Balm"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="378af9c4-9b0d-44e4-a789-29f1673d22f3"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h90bafc33g2849g9ffbg6757g0471be69d9b7" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h447397a3g875fgc842g106dg4b2c03ef1b5b" version="1"/>
                     <attribute id="Name" type="FixedString" value="HiddenPaths"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -219,7 +257,7 @@
                     <attribute id="UUID" type="guid" value="54ae28f0-10f2-44dd-9a59-904dc7b0a495"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h40d89fa7ga96bgd2a5g9917g93f8ac20286b" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hee930e39g569egbf9bgf8d4gce1dcff3b5cd" version="1"/>
                     <attribute id="IsHidden" type="bool" value="true"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="HeroicWarrior"/>
@@ -227,7 +265,7 @@
                     <attribute id="UUID" type="guid" value="d0c61397-2468-474a-ad28-de2dec6f7a72"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h50cf5378ga381gc18fg0f16g6bba3d2edf30" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h00d90ea3g3a77g156ege571g7795f88dc0b3" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="PsiWarrior"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -242,11 +280,53 @@
                     <attribute id="UUID" type="guid" value="07ac3923-0845-4050-956f-e04976a5db8a"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h59e2bd3dg4c8fgb3e9g4be1g17c0354f71d2" version="1"/>
-                    <attribute id="Name" type="FixedString" value="Rune"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha4dc5a17g4a69gb755g889cg187ead2dfb7f" version="1"/>
+                    <attribute id="Name" type="FixedString" value="GiantsMight"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="34d749af-e793-4ad2-ba4f-6b35ec43148a"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="hee38303dg6245g8ae7gacaegab26a9db9d7e" version="1"/>
+                    <attribute id="Name" type="FixedString" value="RuneKnight_Cloud"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
-                    <attribute id="UUID" type="guid" value="1fa11c9b-ab06-41ab-b404-92cb4dc27830"/>
+                    <attribute id="UUID" type="guid" value="d29701f6-6a9e-4b36-8e6c-4e6aef15ec75"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h06dee418g7023gcae2g1dd4g7246a7a21faf" version="1"/>
+                    <attribute id="Name" type="FixedString" value="RuneKnight_Fire"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="e6291d03-72bc-4665-a2f1-b8f37af77a9c"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h99fb6d15gdad4gf9ebgb1f5gfc423b34bdf4" version="1"/>
+                    <attribute id="Name" type="FixedString" value="RuneKnight_Frost"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="3611c325-0de4-4e85-af1b-a02d821080eb"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf38075b4gdadag2724gb8e9g2335567b5d4b" version="1"/>
+                    <attribute id="Name" type="FixedString" value="RuneKnight_Stone"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="2cafc299-9313-440d-bbe5-2087ec3e2627"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8dba15a1g192ege646ge38fg51559f39db73" version="1"/>
+                    <attribute id="Name" type="FixedString" value="RuneKnight_Hill"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="74ac04a1-6b39-46b1-87b0-6964d602721c"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3d68e61ag18degff1egcb3cg93abd525a72f" version="1"/>
+                    <attribute id="Name" type="FixedString" value="RuneKnight_Storm"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="2b25b072-a711-4a72-a50a-38904a25abb2"/>
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="DisplayName" type="TranslatedString" handle="hffe0a439g2edag0f4bg85dbg933db0b1a8b0" version="1"/>
@@ -260,7 +340,7 @@
                     <attribute id="UUID" type="guid" value="2f37e5b9-2eb8-422d-bc17-4735ba56768a"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hbe92a07bg1800gd2e8g079fg1e0f39ce73ce" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h74568d66g69ffg454bga0e4gfee4722858d9" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="WholenessOfBody"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -291,6 +371,17 @@
                     <attribute id="UUID" type="guid" value="de9419a9-8064-48fc-bd0c-2cae48564cde"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="Name" type="FixedString" value="__PALADIN__"/>
+                    <attribute id="UUID" type="guid" value="d5fe4538-fb43-49d5-b706-497276388786"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="PaladinsSmite"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="dfe9276d-3045-4028-8fd8-6607db896aed"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__RANGER__"/>
                     <attribute id="UUID" type="guid" value="4c3ed561-7036-4a6b-aa01-1e1c2174f186"/>
                 </node>
@@ -305,7 +396,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h304ba6eegcc14g44c6g7640g0b3b0cf81a62" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h3229a845gf19dg1318g1141gf2138b76791c" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h18c4df3eg4eabg12a1gbab7g044c7be445a5" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="Tireless"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -329,7 +420,7 @@
                     <attribute id="UUID" type="guid" value="419e917a-f8d6-4696-90eb-deac95b8ee12"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hca8dab54g1bbegcd4bg350agf4c1e9eb7523" version="2"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3b2b5d8agc531g4cb9g98b4g63c0e56320a9" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="MistyStep"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -337,7 +428,7 @@
                     <attribute id="UUID" type="guid" value="e73a6a89-0730-40fd-80b7-43059406383a"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h2dc72da7geb6fg6757g65b9g28c64f77f068" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd373a822gfb21g38dfge5a8g77c001185e3a" version="2"/>
                     <attribute id="Name" type="FixedString" value="ChillingRetribution"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -345,7 +436,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h72243c73g089cge11bg923dgf4b6e05bcaf5" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h4bde7d56g0a2fg316bgdb44gef6cda0de1b1" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5feecb41gdbe1gef09gb9dbg3d32f331a0f6" version="1"/>
                     <attribute id="Name" type="FixedString" value="RangersCompanion"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -364,7 +455,7 @@
                     <attribute id="UUID" type="guid" value="37d21767-84b4-4805-844b-0b52764c5617"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="ha452dc39g9152gfd66g823bg912ea1d1d763" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2079af54g4157g4073g9d29g852270793d60" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="Bloodthirst"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -381,19 +472,27 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h7cc9c7a3g7fbcga1fbg2066g70dad117ebee" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h926cffe9g58dage0bfge255g5763afb48ab1" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5afda7bdg9878g4dbcgbc7bg34808bf52d36" version="2"/>
                     <attribute id="Name" type="FixedString" value="Web_ArachnoidStalker"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="7f987cdb-844d-46af-b521-142b6e03f477"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="hdabc148bg5d98g401fg8800g10a80074789e" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="StealBlood"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="77fd4b90-31ed-4ada-95ff-2ba739aab878"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__SORCERER__"/>
                     <attribute id="UUID" type="guid" value="157308a0-6698-4cdc-a65b-7326f8e0cce6"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h8b175862g0d58g482ag2d06g7b4654769d66" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hf7441cebg5087gb813g35d8g6732e3fae8e6" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hc3cb9a24g2714g46f1gb026g3cf7426738b5" version="2"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb4557cd6g4b5bg494fgbaeag88df26416060" version="3"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="SorceryPoint"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -402,7 +501,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h5c2324bag11d4g3d36g7a4eg5a90c1b041a2" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h59e594d8g8dd2ga3b4gd22fgc151ebfb31cd" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h82f19e57gbf88g3a8bg03e7g5886ec5f6ac0" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="InnateSorcery"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -410,7 +509,7 @@
                     <attribute id="UUID" type="guid" value="00a07211-42df-43a6-b6e3-de597b6f18c1"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hdcacc812gc374g969dg7744ge4d90251ef2c" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfd40eb1dg31b8ge687g72f6g0d0e8189a3d0" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="RestoreBalance"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -418,8 +517,8 @@
                     <attribute id="UUID" type="guid" value="2aee1bed-8a99-4cdb-abcf-873257f0c2ab"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h552c9325gee4bg961cg2d50g7acb0983f1ce" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h244e3990gdb04g5925g28c5g71c83b2f29f9" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h054d7417g8e5dg4e3ag83fdga6d9e2de4bab" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h907d7df1gad07g417agaa01gee71c256fa1c" version="1"/>
                     <attribute id="MaxValue" type="uint32" value="1"/>
                     <attribute id="Name" type="FixedString" value="TidesOfChaos"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -427,7 +526,7 @@
                     <attribute id="UUID" type="guid" value="733e3365-082c-4a0a-8df9-98273c23186e"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h2ceb783bg27f3gbe5bg3040gf2bed484fd0e" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc42ce789g281bg29d8gca00g60263a259a8c" version="2"/>
                     <attribute id="MaxValue" type="uint32" value="1"/>
                     <attribute id="Name" type="FixedString" value="FavoredByTheGods"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
@@ -452,7 +551,7 @@
                     <attribute id="UUID" type="guid" value="cf7ca2a2-f48a-4b5a-8543-170af838e96c"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h58ef9ee0gc980ga2beg9382g25dbf67b4b32" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf6fabff6g83a2gbd76gb861g272a6aa3b80c" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="HealingLight"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -469,7 +568,7 @@
                     <attribute id="UUID" type="guid" value="0586b529-3634-48e9-9d43-bac8e8d0cddf"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h16aa8ef8g9057g8804g10e3g6c754af3589d" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hf03aeb95g5dbbg3147g324cg388502cbfe2e" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h338cdd4dg57cdg382agd382g6e2930e3713f" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="ArmorOfHexes"/>
@@ -479,7 +578,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h6c5d2c6egd7c2gfb23g896eg360dd2c50b66" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h8b958c8ag5476g5bd5g1951gae850853f115" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h88ac333cg0390g4061gb418gf4d65dd1fa6d" version="2"/>
                     <attribute id="Name" type="FixedString" value="DarkOnesOwnLuck"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -487,7 +586,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h790e3622gdcc2g6592g9c95g8de8f0b70afa" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hb37581e4g1f18gd1e2g5637g4da5058b4ddc" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h0451ea4dg8653g4068g9484gd06df6ef2e54" version="2"/>
                     <attribute id="Name" type="FixedString" value="FormOfDread"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -498,8 +597,8 @@
                     <attribute id="UUID" type="guid" value="9a228eec-4a93-44f1-a1aa-0b16add44608"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h9ecd6711g2397g780fgf43bg3fef96b7272b" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hb93f37d6g6f2dga4d4ga8a2g7f92495d2388" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h2a374b86g81f6g7146ga72ag43246ef53813" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb2f999b5g584fg44d2g9751g5bb661be55d9" version="3"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="ArcaneWard"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -517,7 +616,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="he44f5a5ag8903g58a8g0e1cg2ea347073734" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h41be3339gff95gfe41g8417g1c4c7af89f07" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb8b45ed8gd527g7604ge1c1g6df8c0481f88" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="HypnoticPresence"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -526,7 +625,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="ha516d403gf15cgb9d8ga87dgc79c55b2ab57" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h11957647g4276gb09ag4435g42f5fce38d74" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h52e90f2bg528dg4f76g9e07gdb387013d756" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="SplitEnchantment"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -535,7 +634,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="ha168556fge640g4803ge1f6g5b1181795ede" version="2"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h0005f137g771bg2b3cg5627g7a45c18cdc2f" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="had78fae4g283dg4f5fgb85eg3b902f7d7eca" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="InstinctiveCharm"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -560,7 +659,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="hb2019138ge371ga0e0g2a82g1670d92db796" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h8adaf8f4g1cb0g4570gbf36g3c8aab4a6d8b" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb8ae5762g6803g76f5g55ccg1109ad8941db" version="2"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="EmpoweredTransmutation"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -574,6 +673,13 @@
                     <attribute id="Name" type="FixedString" value="ShapeShifter"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="UUID" type="guid" value="1d315795-9737-4ca9-afd9-60b2bb6e406b"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="BloodForBloodTurn"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
+                    <attribute id="UUID" type="guid" value="e75eb4e2-03bb-417a-b92f-258830888549"/>
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__GUNSLINGER__"/>
@@ -607,7 +713,7 @@
                     <attribute id="UUID" type="guid" value="04bf42ea-e97c-4ec2-816c-92ec45b865c2"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h43421e50g805fg598bg75d5g05e5b202e34a" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h0602a34cg6491g63b2g1d28g66f745219e94" version="2"/>
                     <attribute id="IsHidden" type="bool" value="true"/>
                     <attribute id="Name" type="FixedString" value="RiskyBusiness"/>
                     <attribute id="ReplenishType" type="FixedString" value="Turn"/>
@@ -632,13 +738,13 @@
                     <attribute id="UUID" type="guid" value="182c27ce-001d-4c11-8c0b-8ee0686825ba"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="haaa5a699g83efg4475gf3ccge6f351a2d6a3" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2cf5b57fgaa9bg9d02g3619g774b755bf5d6" version="1"/>
                     <attribute id="Name" type="FixedString" value="HoneySweetBlades"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
                     <attribute id="UUID" type="guid" value="0767cb4e-eb96-4036-8d93-ce913f5fb2be"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h744333c6g715ag75dcgbd4dg06fc4b9c2830" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8fa05c7bg2b56g954cgddfag9aa1c78d686f" version="1"/>
                     <attribute id="Name" type="FixedString" value="YouDieOnMyCommand"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
                     <attribute id="UUID" type="guid" value="e4893ffa-28cf-47c3-b985-fddb087d4bb5"/>
@@ -651,7 +757,7 @@
                     <attribute id="UUID" type="guid" value="2a6e9ad6-b77d-497d-a068-493769f56916"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hf7851a9dg2c90ga420g9853gd855b8d447bc" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h474f2848gc11cga707gce0ag47a7c29bf27f" version="3"/>
                     <attribute id="Name" type="FixedString" value="StrikeFromTheDark"/>
                     <attribute id="ReplenishType" type="FixedString" value="Turn"/>
                     <attribute id="UUID" type="guid" value="6748ad84-962f-4b3f-ba93-034b0db5954e"/>
@@ -661,21 +767,21 @@
                     <attribute id="UUID" type="guid" value="e35d5614-0fc2-4f0f-bb61-0195077c33a3"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h5c3ca15ege3b3ga7adg9a8fg26776947cb0a" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hde22d914g9417gd953g3098g37bd1907e34c" version="1"/>
                     <attribute id="Name" type="FixedString" value="ReplicateMagicItem"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="ace76169-4d4f-4c3a-823e-55d960dfbca7"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h01a7e7b1gea71g6833g6445g5ed1f1a2308b" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h80f08a5dg837cg81beg15d7g69a6566d7630" version="1"/>
                     <attribute id="Name" type="FixedString" value="FlashOfGenius"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="67ebc1d0-0edf-4a26-9248-8dc58beffad8"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="ha14eccefg494ag0cf0g8dfbg968982d24b28" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8311da6cg85dcge0b9g13bage6ae62239bea" version="1"/>
                     <attribute id="Name" type="FixedString" value="ExperimentalElixir"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -689,13 +795,13 @@
                     <attribute id="UUID" type="guid" value="df6afe51-07c7-4ea6-b1dd-d3dff029b860"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hd790e5deg5793ge1d8gfbc7gad8509c9beea" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3b11a6dfg7408ga680gbdf9g27b20bb02003" version="2"/>
                     <attribute id="Name" type="FixedString" value="ExplosiveCannon"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
                     <attribute id="UUID" type="guid" value="a290abe8-0a78-4f85-895e-59ce202369b3"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h10e88f31ga340g7220g57cagf79b60b98df3" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6d2cfddegb7bag99e2g6ffbg6a101cdf219d" version="2"/>
                     <attribute id="Name" type="FixedString" value="ArcaneJolt"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -712,7 +818,7 @@
                     <attribute id="UUID" type="guid" value="dd747066-2ba5-4340-a15f-47a62a3b8f95"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h0cb6fe74ga523ge60dgf112g667d31b003f8" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3fd3cd39g82cdg6ea4gad4age341508f8cce" version="2"/>
                     <attribute id="Name" type="FixedString" value="TransmutingMetabolism"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -731,12 +837,19 @@
                     <attribute id="UUID" type="guid" value="288d0cf4-4b1d-433a-a4cb-166f8d56eac2"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h7617ab21g9a01g5fbcg9493ga7c3ac3dc194" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb5236871g90b2g4f18gab29g0a0a8f3fbdce" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="Poisoner"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="c7175970-634d-4d7e-81d0-0ce5f93adca8"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="MagicInitiateLevel1"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="94625bae-f107-4c28-9748-02338cd07a9d"/>
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__GENERAL FEAT__"/>
@@ -765,11 +878,61 @@
                     <attribute id="UUID" type="guid" value="c39fda10-0e11-4025-9e66-d53334cb033b"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="FeyTouchedLevel1"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="73651570-a90c-4ffd-a7c7-1458ced9c7c0"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="FeyTouchedLevel2"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="a6ef933c-2ffd-4cec-b295-b93b8e464847"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="ShadowTouchedLevel1"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="f0554885-f5ec-4779-bdf1-00a87c906e79"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="ShadowTouchedLevel2"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="4d912c96-8e8e-4d2d-9034-54414a1931a4"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="CharmTwisterSpell"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="ab363490-3d99-40c3-9ae6-2690e3f32b99"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="EvocationAdeptTurn"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
+                    <attribute id="UUID" type="guid" value="7aa67ac7-85a9-4c82-8e20-553f34248174"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd72e6d45g2cdeg4c78gb240g4ba70e3f9c8c" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="SpellResistant"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="97c2507b-66d1-45be-ac63-5898bbdfc502"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__BIGBY PRESENTS GLORY OF THE GIANTS__"/>
                     <attribute id="UUID" type="guid" value="6fc15360-5fda-45ce-ab46-599704f27517"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h0c00cb46g9e39gb8e6g91aagdf1ada85a3fc" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7161b496g15eeg82f5gd23agbcddcc7ddb56" version="1"/>
                     <attribute id="Name" type="FixedString" value="StrikeOfTheGiants"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -796,7 +959,7 @@
                     <attribute id="UUID" type="guid" value="cf951eaf-604d-4e9f-aad7-284b7eefe243"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="hc03bb68cg5b81gdc85ga99cg0c1d3dbff581" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hee2315d9g1b06g48c6g2394gbe6914d928f1" version="1"/>
                     <attribute id="Name" type="FixedString" value="CloudyEscape"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -810,18 +973,109 @@
                     <attribute id="UUID" type="guid" value="96deb8a4-d1be-4443-8032-84ab92a29800"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h135cc22fg7bf6geac7ga8eeg0ae4644a1b15" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfacb6d8fgcc5bgc1e7g41fbgc29515fea1f9" version="1"/>
                     <attribute id="Name" type="FixedString" value="MaelstromAura"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="d05446cf-e1b7-4016-88c8-55967c0d2144"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_CLOUD"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="c8eebb65-c52e-42a1-b44f-64c5224e4f51"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_DEATH"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="c17ed132-0c41-4d61-9dbd-07ce02ff51aa"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_DRAGON"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="5d33f3f4-48bf-4184-996f-6a4c0e21cfe4"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_ENEMY"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="d171eb00-0b4c-4b01-8072-02d0f94aaeed"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_FIRE"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="14c00da3-728f-4c11-a83e-c7579450ad0a"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_FRIEND"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="b5cf5c71-1790-4f8d-99ab-401bfc72d9f6"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_FROST"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="931ff489-4274-4c1a-aede-2090f36c4515"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_HILL"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="00027811-14c7-42e8-bd98-7bb8d1ef243a"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_JOURNEY"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="daad795a-b868-412c-b871-4222850205b4"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_KING"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="c7d8a4c0-0a02-4f5b-af16-1fb5a137e41a"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_MOUNTAIN"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="9e6bef0d-5d28-422e-82d1-160fbec9c187"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_STONE"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="ac13a86b-fc86-4a16-9f45-19af57f59436"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="RuneShaperSpell_STORM"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="077ad9e2-b128-4a82-a265-470e7bbd4fd7"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__XANATHARS GUIDE TO EVERYTHING__"/>
                     <attribute id="UUID" type="guid" value="fd6f503f-0e70-448f-8694-fd43dfa81118"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h533e7ae0g8d45gc06bg5b2dg17156082d092" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he5681483gc147g2847g3d00g9d1fbf8ceb55" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="FadeAway"/>
                     <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
@@ -840,32 +1094,39 @@
                     <attribute id="UUID" type="guid" value="8dfea2e1-ff94-4212-b537-c5b1039e3ac7"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h7b8e3a06gdde1gc2ecgce15ga5797c09467a" version="2"/>
+                    <attribute id="Description" type="TranslatedString" handle="h11f2c0a6g0e9cg591agcdd9g71cba221f057" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h55a0b294g7523g791cgb041gfe4ae841cef0" version="1"/>
                     <attribute id="Name" type="FixedString" value="SpellfireSpark"/>
                     <attribute id="ReplenishType" type="FixedString" value="Turn"/>
                     <attribute id="UUID" type="guid" value="bfb62029-8c64-4c96-ab75-5000447ddf62"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h5f50ef61g2ff2g155dg73ecgcdb03dd1d00d" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6546b917g1c6dg4ca0g0808g9c4689c5032e" version="1"/>
                     <attribute id="Name" type="FixedString" value="FairyTrickster"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="85d3737e-010c-4ba9-baf2-e5561156354c"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h2c67fd73g9c3bg2dc8gf508gba72fd03b787" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h11b2630egba57g41bfg86afga1a03173230e" version="1"/>
                     <attribute id="Name" type="FixedString" value="EncourageAlly"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
                     <attribute id="UUID" type="guid" value="b55e618d-78af-4920-b7ae-9a82f0a04327"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="SpellfireAdeptTurn"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
+                    <attribute id="UUID" type="guid" value="316e14a5-4d66-48fa-878e-16a79f21bad5"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__RACE__"/>
                     <attribute id="UUID" type="guid" value="d0a8fbe1-fb92-44ba-bdf3-f1356ca328d0"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h2959b164gbec0g86fag029fgac4b296abbc5" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb5de1336geb7cg937fg5ba9g13226b34f6df" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="BreathWeapon"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -874,7 +1135,7 @@
                 </node>
                 <node id="ActionResourceDefinition">
                     <attribute id="Description" type="TranslatedString" handle="h43bcb1b9g7661gd847g5c69g16cf92019e88" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hd3b6f9bdga558g9498gb53egf8707edcbf80" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hee930e39g569egbf9bgf8d4gce1dcff3b5cd" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="HeroicInspiration"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
@@ -882,7 +1143,7 @@
                     <attribute id="UUID" type="guid" value="cab54f89-f8bf-4f78-a512-5327880c6a65"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h3f95591ag3b57ge6b7g67dag6b78011d07e5" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="hbfc7d66dgd649g2d81g9f50ga79cce5da957" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hc7fb5801ga410g0b94g4884g81b249ee370c" version="1"/>
                     <attribute id="MaxLevel" type="uint32" value="0"/>
                     <attribute id="Name" type="FixedString" value="Goliath"/>
@@ -891,7 +1152,7 @@
                     <attribute id="UUID" type="guid" value="e6681241-1b8c-4098-b58f-cc4e1b77f1e0"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="DisplayName" type="TranslatedString" handle="h90cf192bga720g4832g6e4dg0c99af7066d2" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h50236966g3c25g443fgbf7dg4fec2e748697" version="2"/>
                     <attribute id="Name" type="FixedString" value="AdrenalineRush"/>
                     <attribute id="ReplenishType" type="FixedString" value="Rest"/>
                     <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
@@ -914,6 +1175,22 @@
                     <attribute id="UUID" type="guid" value="d199ad60-f66c-4d6c-99da-7225637cec84"/>
                 </node>
                 <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="MaxValue" type="uint32" value="1"/>
+                    <attribute id="Name" type="FixedString" value="RaceSpellLevel1"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="543d2d85-b858-40d4-a0b9-a5b0b57edbb9"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="IsHidden" type="bool" value="true"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="MaxValue" type="uint32" value="1"/>
+                    <attribute id="Name" type="FixedString" value="RaceSpellLevel2"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="UUID" type="guid" value="70619d70-46c4-4b4a-a009-5c0785a1cff1"/>
+                </node>
+                <node id="ActionResourceDefinition">
                     <attribute id="Name" type="FixedString" value="__ATTUNEMENT__"/>
                     <attribute id="UUID" type="guid" value="9c5ec36a-8a7d-4f22-8fa9-4fd78ed71ea3"/>
                 </node>
@@ -930,11 +1207,26 @@
                     <attribute id="UUID" type="guid" value="014d6340-84cf-4d14-b5a4-4b3f5886f8ba"/>
                 </node>
                 <node id="ActionResourceDefinition">
-                    <attribute id="Description" type="TranslatedString" handle="h188a058cgcea3g60b0g633fg27cdd4e0978e" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h44dbb66dgd470g6c38gca18gf0222f0eedba" version="1"/>
-                    <attribute id="Name" type="FixedString" value="HasteActionPoint"/>
-                    <attribute id="ReplenishType" type="FixedString" value="Turn"/>
-                    <attribute id="UUID" type="guid" value="2034b8d1-ebf6-40c2-a521-fee466a63acd"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6a7d9af1g8b17g80b3g8939g045e8abab508" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SorrowKnight"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="e5cd29ca-d2e4-43de-9c4e-dc06bc05d3ce"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h21355af6g8e57g4f05gaaafg8360ff7b6cce" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="EmpatheticInquiry"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="2f3ed415-36a8-414d-8095-36c2fab01230"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="DisplayName" type="TranslatedString" handle="h0b793cd8g0f83g4f2dg9f33g691fbf68deef" version="1"/>
+                    <attribute id="Name" type="FixedString" value="FightingSpirit"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="075a9e27-c43a-454f-8d3d-3d36e02813ca"/>
                 </node>
             </children>
         </node>

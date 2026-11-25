@@ -3,6 +3,61 @@
   <stat_objects>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c236514d-90cb-4064-b741-3dcd12d17c0e" />
+        <field name="Name" type="NameTableFieldDefinition" value="_BaseItem" />
+        <field name="Vitality" type="IntegerTableFieldDefinition" value="-1" />
+        <field name="InventoryTab" type="EnumerationTableFieldDefinition" value="Auto" enumeration_type_name="InventoryTabs" version="1" />
+        <field name="PiercingResistance" type="EnumerationListTableFieldDefinition" value="Resistant" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="NecroticResistance" type="EnumerationListTableFieldDefinition" value="Resistant" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="PoisonResistance" type="EnumerationListTableFieldDefinition" value="Immune" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="PsychicResistance" type="EnumerationListTableFieldDefinition" value="Immune" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="RadiantResistance" type="EnumerationListTableFieldDefinition" value="Resistant" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="SG_Condition;BLEEDING;MAG_ATTACK_DEBUFF" />
+        <field name="FallingHitEffect" type="StringTableFieldDefinition" value="VFX_Combat_Bludgeoning_Damage_Critical_01" />
+        <field name="FallingLandEffect" type="StringTableFieldDefinition" value="VFX_Combat_Force_Land_01" />
+        <field name="ArmorClass" type="IntegerTableFieldDefinition" value="11" />
+        <field name="ItemUseType" type="EnumerationTableFieldDefinition" value="None" enumeration_type_name="ItemUseTypes" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="CriticalHit(AttackTarget,Failure,Never);CriticalHit(AttackTarget,Success,Never)" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="91696f37-5a03-4f10-b636-2e5e2096a594" />
+        <field name="ValueScale" type="FloatTableFieldDefinition" value="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="1" />
+        <field name="ValueRounding" type="BoolTableFieldDefinition" value="True" />
+        <field name="Weight" type="FloatTableFieldDefinition" value="0" />
+        <field name="Sight" type="IntegerTableFieldDefinition" value="0" />
+        <field name="FOV" type="IntegerTableFieldDefinition" value="0" />
+        <field name="DarkvisionRange" type="IntegerTableFieldDefinition" value="0" />
+        <field name="MinimumDetectionRange" type="IntegerTableFieldDefinition" value="0" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="75b6d8d6-406b-4349-8897-a30b726e5c6b" />
+        <field name="Name" type="NameTableFieldDefinition" value="_Furniture" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c236514d-90cb-4064-b741-3dcd12d17c0e" />
+        <field name="Vitality" type="IntegerTableFieldDefinition" value="20" />
+        <field name="FireResistance" type="EnumerationListTableFieldDefinition" value="Vulnerable" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="Flags" type="EnumerationListTableFieldDefinition" value="Grounded" enumeration_type_name="AttributeFlags" version="1" />
+        <field name="ForceResistance" type="EnumerationListTableFieldDefinition" value="Vulnerable" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="Weight" type="FloatTableFieldDefinition" value="50" />
+        <field name="ArmorClass" type="IntegerTableFieldDefinition" value="15" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8fc6cd2b-f320-4303-8b70-1b449e958b3d" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Door" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="75b6d8d6-406b-4349-8897-a30b726e5c6b" />
+        <field name="Vitality" type="IntegerTableFieldDefinition" value="24" />
+        <field name="SlashingResistance" type="EnumerationListTableFieldDefinition" value="Vulnerable" enumeration_type_name="ResistanceFlags" version="1" />
+        <field name="Weight" type="FloatTableFieldDefinition" value="15" />
+        <field name="SoundSize" type="EnumerationTableFieldDefinition" value="Medium" enumeration_type_name="ObjectSize" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5f4efbe0-1b12-422b-a1a5-a79f7ed30acc" />
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_TransmuterStone_Poison" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f2d69258-aa47-4c61-8e03-964f6676f4cc" />
@@ -52,6 +107,30 @@
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_Wardaway_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="ec768f12-9838-4518-b944-34a96332dd5e" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f3cba89f-aa2b-437d-8882-9839380c33f8" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_FreezingTrap_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="8366b014-331f-464a-bf4c-910232ff80e7" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="126c5b71-4bbf-441c-a183-8285223a99de" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_FrostNova_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="b5e86af4-4949-40e8-8c9a-9f0379bba8b3" />
         <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll" />
         <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
         <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
@@ -112,6 +191,18 @@
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_DeathArmor_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="091ad1ae-5469-4cbb-a6e9-ef73372951aa" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_2" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f4501bba-79e1-4d9a-a1d0-13def32b9da7" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_FiendFlesh_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="f87d6a0d-23b5-47c4-aa82-34b0d5733650" />
         <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_2" />
         <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
         <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
@@ -216,10 +307,36 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="02ebb808-8554-44a5-9279-c986b2d58d9c" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_Wrack_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="a37f7dfb-cb55-4163-ab24-10bf7760f72c" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_2" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d12ae131-b115-455d-bb27-9ebc3fb5a7f5" />
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_AstralFlood_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="a5f49ecb-ccc4-4221-a498-aa3e9920c69c" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_3" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fa321608-3c4f-45ef-b21c-b7c558ff0767" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_Catnap_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="f37ca684-736b-4a23-87fe-75cf49c3a122" />
         <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_3" />
         <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
         <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
@@ -318,6 +435,20 @@
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_MurderOfCrows_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="0af061cb-ada9-4439-9b71-c76d6464ea09" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_4" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="7" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="72519a32-f60f-475e-9fb6-e98d815ac32c" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_ShadowOfMoil_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="48038e04-e7b8-41dc-9099-64f72efa1f06" />
         <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_4" />
         <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
         <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
@@ -506,6 +637,20 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5136884f-0aef-43ad-a7b5-7da733569c41" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_SerpentTongue_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="da82c02e-74e1-4bba-a1c4-aad5f69410c8" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_3" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b9bb3a12-462e-49a3-9f85-ace384fcf4d9" />
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_CacophonicShield_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
@@ -620,6 +765,20 @@
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_CircleOfPower_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="d3a42c29-5e8e-4ecc-873b-e3d4355a8673" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_5" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="VeryRare" enumeration_type_name="Rarity" version="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="10" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="caf00688-ce68-4421-831b-b9e40f61218b" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_AlustrielsMooncloak_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="5c9c2f17-716a-4a57-8b66-9c4723360d81" />
         <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_5" />
         <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
         <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
@@ -1772,6 +1931,20 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9c059916-3e70-4343-8f2a-91b1d9c4d631" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_SpiritShroud_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="cae31987-1863-4343-bd54-ff28513ad93f" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_3" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Rare" enumeration_type_name="Rarity" version="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="0f76db78-f70c-45bb-96bd-b0efbfa31e89" />
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_ConjureWoodlandBeings_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
@@ -2056,6 +2229,20 @@
         <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_WallOfThorns_YMS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
         <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="028e3e21-6803-4967-8f52-a8fa1801af49" />
+        <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_6" />
+        <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Priority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="VeryRare" enumeration_type_name="Rarity" version="1" />
+        <field name="ValueLevel" type="IntegerTableFieldDefinition" value="12" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7b579427-3da5-4d80-b37a-48f37291b0ed" />
+        <field name="Name" type="NameTableFieldDefinition" value="OBJ_Scroll_MentalPrison_YMS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2d8dae55-ce17-4fec-a9cb-833e83f4f6a2" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="6afd9a7e-a7fb-4cc7-9239-06c848907e90" />
         <field name="ObjectCategory" type="StringTableFieldDefinition" value="MagicScroll_6" />
         <field name="MinAmount" type="IntegerTableFieldDefinition" value="1" />
         <field name="MaxAmount" type="IntegerTableFieldDefinition" value="1" />

@@ -8,8 +8,19 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3e043fcd-bcd0-4962-bd61-04aa9acd4955" />
         <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(SavingThrow(Ability.Wisdom, SourceSpellDC(),false,DisadvantageOnHeightenedSpell())):RemoveStatus(SLEEP)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="AbilityFailedSavingThrow(Strength);AbilityFailedSavingThrow(Dexterity);IF(StatusDurationLessThan(context.Target,'SLEEP',10)):CriticalHit(AttackTarget,Success,Always,3);DetectDisturbancesBlock(true);Advantage(AttackTarget);SightRangeOverride(0);IF(DistanceToTargetGreaterThan(3)):Disadvantage(AttackTarget);IF(not DistanceToTargetGreaterThan(3)):Advantage(AttackTarget);" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd31e4d13g939ag101eg9e56g93956331fc9c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha765fffag4904gfe52g8d54gd4472a83f8fc" version="2" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f13f0af8-e7f2-40b2-9caa-291eb3edc6be" />
+        <field name="Name" type="NameTableFieldDefinition" value="SOMNOLENCE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2f23a92e-c431-47f6-91fd-04a6e92e2232" />
+        <field name="StackId" type="StringTableFieldDefinition" value="SOMNOLENCE" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(SavingThrow(Ability.Wisdom, SourceSpellDC(),false,DisadvantageOnHeightenedSpell())):RemoveStatus(SOMNOLENCE)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="AbilityFailedSavingThrow(Strength);AbilityFailedSavingThrow(Dexterity);IF(StatusDurationLessThan(context.Target,'SOMNOLENCE',10)):CriticalHit(AttackTarget,Success,Always,3);DetectDisturbancesBlock(true);Advantage(AttackTarget);SightRangeOverride(0);IF(DistanceToTargetGreaterThan(3)):Disadvantage(AttackTarget);IF(not DistanceToTargetGreaterThan(3)):Advantage(AttackTarget);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28,7 +39,18 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb0fea27dgc56fg62a0ge057g7c9ddc6f463e" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d6,Psychic)" />
         <field name="TickFunctors" type="FunctorsTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(3d6,Psychic)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(3d6,Psychic);IF(HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(3d6,Necrotic)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="608c666d-377e-432b-9850-3def0152e04a" />
+        <field name="Name" type="NameTableFieldDefinition" value="CATNAP" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5c7b15bd-fae8-4612-b432-ca4e76d1cfe8" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0d9f45c2gecd2g4068gb2b3g45d6e5ff7274" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h76105da2g1bdbg4924g9e29g48ecbf01a229" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="IF(RemoveCause(StatusRemoveCause.TimeOut)):ApplyStatus(CATNAP_SHORT_REST,100,0);IF(RemoveCause(StatusRemoveCause.TimeOut)):ApplyStatus(CATNAP_RESTED,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -60,6 +82,19 @@
         <field name="Name" type="NameTableFieldDefinition" value="PARALYZED_ENDTURN" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="bfab9815-2261-4720-8da4-8b98dc6b3a22" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="742349ae-ccb5-4c57-942e-b54cd4322742" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONE_RUNE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f14ae208-8964-4359-bf32-4fd78c7158b6" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc0ecfdf2gd898g43e3g820fgd793555c69a9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h95488580gaa93g469cg9814g744c990dc5c2" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(SavingThrow(Ability.Wisdom, SourceSpellDC(10,context.Source,Ability.Constitution),AdvantageOnCharmed(),DisadvantageOnHeightenedSpell())):RemoveStatus(STONE_RUNE)" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
   </stat_objects>

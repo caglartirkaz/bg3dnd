@@ -288,6 +288,20 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BLESS", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_BloodbaneRune", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BLOODBANERUNE", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Target_BoilBlood", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BOILBLOOD", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_Command_Container", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_COMMAND_CONTAINER", 6.0);
@@ -386,6 +400,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_ENHANCEABILITY", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_FiendFlesh", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_FIENDFLESH", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_HoldPerson", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_HOLDPERSON", 6.0);
@@ -442,6 +463,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_WARDINGBOND", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_Wrack", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_WRACK", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_AnimateDead", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_ANIMATEDEAD", 6.0);
@@ -480,6 +508,13 @@ AND
 IsSpellActive(_Cleric, "Target_Daylight_Container", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_DAYLIGHT_CONTAINER", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Shout_ExtractIron", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_EXTRACTIRON", 6.0);
 
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
@@ -543,6 +578,13 @@ AND
 IsSpellActive(_Cleric, "Shout_SpiritGuardians", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SPIRITGUARDIANS", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Shout_SpiritShroud", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SPIRITSHROUD", 6.0);
 
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)

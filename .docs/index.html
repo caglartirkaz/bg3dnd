@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D&amp;D 5.5e All-in-One BEYOND</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#15110d">
+<script src="pwa.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-037T9M5JG6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-037T9M5JG6');
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>D&amp;D 5.5e All-in-One BEYOND</h1>
+    <span class="sub" data-i18n="subtitle">Baldur's Gate 3 mod · data browser</span>
+  </div>
+  <div class="top-actions">
+    <nav class="pages">
+      <a class="link current" aria-current="page" href="./" data-i18n="nav_home">Home</a>
+      <a class="link" href="backgrounds.html" data-i18n="nav_backgrounds">Backgrounds</a>
+      <a class="link" href="builder.html" data-i18n="nav_builder">Build Simulator</a>
+      <a class="link" href="classes.html" data-i18n="nav_classes">Classes</a>
+      <a class="link" href="feats.html" data-i18n="nav_feats">Feats</a>
+      <a class="link" href="fighting-styles.html" data-i18n="nav_fighting">Fighting Styles</a>
+      <a class="link" href="rules.html" data-i18n="nav_rules">Rules</a>
+      <a class="link" href="species.html" data-i18n="nav_species">Species</a>
+      <a class="link" href="spells.html" data-i18n="nav_spells">Spells</a>
+      <a class="link" href="weapon-mastery.html" data-i18n="nav_mastery">Weapon Mastery</a>
+      <a class="link" href="weapons.html" data-i18n="nav_weapons">Weapons</a>
+    </nav>
+    <a class="link support-nav" href="https://github.com/Yoonmoonsik/bg3dnd/discussions" target="_blank" rel="noopener" data-support-lang="en">Contact</a>
+    <a class="link support-nav" href="https://github.com/Yoonmoonsik/bg3dnd/discussions" target="_blank" rel="noopener" data-support-lang="ko">문의하기</a>
+    <a class="link support-nav" data-support-lang="en" href="https://ko-fi.com/yoonmoonsik" target="_blank" rel="noopener">Support</a>
+    <a class="link support-nav" data-support-lang="ko" href="https://toon.at/donate/yoonmoonsick" target="_blank" rel="noopener">후원</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3book/" data-support-lang="en">BG3 Book Library</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3book/" data-support-lang="ko">BG3 책 열람실</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3quest/" data-support-lang="en">BG3 Quest Journal</a>
+    <a class="link sister-nav" href="https://yoonmoonsik.github.io/bg3quest/" data-support-lang="ko">BG3 퀘스트 일지</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ko">한국어</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <p class="intro" data-i18n="intro">Search the mod's backgrounds, classes, feats, fighting styles, rules, species, spells, weapon masteries and weapons. Every page is generated from the mod's game data.</p>
+  <div class="site-search">
+    <input id="site-q" type="search" autocomplete="off" data-i18n-ph="search_ph">
+    <ul id="site-results" hidden></ul>
+  </div>
+  <div class="cards">
+    <a class="card" href="backgrounds.html" data-page="backgrounds">
+      <span class="card-count" id="count-backgrounds">—</span>
+      <span class="card-title" data-i18n="backgrounds">Backgrounds</span>
+      <span class="card-text" data-i18n="backgrounds_text">Filter by skill proficiency; see each background's feat.</span>
+    </a>
+    <a class="card" href="builder.html" data-page="builder">
+      <span class="card-title" data-i18n="builder">Build Simulator</span>
+      <span class="card-text" data-i18n="builder_text"></span>
+    </a>
+    <a class="card" href="classes.html" data-page="classes">
+      <span class="card-count" id="count-classes">—</span>
+      <span class="card-title" data-i18n="classes">Classes</span>
+      <span class="card-text" data-i18n="classes_text"></span>
+    </a>
+    <a class="card" href="feats.html" data-page="feats">
+      <span class="card-count" id="count-feats">—</span>
+      <span class="card-title" data-i18n="feats">Feats</span>
+      <span class="card-text" data-i18n="feats_text">Filter by ability score, prerequisite, granted spells and actions, proficiencies and more.</span>
+    </a>
+    <a class="card" href="fighting-styles.html" data-page="fighting">
+      <span class="card-count" id="count-fighting">—</span>
+      <span class="card-title" data-i18n="fighting">Fighting Styles</span>
+      <span class="card-text" data-i18n="fighting_text"></span>
+    </a>
+    <a class="card" href="rules.html" data-page="rules">
+      <span class="card-count" id="count-rules">—</span>
+      <span class="card-title" data-i18n="rules">Rules</span>
+      <span class="card-text" data-i18n="rules_text"></span>
+    </a>
+    <a class="card" href="weapons.html" data-page="weapons">
+      <span class="card-count" id="count-weapons">—</span>
+      <span class="card-title" data-i18n="weapons">Weapons</span>
+      <span class="card-text" data-i18n="weapons_text"></span>
+    </a>
+    <a class="card" href="species.html" data-page="species">
+      <span class="card-count" id="count-species">—</span>
+      <span class="card-title" data-i18n="species">Species</span>
+      <span class="card-text" data-i18n="species_text">Filter by parent species, darkvision, species spells, resistances and more.</span>
+    </a>
+    <a class="card" href="spells.html" data-page="spells">
+      <span class="card-count" id="count-spells">—</span>
+      <span class="card-title" data-i18n="spells">Spells</span>
+      <span class="card-text" data-i18n="spells_text">Filter by level, class, school, casting time, damage type, saving throw and more.</span>
+    </a>
+    <a class="card" href="weapon-mastery.html" data-page="mastery">
+      <span class="card-count" id="count-mastery">—</span>
+      <span class="card-title" data-i18n="mastery">Weapon Mastery</span>
+      <span class="card-text" data-i18n="mastery_text"></span>
+    </a>
+    <div class="card support contact" data-page="contact">
+      <span class="card-title" data-i18n="contact">Contact</span>
+      <span class="card-text" data-i18n="contact_text"></span>
+      <span class="support-links">
+        <a href="https://github.com/Yoonmoonsik/bg3dnd/discussions" target="_blank" rel="noopener">GitHub Discussions</a>
+      </span>
+    </div>
+    <div class="card support" data-page="support">
+      <span class="card-title" data-i18n="support">Support the Mod</span>
+      <span class="card-text" data-i18n="support_text"></span>
+      <span class="support-links">
+        <a data-support-lang="en" href="https://ko-fi.com/yoonmoonsik" target="_blank" rel="noopener">Ko-fi</a>
+        <a data-support-lang="ko" href="https://toon.at/donate/yoonmoonsick" target="_blank" rel="noopener">투네이션</a>
+      </span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span data-i18n="footer">Generated from the mod's game data.</span>
+</footer>
+
+<script>
+"use strict";
+const T = {
+  en: {
+    subtitle: "Baldur's Gate 3 mod · data browser", nav_home: "Home", nav_spells: "Spells", nav_feats: "Feats", nav_fighting: "Fighting Styles", nav_mastery: "Weapon Mastery", nav_weapons: "Weapons", nav_rules: "Rules", nav_species: "Species", nav_backgrounds: "Backgrounds", nav_builder: "Build Simulator", nav_classes: "Classes",
+    intro: "Search the mod's backgrounds, classes, feats, fighting styles, rules, species, spells, weapon masteries and weapons. Every page is generated from the mod's game data.",
+    spells: "Spells", feats: "Feats", backgrounds: "Backgrounds", species: "Species", classes: "Classes",
+    classes_text: "Each class with its subclasses and features by level.",
+    builder: "Build Simulator", builder_text: "Plan a character to level 12: species, background, point buy, multiclassing and every level-up pick. Save as JSON or export Markdown.",
+    fighting: "Fighting Styles", mastery: "Weapon Mastery", rules: "Rules", weapons: "Weapons",
+    weapons_text: "The weapons the mod adds and the vanilla weapons, with their stats and where to find them.",
+    rules_text: "Rule changes from the 5.5 rules that apply to every character.",
+    fighting_text: "See each fighting style and which classes, subclasses and feats grant it.",
+    mastery_text: "See each weapon mastery, its weapons, and who gets mastery picks.",
+    species_text: "Filter by parent species, darkvision, species spells, resistances and more.",
+    backgrounds_text: "Filter by skill proficiency; see each background's feat.",
+    spells_text: "Filter by level, class, school, casting time, damage type, saving throw and more.",
+    feats_text: "Filter by ability score, prerequisite, granted spells and actions, proficiencies and more.",
+    contact: "Contact", contact_text: "Questions, bug reports and suggestions go to GitHub Discussions.",
+    support: "Support the Mod",
+    support_text: "The mod is free and always will be. Support goes toward the official D&D rulebooks the mod is built from.",
+    footer: "Generated from the mod's game data.",
+    search_ph: "Search every page: spells, feats, weapons, classes …", subclasses: "Subclass", no_hits: "No matches.",
+  },
+  ko: {
+    subtitle: "발더스 게이트 3 모드 · 데이터 검색", nav_home: "홈", nav_spells: "주문", nav_feats: "재주", nav_fighting: "전투 방식", nav_mastery: "무기 숙련술", nav_weapons: "무기", nav_rules: "규칙", nav_species: "종족", nav_backgrounds: "배경", nav_builder: "빌드 시뮬레이터", nav_classes: "직업",
+    intro: "모드의 배경, 직업, 재주, 전투 방식, 규칙, 종족, 주문, 무기 숙련술, 무기를 찾아볼 수 있습니다. 모든 페이지는 모드 게임 데이터에서 생성합니다.",
+    spells: "주문", feats: "재주", backgrounds: "배경", species: "종족", classes: "직업",
+    classes_text: "직업마다 하위 직업과 레벨별 기능을 봅니다.",
+    builder: "빌드 시뮬레이터", builder_text: "종족, 배경, 포인트 바이, 멀티클래스와 레벨업 선택을 12레벨까지 짜 봅니다. JSON으로 저장하거나 마크다운으로 내보냅니다.",
+    fighting: "전투 방식", mastery: "무기 숙련술", rules: "규칙", weapons: "무기",
+    weapons_text: "모드가 추가한 무기와 바닐라 무기의 성능과 얻는 곳을 봅니다.",
+    rules_text: "모든 캐릭터에 적용되는 5.5 룰 규칙 변경을 봅니다.",
+    fighting_text: "전투 방식마다 효과와 얻는 직업·하위 직업·재주를 봅니다.",
+    mastery_text: "숙련술마다 효과와 해당 무기, 숙련술을 얻는 곳을 봅니다.",
+    species_text: "상위 종족, 암시야, 종족 주문, 저항 등으로 거릅니다.",
+    backgrounds_text: "기술 숙련으로 거르고, 배경마다 얻는 재주를 봅니다.",
+    spells_text: "레벨, 직업, 학파, 시전 시간, 피해 유형, 내성 굴림 등으로 거릅니다.",
+    feats_text: "능력치, 선행 조건, 얻는 주문과 행동, 숙련 등으로 거릅니다.",
+    contact: "문의하기", contact_text: "질문, 버그 제보, 건의는 깃허브 디스커션에 남겨 주세요.",
+    support: "후원하기",
+    support_text: "모드는 앞으로도 무료입니다. 후원금은 모드의 바탕이 되는 D&D 공식 룰북 구입에 씁니다.",
+    footer: "모드 게임 데이터에서 생성했습니다.",
+    search_ph: "모든 페이지 검색: 주문, 재주, 무기, 직업 …", subclasses: "하위 직업", no_hits: "찾는 항목이 없습니다.",
+  },
+};
+let lang = new URLSearchParams(location.hash.slice(1)).get("lang");
+if (!lang) {
+  try { lang = localStorage.getItem("bg3dnd-lang"); } catch (e) { /* storage blocked */ }
+}
+if (!T[lang]) lang = (navigator.language || "").startsWith("ko") ? "ko" : "en";
+
+function apply() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = T[lang][el.dataset.i18n]; });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = T[lang][el.dataset.i18nPh]; });
+  searchSite();
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  // Menu and cards follow the shown language: Home first, then the page names sorted (abc / 가나다).
+  const byName = (x, y) => x.textContent.localeCompare(y.textContent, lang);
+  const nav = document.querySelector("nav.pages");
+  const links = [...nav.querySelectorAll("a")];
+  [...links.filter(x => x.dataset.i18n === "nav_home"),
+   ...links.filter(x => x.dataset.i18n !== "nav_home").sort(byName)].forEach(x => nav.appendChild(x));
+  nav.appendChild(nav.querySelector("[data-i18n=nav_builder]")); // Build Simulator is a tool, not a lookup: last
+  const cards = document.querySelector(".cards");
+  [...cards.querySelectorAll("a.card")]
+    .sort((x, y) => byName(x.querySelector(".card-title"), y.querySelector(".card-title")))
+    .forEach(x => cards.appendChild(x));
+  cards.appendChild(cards.querySelector("[data-page=builder]"));
+  cards.appendChild(cards.querySelector(".card.contact"));
+  cards.appendChild(cards.querySelector(".card.support:not(.contact)"));
+  document.querySelectorAll("nav.pages a, a.card").forEach(a => {
+    a.href = a.getAttribute("href").split("#")[0] + "#lang=" + lang;
+  });
+  history.replaceState(null, "", "#lang=" + lang);
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem("bg3dnd-lang", lang); } catch (e) { /* storage blocked */ }
+  apply();
+}));
+// Site-wide search over data/search.json (built by .tools/build_search_index.py), loaded on first use.
+let INDEX = null;
+const KIND = { spells: "nav_spells", feats: "nav_feats", backgrounds: "nav_backgrounds", species: "nav_species", classes: "nav_classes",
+  subclasses: "subclasses", fighting: "nav_fighting", mastery: "nav_mastery", rules: "nav_rules", weapons: "nav_weapons" };
+const escHtml = x => String(x).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function searchSite() {
+  const box = document.getElementById("site-results"), q = document.getElementById("site-q").value.trim().toLowerCase();
+  if (!q) { box.hidden = true; return; }
+  if (!INDEX) {
+    fetch("data/search.json").then(r => r.json()).then(d => { INDEX = d.entries; searchSite(); });
+    return;
+  }
+  const other = lang === "ko" ? "en" : "ko";
+  const hits = INDEX.filter(e => [e.n.en, e.n.ko, e.t && e.t.en, e.t && e.t.ko].some(x => x && x.toLowerCase().includes(q)))
+    .sort((a, b) => (a.n[lang] || a.n.en).toLowerCase().indexOf(q) - (b.n[lang] || b.n.en).toLowerCase().indexOf(q));
+  box.innerHTML = hits.slice(0, 40).map(e => `<li><a href="${e.p}#${e.h}&lang=${lang}"><b>${escHtml(e.n[lang] || e.n.en)}</b>`
+    + (lang === "ko" && e.n[other] ? ` <span class="alt">${escHtml(e.n[other])}</span>` : "")
+    + ` <span class="kind">${escHtml(T[lang][KIND[e.k]])}${e.t ? " · " + escHtml(e.t[lang] || e.t.en) : ""}</span></a></li>`).join("")
+    || `<li class="none">${escHtml(T[lang].no_hits)}</li>`;
+  box.hidden = false;
+}
+document.getElementById("site-q").addEventListener("input", searchSite);
+apply();
+
+for (const [page, key, id = page] of [["classes", "classes"], ["spells", "spells"], ["feats", "feats"], ["backgrounds", "backgrounds"], ["species", "species"], ["fighting_styles", "styles", "fighting"], ["weapon_mastery", "masteries", "mastery"], ["rules", "rules"], ["weapons", "weapons"]]) {
+  fetch(`data/${page}.json`).then(r => r.json()).then(d => {
+    document.getElementById("count-" + id).textContent = d[key].length;
+  });
+}
+</script>
+</body>
+</html>

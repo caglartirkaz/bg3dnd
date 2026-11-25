@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="24%" r="80%">
+      <stop offset="0%" stop-color="#241c3f"/>
+      <stop offset="55%" stop-color="#14101f"/>
+      <stop offset="100%" stop-color="#09070f"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7dd97"/>
+      <stop offset="50%" stop-color="#e8b84b"/>
+      <stop offset="100%" stop-color="#c98f2c"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8b84b" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#e8b84b" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#e8b84b" stop-opacity="0.55"/>
+    </linearGradient>
+</defs>
+
+  <image xlink:href="assets/image.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#09070f" fill-opacity="0.7"/>
+
+  <g fill="#f7dd97" opacity="0.28">
+    <circle cx="110" cy="70" r="1.5"/>
+    <circle cx="1180" cy="80" r="1.5"/>
+    <circle cx="60" cy="360" r="1.2"/>
+    <circle cx="1225" cy="360" r="1.2"/>
+    <circle cx="110" cy="655" r="1.4"/>
+    <circle cx="1180" cy="650" r="1.4"/>
+  </g>
+
+  <rect x="18" y="18" width="1244" height="684" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+  <rect x="30" y="30" width="1220" height="660" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.16" stroke-width="1"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="5" fill="#c9a45c">D&amp;D 5.5e ALL-IN-ONE BEYOND</text>
+  <text x="1210" y="62" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#8f88a3">11 / 14</text>
+  <text x="70" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" fill="url(#goldGrad)">Level 3</text>
+  <text x="1210" y="128" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="800" fill="url(#goldGrad)">54</text>
+  <text x="1210" y="160" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#9089a8">total level 3 spells</text>
+<text x="70" y="172" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#9089a8">Animate Dead through Void Strike — every level 3 spell on the class spell lists.</text>
+  <line x1="70" y1="195" x2="1210" y2="195" stroke="#e8b84b" stroke-opacity="0.35" stroke-width="1.5"/>
+<text x="70" y="228" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Animate Dead</text>
+<text x="70" y="253" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Ashardalon's Stride</text>
+<text x="70" y="279" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Astral Flood</text>
+<text x="70" y="304" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Aura of Vitality</text>
+<text x="70" y="330" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Beacon of Hope</text>
+<text x="70" y="355" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Bestow Curse</text>
+<text x="70" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Blinding Smite</text>
+<text x="70" y="406" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Blink</text>
+<text x="70" y="431" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Blood Bond</text>
+<text x="70" y="457" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Cacophonic Shield</text>
+<text x="70" y="482" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Call Lightning</text>
+<text x="70" y="508" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Catnap</text>
+<text x="70" y="533" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Conjure Barrage</text>
+<text x="70" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Counterspell</text>
+<text x="70" y="584" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Crusader's Mantle</text>
+<text x="70" y="609" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Daylight</text>
+<text x="70" y="635" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Elemental Exhalation</text>
+<text x="70" y="660" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Elemental Weapon</text>
+<text x="450" y="228" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Extract Iron</text>
+<text x="450" y="253" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Fear</text>
+<text x="450" y="279" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Feign Death</text>
+<text x="450" y="304" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Fireball</text>
+<text x="450" y="330" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Fly</text>
+<text x="450" y="355" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Gaseous Form</text>
+<text x="450" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Glyph of Warding</text>
+<text x="450" y="406" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Haste</text>
+<text x="450" y="431" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Hunger of Hadar</text>
+<text x="450" y="457" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Hypnotic Pattern</text>
+<text x="450" y="482" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Laeral's Silver Lance</text>
+<text x="450" y="508" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Lightning Arrow</text>
+<text x="450" y="533" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Lightning Bolt</text>
+<text x="450" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Mass Healing Word</text>
+<text x="450" y="584" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Murmurs of Doom</text>
+<text x="450" y="609" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Phantom Steed</text>
+<text x="450" y="635" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Plant Growth</text>
+<text x="450" y="660" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Protection from Energy</text>
+<text x="830" y="228" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Reanimate</text>
+<text x="830" y="253" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Remove Curse</text>
+<text x="830" y="279" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Revivify</text>
+<text x="830" y="304" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Sanguine Poppet</text>
+<text x="830" y="330" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Serpent Sting</text>
+<text x="830" y="355" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Serpent Tongue</text>
+<text x="830" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Sleet Storm</text>
+<text x="830" y="406" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Slow</text>
+<text x="830" y="431" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Speak with Dead</text>
+<text x="830" y="457" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Spirit Guardians</text>
+<text x="830" y="482" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Spirit Shroud</text>
+<text x="830" y="508" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Stinking Cloud</text>
+<text x="830" y="533" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Summon Fey: Red Cap</text>
+<text x="830" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Summon Undead: Ghoul</text>
+<text x="830" y="584" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Tidal Wave</text>
+<text x="830" y="609" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Trollblood Infusion</text>
+<text x="830" y="635" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Vampiric Touch</text>
+<text x="830" y="660" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#e8b84b">Void Strike</text>
+</svg>

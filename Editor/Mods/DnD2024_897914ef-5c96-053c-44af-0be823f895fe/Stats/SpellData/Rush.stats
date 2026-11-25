@@ -17,6 +17,37 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;AddFallDamageOnLand;CanAreaDamageEvade;Temporary" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f75dfd14-2603-4b38-9b4d-d2c06380a182" />
+        <field name="Name" type="NameTableFieldDefinition" value="ForcefulBlow" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a166eebb-8db2-49c2-b4d3-a72382f3f18f" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and HasStatus('FORCEFULBLOW_TARGET');" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(SELF,FORCEFULBLOW);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="HitRadius" type="FloatTableFieldDefinition" value="1" />
+        <field name="MovementSpeed" type="IntegerTableFieldDefinition" value="36000" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Mobile_DashAcrossDifficultTerrain" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1adbe27dg071agcfa2g9dcbg88d8be667a62" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h91a252b0g2adfg6ef9g2687g16705f45ad9a" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="TooltipPermanentWarnings" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_SpringAttack" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;AddFallDamageOnLand;Temporary;IgnoreAoO;CannotTargetTerrain;CannotTargetItems" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="82154992-95d0-4323-8e2e-35f06976736e" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="6137834a-4e00-466d-beef-3e9a515c8d60" />
+        <field name="OnlyHit1Target" type="BoolTableFieldDefinition" value="True" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF6B8E23" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="e1327359-94ed-4036-94cf-db41df6b6ba2" />
@@ -29,6 +60,25 @@
         <field name="Name" type="NameTableFieldDefinition" value="Rush_DeepRothe" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7b2ddb35-a5e0-4c90-996f-6e82018ddb89" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasPassive('LunarRadiance',context.Source)):DealDamage(1d6+LevelMapValue(WildShapeDamageMedium)+UnarmedMeleeAbilityModifier,Piercing,Magical);IF(HasPassive('LunarRadiance',context.Source)):DealDamage(1d6+LevelMapValue(WildShapeDamageMedium)+UnarmedMeleeAbilityModifier,Radiant,Magical);TARGET:IF(not SavingThrow(Ability.Strength,SourceSpellDC())):ApplyStatus(PRONE,100,2);" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FFA0522D" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6392b7a5-3ae8-4b19-994c-1f9219c0f81c" />
+        <field name="Name" type="NameTableFieldDefinition" value="__FIGHTER__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a0d2c51-b823-4d9c-8fcc-a28744ea13f4" />
+        <field name="Name" type="NameTableFieldDefinition" value="LungingAttack" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="88fd1b67-d134-4a22-b2fa-929f92538452" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h059d02feg2ea3g4b97g8109g19b65c0e85b4" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7bef947ag32c4g48f3g8bebg900858043463" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Rush_New" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage((max(1,MainMeleeWeapon+LevelMapValue(SuperiorityDie))), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon+LevelMapValue(SuperiorityDie), MainMeleeWeaponDamageType)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;Movement:1.5;SuperiorityDie:1;" />
       </fields>
     </stat_object>
     <stat_object color="#FFFFA500" is_substat="false">
@@ -71,7 +121,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="91e3fd86-bd1f-4c32-b62c-d11f6c331c79" />
         <field name="TargetRadius" type="StringTableFieldDefinition" value="6" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(1d8+1d6+UnarmedMeleeAbilityModifier,Bludgeoning);TARGET:IF(not SavingThrow(Ability.Strength,SourceSpellDC())):ApplyStatus(PRONE,100,2);" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3b3b4882g56f7g12dag4b9fgcf25e36c625d" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6f4e4107gbcdbg497egbaddgda1f010f5ec3" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d9021a0gb82bgbcb8ge41bgbb23b222a400" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d8+1d6+UnarmedMeleeAbilityModifier,Bludgeoning)" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Strength" />

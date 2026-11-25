@@ -23,6 +23,13 @@ data "StatusType" "INVISIBLE"
 using "INVISIBILITY"
 data "TickType" "StartTurn"
 
+new entry "GREATER_INVISIBILITY"
+type "StatusData"
+data "StatusType" "INVISIBLE"
+using "GREATER_INVISIBILITY"
+data "OnApplyFunctors" ""
+data "OnRemoveFunctors" ""
+
 new entry "SPIRITS_SHADE"
 type "StatusData"
 data "StatusType" "INVISIBLE"

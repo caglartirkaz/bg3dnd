@@ -43,7 +43,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Barbarian" />
         <field name="Level" type="ByteTableFieldDefinition" value="2" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DangerSense;RecklessAttack" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DangerSense;Barbarian_2_RecklessAttack" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0);" />
       </fields>
     </stat_object>
@@ -56,9 +56,9 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0);ActionResource(Rage,1,0)" />
-        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="32eee7d8-1b2f-4de5-b9ee-78fbd286c6ef;1434b384-f51c-4f78-ad7f-db0f13f5a3ee;07234f31-c239-4a57-aeb4-868f3e1a318e;8287c130-a3aa-4c88-bceb-be9d8fe1be84;2e585948-d775-451d-b58b-15b75321d11e;d6bf00fc-3518-4d63-ba8b-03532c1abc4d;d6db66be-cc60-4ebd-bf63-2a856bbfedaf;0e37e9bc-3909-49f4-8035-6d9736ad6867" />
+        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="32eee7d8-1b2f-4de5-b9ee-78fbd286c6ef;1434b384-f51c-4f78-ad7f-db0f13f5a3ee;07234f31-c239-4a57-aeb4-868f3e1a318e;676f7e88-e51e-48b0-8bac-ec69cd1a031c;8287c130-a3aa-4c88-bceb-be9d8fe1be84;2e585948-d775-451d-b58b-15b75321d11e;d6bf00fc-3518-4d63-ba8b-03532c1abc4d;d6db66be-cc60-4ebd-bf63-2a856bbfedaf;0e37e9bc-3909-49f4-8035-6d9736ad6867" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Barbarian_3_PrimalKnowledge" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(4f027368-7aa6-4a3a-a1ce-d5195ba2ba27,1)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(4f027368-7aa6-4a3a-a1ce-d5195ba2ba27,1,Barbarian_3_PrimalKnowledge)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -129,7 +129,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Barbarian" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Barbarian_9_BrutalStrike" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Barbarian_9_BrutalStrike;BrutalStrike_ForcefulBlow;BrutalStrike_HamstringBlow" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0);" />
       </fields>
     </stat_object>
@@ -429,7 +429,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Fractured_3_FaceOfRage;Fractured_3_FaceOfRage_Toggle_Push;Fractured_3_FaceOfRage_Toggle_Prone;Fractured_3_MaskOfCivility;MeleeUnarmedAttackBonus;Fractured_3_FaceOfRage_Toggle_Force" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(28657ca3-eab0-44d5-b1ac-1fae260dd486,1,MaskOfCivility)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(28657ca3-eab0-44d5-b1ac-1fae260dd486,1,Fractured_3_MaskOfCivility)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -452,6 +452,39 @@
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Fractured_10_CunningAndBrutal" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FFB22222" is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1073" />
+        <field name="UUID" type="IdTableFieldDefinition" value="b896ca4f-71ef-4977-8859-a51072c5b03a" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="eaf4acf0-4799-4c8d-8a30-8c5a2aa990e7" />
+        <field name="FSName" type="StringTableFieldDefinition" value="MuscleWizard" />
+        <field name="Level" type="ByteTableFieldDefinition" value="3" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="MuscleWizard_3_UnarguableWizardry;MuscleWizard_3_Cantrips" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1074" />
+        <field name="UUID" type="IdTableFieldDefinition" value="63c47d69-5f59-4c48-bdda-1d32a831d5dc" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="eaf4acf0-4799-4c8d-8a30-8c5a2aa990e7" />
+        <field name="FSName" type="StringTableFieldDefinition" value="MuscleWizard" />
+        <field name="Level" type="ByteTableFieldDefinition" value="6" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="MuscleWizard_6_Spells" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1075" />
+        <field name="UUID" type="IdTableFieldDefinition" value="96fe86a8-ef4d-44f7-b960-44362784b819" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="eaf4acf0-4799-4c8d-8a30-8c5a2aa990e7" />
+        <field name="FSName" type="StringTableFieldDefinition" value="MuscleWizard" />
+        <field name="Level" type="ByteTableFieldDefinition" value="10" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="MuscleWizard_10_MagicResistance" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -556,6 +589,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,1,4)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Bard_7_Countercharm" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -568,6 +602,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="AllowImprovement" type="BoolTableFieldDefinition" value="True" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,1,4)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -579,7 +614,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,1,4);ActionResource(SpellSlot,1,5)" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkillsExpertise(f974ebd6-3725-4b90-bb5c-2b647d41615d,2)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkillsExpertise(f974ebd6-3725-4b90-bb5c-2b647d41615d,2);SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -591,7 +626,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,1,5)" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(61f79a30-2cac-4a7a-b5fe-50c89d307dd6,1,0,BardCantrip,,,AlwaysPrepared)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(61f79a30-2cac-4a7a-b5fe-50c89d307dd6,1,0,BardCantrip,,,AlwaysPrepared);SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="BardicInspiration_d10;Bard_10_MagicalSecrets" />
       </fields>
     </stat_object>
@@ -604,6 +639,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,1,6)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -616,6 +652,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="AllowImprovement" type="BoolTableFieldDefinition" value="True" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -639,6 +676,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="6" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(c213ca01-3767-457b-a5c8-fd4c1dd656e2,1,0,BardSpells);AddSpells(3b45a71a-971b-41b2-806e-8560d4410b52)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Glamour_6_MantleOfMajesty" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -649,7 +687,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GlamourCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -660,7 +697,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GlamourCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -671,7 +707,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GlamourCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -682,7 +717,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GlamourCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -693,7 +727,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GlamourCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -704,7 +737,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GlamourCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -738,7 +770,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="LoreCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,0,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -749,7 +781,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="LoreCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,0,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -760,7 +792,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="LoreCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,2,1,BardMagicalSecrets)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,0,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -771,7 +803,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="LoreCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,0,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -782,7 +814,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="LoreCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,0,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -793,7 +825,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="LoreCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,0,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -829,7 +861,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ValorCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -840,7 +871,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ValorCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -851,7 +881,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ValorCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -862,7 +891,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ValorCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -873,7 +901,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ValorCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -884,7 +911,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ValorCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -919,7 +945,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SwordsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -930,7 +955,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SwordsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -941,7 +965,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SwordsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -952,7 +975,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SwordsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -963,7 +985,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SwordsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -974,7 +995,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SwordsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFDA70D6" is_substat="false">
@@ -1008,7 +1028,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DanceCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1019,7 +1038,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DanceCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1030,7 +1048,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DanceCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1041,7 +1058,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DanceCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1052,7 +1068,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DanceCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1063,7 +1078,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DanceCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -1098,7 +1112,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="MoonCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1109,7 +1122,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="MoonCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1120,7 +1132,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="MoonCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1131,7 +1142,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="MoonCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1142,7 +1152,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="MoonCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1153,7 +1162,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="MoonCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -1187,7 +1195,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SpiritsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1198,7 +1205,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SpiritsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1209,7 +1215,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SpiritsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1220,7 +1225,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SpiritsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1231,7 +1235,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SpiritsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1242,7 +1245,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="SpiritsCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -1276,7 +1278,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ChoreographyCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1287,7 +1288,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ChoreographyCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(75e04c40-be8f-40a5-9acc-0b5d59d5f3a6,1,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1298,7 +1298,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ChoreographyCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(bd71fffb-e4d2-4233-9a31-13d43fba36e3,2,1,BardSpells)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1309,7 +1308,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ChoreographyCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1320,7 +1318,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ChoreographyCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1331,7 +1328,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ChoreographyCollege" />
         <field name="Level" type="ByteTableFieldDefinition" value="12" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(858d4322-9e9f-4aa4-aada-9c68835dc6fe,1,1,BardMagicalSecrets)" />
       </fields>
     </stat_object>
     <stat_object color="#FFFFD700" is_substat="false">
@@ -1538,7 +1534,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(bbaf0bab-b0b3-44c9-a567-304e35c063c9,ClericLifeDomainSpells,,,AlwaysPrepared);AddSpells(36795b9e-f712-44a4-9c0f-eda1e78df9ab,,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DiscipleOfLife" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="LifeDomain_3_LifeDomainSpells;Life_3_PreserveLife;DiscipleOfLife" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1634,7 +1630,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(31037493-7a57-4dce-9412-4689c010199c,ClericLightDomainSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="WardingFlare" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="LightDomain_3_LightDomainSpells;Light_3_RadianceOfTheDawn;WardingFlare" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1730,7 +1726,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(9f603ac8-2e51-4ce9-b924-c8093148bdf5,ClericTrickeryDomainSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Trickery_3_InvokeDuplicity;InvokeDuplicityConcentration_Passive" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="TrickeryDomain_3_TrickeryDomainSpells;Trickery_3_BlessingOfTheTrickster;Trickery_3_InvokeDuplicity;InvokeDuplicityConcentration_Passive" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1828,7 +1824,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(921a657e-e210-4657-9e65-1e9748626354,ClericWarDomainSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="WarPriest;WarGodsBlessing" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="WarDomain_3_WarDomainSpells;War_3_WarPriest;WarPriest;WarGodsBlessing" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1872,7 +1868,6 @@
         <field name="FSName" type="StringTableFieldDefinition" value="WarDomain" />
         <field name="Level" type="ByteTableFieldDefinition" value="8" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(4935a640-e3ec-48f7-933b-512b72268e68,,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1935,7 +1930,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(2fbc1acc-ea80-4b61-9bed-e5e7dd50ad16,ClericKnowledgeDomainSpells,,,AlwaysPrepared);SelectSkillsExpertise(b0b9bc80-8468-4a53-b9ca-6d9146f23801,2,false)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Knowledge_3_BlessingsOfKnowledge;Knowledge_3_MindMagic" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="KnowledgeDomain_3_KnowledgeDomainSpells;Knowledge_3_BlessingsOfKnowledge;Knowledge_3_MindMagic" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2021,7 +2016,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(070e22ed-b6f9-44ee-befa-fe611c95cfee,ClericDeathDomainSpells,,,AlwaysPrepared);SelectSpells(86d4d2c3-56d9-4e78-ba6e-5fbbcde96438,1,0,Reaper,,,AlwaysPrepared);AddSpells(b4ef4e54-3f09-49b6-bbb4-5d1121bfb325,ClericDeathDomainSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Reaper;TouchOfDeath" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DeathDomain_3_DeathDomainSpells;Reaper;TouchOfDeath" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2107,7 +2102,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(dd2b48a8-3e62-435e-8107-0d48f51dc555,ClericNatureDomainSpells,,,AlwaysPrepared);SelectSkills(889d3b97-5975-4c1c-bcc3-925521935a65,1);SelectSpells(b8faf12f-ca42-45c0-84f8-6951b526182a,1,0,,,,AlwaysPrepared);AddSpells(cba2f112-697f-4611-ae1d-758bf25ab3fd,ClericNatureDomainSpells,,,AlwaysPrepared);AddSpells(28a930af-d2a0-4411-8018-c1b95d5d2f23,,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="AcolyteOfNature" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="NatureDomain_3_NatureDomainSpells;AcolyteOfNature" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2193,7 +2188,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(a05bd5e7-c815-4db7-9a21-66dc08d03e44,ClericTempestDomainSpells,,,AlwaysPrepared);AddSpells(0888d55d-6382-4149-9b62-90a9579b0ec4,ClericTempestDomainSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="WrathOfTheStorm;DestructiveWrath" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="TempestDomain_3_TempestDomainSpells;WrathOfTheStorm;DestructiveWrath" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2733,7 +2728,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,1,1);ActionResource(WildShape,2,0)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Druid_2_WildShape;Druid_2_WildShapeTempHP" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(2df1a00f-a66a-4240-a505-6a7835f2f1fa,,,,AlwaysPrepared)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(2df1a00f-a66a-4240-a505-6a7835f2f1fa,,,,AlwaysPrepared);AddSpells(ee08fae7-413a-4676-ba81-a956f07084c5,,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3001,7 +2996,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="CircleOfTheMoon" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="WildShape_Combat" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="CircleOfTheMoon_3_CircleOfTheMoonSpells;WildShape_Combat" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(716d591e-8cb4-49dc-928a-9b750b8c3acf,,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
@@ -3110,6 +3105,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(e568eca4-b5e1-4b67-83d6-d831adf05e23,,,,AlwaysPrepared);AddSpells(729670a8-da85-4fd2-9764-4dec636a275b,DruidCircleOfTheSporesSpells,,,AlwaysPrepared);AddSpells(4895c409-1850-42b1-a1d5-e9faf59296a9,DruidCircleOfTheSporesSpells,,,AlwaysPrepared)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="CircleOfTheSpores_3_CircleOfTheSporesSpells" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3267,7 +3263,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(2799765b-6707-4835-9f4c-ce5a99c2bccc,,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Sea_3_WrathOfTheSea" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="CircleOfTheSea_3_CircleOfTheSeaSpells;Sea_3_WrathOfTheSea" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3389,7 +3385,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="CircleOfTheUnbroken" />
         <field name="Level" type="ByteTableFieldDefinition" value="6" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Unbroken_6_ExtraAttack;ExtraAttack" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Unbroken_6_ExtraAttack" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3422,8 +3418,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="CircleOfTheUnbroken" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Unbroken_10_WarMagic;ExtraAttack_Warmagic;WarMagic" />
-        <field name="PassivesRemoved" type="StringTableFieldDefinition" value="ExtraAttack" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Unbroken_10_WarMagic" />
       </fields>
     </stat_object>
     <stat_object color="#FF9ACD32" is_substat="false">
@@ -3591,7 +3586,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="AllowImprovement" type="BoolTableFieldDefinition" value="False" />
-        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="1be5aa5a-e221-4f0e-a1bf-be25f5d23224;f507f7bc-3d1a-4034-9590-ddef5a05d5b3;e668c6f1-5149-4b10-ab7e-3637ed444066;58e63bc1-b176-412f-8b30-3cea9a647dbb;0a01dc6b-ab1a-4c0e-8a5e-4787fe1f2caf;b722614a-303f-411a-bb19-a1882ad1f4cc;1d23232f-cafb-4162-ac2a-a926fd6f734f;3d9e9113-46c7-4c81-bb20-93ad097588bc;b400e0f2-7824-4c8c-aebb-6124500e6988" />
+        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="1be5aa5a-e221-4f0e-a1bf-be25f5d23224;f507f7bc-3d1a-4034-9590-ddef5a05d5b3;e668c6f1-5149-4b10-ab7e-3637ed444066;58e63bc1-b176-412f-8b30-3cea9a647dbb;0a01dc6b-ab1a-4c0e-8a5e-4787fe1f2caf;b722614a-303f-411a-bb19-a1882ad1f4cc;1d23232f-cafb-4162-ac2a-a926fd6f734f;3d9e9113-46c7-4c81-bb20-93ad097588bc;8bd1da7b-9959-416d-b725-3837997285c0;659446a1-0ee1-4ed9-9cdb-7f85a6048fca;b400e0f2-7824-4c8c-aebb-6124500e6988" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);" />
       </fields>
     </stat_object>
@@ -4037,7 +4032,19 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RuneKnight_3_RuneCarver;RuneKnight_3_GiantsMight" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Rune,3,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(5af8047d-ced8-4558-8d38-3b91188f2e70,2,RuneKnight_3_RuneCarver)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(GiantsMight,2,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1076" />
+        <field name="UUID" type="IdTableFieldDefinition" value="5f350c3b-d4d5-4087-874f-9b3af8d2687e" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="b8a2b9b8-8c2e-47bd-aae9-35e191ec1162" />
+        <field name="FSName" type="StringTableFieldDefinition" value="RuneKnight" />
+        <field name="Level" type="ByteTableFieldDefinition" value="5" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(GiantsMight,1,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4049,7 +4056,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="7" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RuneKnight_7_RunicShield" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Rune,1,0);ActionResource(RunicShield,3,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(22922e4f-4e69-4287-a52e-1285d5c04434,1,RuneKnight_3_RuneCarver)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4060,7 +4067,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="RuneKnight" />
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(RunicShield,1,0)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(GiantsMight,1,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4072,7 +4079,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RuneKnight_10_GreatStature" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Rune,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(22922e4f-4e69-4287-a52e-1285d5c04434,1,RuneKnight_3_RuneCarver)" />
       </fields>
     </stat_object>
     <stat_object color="#FFA0522D" is_substat="false">
@@ -4106,6 +4113,76 @@
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Viking_10_CallOfTheNorthlands" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FFA0522D" is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1078" />
+        <field name="UUID" type="IdTableFieldDefinition" value="fbd458e9-0588-4a61-83d7-57e796bdb624" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="72d65cb1-8990-44be-b88c-af732b831bf6" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SorrowKnight" />
+        <field name="Level" type="ByteTableFieldDefinition" value="3" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="SorrowKnight_3_DespairingStrikes;SorrowKnight_3_SolemnGaze;SorrowKnight_3_SolemnGaze_Resource" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SorrowKnight,3,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1079" />
+        <field name="UUID" type="IdTableFieldDefinition" value="bfe6fb4a-be93-4d19-b1bb-94dfdc98f9a3" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="72d65cb1-8990-44be-b88c-af732b831bf6" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SorrowKnight" />
+        <field name="Level" type="ByteTableFieldDefinition" value="7" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="SorrowKnight_7_DreadedAppearance" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1080" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f1032623-8860-4485-8019-8b535566b70e" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="72d65cb1-8990-44be-b88c-af732b831bf6" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SorrowKnight" />
+        <field name="Level" type="ByteTableFieldDefinition" value="10" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="SorrowKnight_10_UnsettledStrikes" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SorrowKnight,1,0)" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FFA0522D" is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1081" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d3fc8711-b2fc-4a75-9487-0cf6cbcb2d90" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="ba0802bc-4196-4ff6-99f5-c46147a9a712" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Samurai" />
+        <field name="Level" type="ByteTableFieldDefinition" value="3" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Samurai_3_FightingSpirit" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(FightingSpirit,3,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(ea1680f2-2030-40cb-9d3c-ce0d7a82ed76,1,Samurai_3_BonusProficiency)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1082" />
+        <field name="UUID" type="IdTableFieldDefinition" value="8afc1c3a-f54c-47d7-8af1-13ebe757ae0a" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="ba0802bc-4196-4ff6-99f5-c46147a9a712" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Samurai" />
+        <field name="Level" type="ByteTableFieldDefinition" value="7" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Samurai_7_ElegantCourtier" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1083" />
+        <field name="UUID" type="IdTableFieldDefinition" value="845069c9-5d65-4f6a-a432-86c6f095d3e5" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="ba0802bc-4196-4ff6-99f5-c46147a9a712" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Samurai" />
+        <field name="Level" type="ByteTableFieldDefinition" value="10" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Samurai_10_TirelessSpirit" />
       </fields>
     </stat_object>
     <stat_object color="#FF008B8B" is_substat="false">
@@ -4155,7 +4232,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Monk" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="d8d9e1e3-cbd6-4240-ab1e-bd3626cb5532;22894c32-54cf-49ea-b366-44bfcf01bb2a;71637280-b294-4c33-9328-b0b77c74d662;acb94255-2c1e-4472-a707-4b58d183428f;e4ff8e22-91fb-45bc-98a6-30eff8ca794d;2a5e3097-384c-4d29-8d6e-054fdfd26b80;bf46d73f-d406-4cb8-9a1d-e6e758ca02c7;d5cd71d8-c615-43e3-8716-d33e8c992ec1" />
+        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="d8d9e1e3-cbd6-4240-ab1e-bd3626cb5532;22894c32-54cf-49ea-b366-44bfcf01bb2a;71637280-b294-4c33-9328-b0b77c74d662;acb94255-2c1e-4472-a707-4b58d183428f;e4ff8e22-91fb-45bc-98a6-30eff8ca794d;2a5e3097-384c-4d29-8d6e-054fdfd26b80;bf46d73f-d406-4cb8-9a1d-e6e758ca02c7;d5cd71d8-c615-43e3-8716-d33e8c992ec1;104c3a5e-294d-4a0e-8c17-974403a0d4ae" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(KiPoint,1,0);ActionResource(DeflectMissiles_Charge,1,0)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="DeflectMissiles;MeleeUnarmedAttackBonus" />
       </fields>
@@ -4679,6 +4756,110 @@
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(f80396e2-cb76-4694-b0db-5c34da61a478,0,1);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1084" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e0409c6c-0ff3-4386-b1f0-715ccdf44ee4" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="3" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Pride_3_BruisedEgo;Pride_3_AssertiveAttacker" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(8729409e-c60b-4f81-a0a0-a359819e5258,1,Pride_3_TallTales)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1085" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d04e6415-2042-4d74-9a0f-4eaf868f59e7" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="4" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1086" />
+        <field name="UUID" type="IdTableFieldDefinition" value="47b64369-1ed5-4fb8-9602-40e764155d87" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="5" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1087" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a52ea4cc-8776-4506-812e-7b869a890c3a" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="6" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Pride_6_IrrationalRetaliation;Pride_6_RedoubledEfforts" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1088" />
+        <field name="UUID" type="IdTableFieldDefinition" value="447cdfa8-66a3-48ff-988a-1e28c2fa2f1e" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="7" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1089" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e791ef41-979c-4933-a271-0015d15111b6" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="8" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1090" />
+        <field name="UUID" type="IdTableFieldDefinition" value="08f18f72-3aaf-4e0f-ac27-421dc9f89f55" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="9" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1091" />
+        <field name="UUID" type="IdTableFieldDefinition" value="5115273c-e969-4ffd-bf39-e89b778f5535" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="10" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1092" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a139e926-bcb8-4c05-86fd-a8b0417e39dd" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="11" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Pride_11_EverPrideful" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1093" />
+        <field name="UUID" type="IdTableFieldDefinition" value="dd540c9b-081a-48fd-833e-eeadf1bb057d" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="4911b216-1c38-4537-bf32-13c41c14406b" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Pride" />
+        <field name="Level" type="ByteTableFieldDefinition" value="12" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFFFA500" is_substat="false">
       <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_509" />
@@ -4859,7 +5040,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(660eb07b-ea07-4ff1-91e7-7ca44694dbe7,OathSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oath_Devotion_Tenents" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Devotion_3_DevotionSpells;Devotion_3_SacredWeapon;Oath_Devotion_Tenents" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4914,7 +5095,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(de27ac05-a6d2-4c77-8bc9-1611344f6370,OathSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oath_Ancients_Tenents" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Ancients_3_AncientsSpells;Ancients_3_NaturesWrath;Oath_Ancients_Tenents" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4969,7 +5150,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(5f73341d-36d7-4960-a5b2-4f916ec5e4b9,OathSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oath_Vengeance_Tenents" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Vengeance_3_VengeanceSpells;Vengeance_3_VowOfEnmity;Oath_Vengeance_Tenents" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5024,7 +5205,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(04454ba7-6ad0-430f-9005-4a14602bb436,OathSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oath_Crown_Tenents" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Crown_3_CrownSpells;Oath_Crown_Tenents" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5504,7 +5685,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="GloomStalker" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DreadAmbusher;SuperiorDarkvision;GloomStalker_3_UmbralSight" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="GloomStalker_3_GloomStalkerSpells;DreadAmbusher;SuperiorDarkvision;GloomStalker_3_UmbralSight" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(5ea6abd7-3e02-4e8d-9220-8a400e0019a4,,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
@@ -5832,7 +6013,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Rogue" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="a8000751-dadf-4c82-8273-ff5b00e28cdc;ede4778e-7602-440f-9075-b4bc8dc31cea;b53a8061-f31d-4985-adfe-d4d691a918d9;94def2b4-eabb-4da2-baae-6dc366e87d82;eeb1f97b-7cc4-4720-b2a8-bf8cbb4dc76e;e0613554-075a-48ac-8c74-a051d57d4a39;5764faec-f81c-4708-a652-15b3459715e8;f87d7b0e-bc56-4f22-b347-9ef63bfa5220;32c7b8df-a6ec-4848-a9db-c0dce781beb9" />
+        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="a8000751-dadf-4c82-8273-ff5b00e28cdc;ede4778e-7602-440f-9075-b4bc8dc31cea;b53a8061-f31d-4985-adfe-d4d691a918d9;94def2b4-eabb-4da2-baae-6dc366e87d82;eeb1f97b-7cc4-4720-b2a8-bf8cbb4dc76e;e0613554-075a-48ac-8c74-a051d57d4a39;f6a59c66-01a0-4ed1-9dae-f0e5e11681a0;5764faec-f81c-4708-a652-15b3459715e8;f87d7b0e-bc56-4f22-b347-9ef63bfa5220;32c7b8df-a6ec-4848-a9db-c0dce781beb9" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Rogue_3_SteadyAim;DexterityBasedUnarmedAttack_Passive" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);" />
       </fields>
@@ -5929,6 +6110,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Rogue_11_ImprovedCunningStrike;ImprovedCunningStrike_Poison;ImprovedCunningStrike_Trip;ImprovedCunningStrike_Withdraw" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6191,6 +6373,8 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Soulknife,2,0)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Soulknife_5_HomingStrikes" />
+        <field name="PassivesRemoved" type="StringTableFieldDefinition" value="Soulknife_3_HomingStrikes" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6203,6 +6387,18 @@
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Soulknife_9_PsychicTeleportation;Soulknife_9_PsychicVeil" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Soulknife,2,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1077" />
+        <field name="UUID" type="IdTableFieldDefinition" value="95142f59-5bc6-40b2-bb52-78cd98c3eb57" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="abc7b271-82a1-4139-9653-4c90a7984a38" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Soulknife" />
+        <field name="Level" type="ByteTableFieldDefinition" value="11" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Soulknife_11_HomingStrikes" />
+        <field name="PassivesRemoved" type="StringTableFieldDefinition" value="Soulknife_5_HomingStrikes" />
       </fields>
     </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
@@ -6226,6 +6422,17 @@
         <field name="Level" type="ByteTableFieldDefinition" value="9" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="DeadThree_9_StrikeFear;CunningStrike_Terrify" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1072" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a8f3d75a-4ccc-4bb7-95c3-748d6ebc1bea" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="60cd0d4d-532d-4a1c-bc6e-1bc2ca458db8" />
+        <field name="FSName" type="StringTableFieldDefinition" value="DeadThree" />
+        <field name="Level" type="ByteTableFieldDefinition" value="11" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="ImprovedCunningStrike_Terrify" />
       </fields>
     </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
@@ -6488,7 +6695,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="DraconicBloodline" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DraconicResilience" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DraconicBloodline_3_DraconicBloodlineSpells;DraconicResilience" />
         <field name="Boosts" type="StringTableFieldDefinition" value="IncreaseMaxHP(ClassLevel(Sorcerer))" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(c69c33a2-671c-46e1-a92c-656fe64ed447,1,DraconicAncestry);AddSpells(f2edc485-d2db-46dd-a0fa-df40578e1fdd,,,,AlwaysPrepared)" />
       </fields>
@@ -7085,7 +7292,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedWarlockSpellSlotLevel1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(WarlockSpellSlot,1,1);ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(SimpleWeapons)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(WarlockSpellSlot,1,1);ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(SimpleWeapons);" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(f5c4af9c-5d8d-4526-9057-94a4b243cd40,2,0,WarlockCantrip,,,AlwaysPrepared);SelectSpells(24c2b246-bb86-47ed-b85e-24dc6695b6ca,2,0,WarlockSpell);SelectPassives(8d8ac513-c7c8-4f8b-b67f-5a9a14741aae,1,WarlockInvocations);SelectSkills(675236ba-c3cc-44ec-a58b-0e46351c85bd,2);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1)" />
       </fields>
     </stat_object>
@@ -7098,7 +7305,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedWarlockSpellSlotLevel1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(WarlockSpellSlot,1,1);Proficiency(LightArmor);Proficiency(SimpleWeapons)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(WarlockSpellSlot,1,1);Proficiency(LightArmor);Proficiency(SimpleWeapons);" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(f5c4af9c-5d8d-4526-9057-94a4b243cd40,2,0,,,,AlwaysPrepared);SelectSpells(24c2b246-bb86-47ed-b85e-24dc6695b6ca,2,0);SelectPassives(8d8ac513-c7c8-4f8b-b67f-5a9a14741aae,1,WarlockInvocations);" />
         <field name="IsMulticlass" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -7397,7 +7604,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(835aeca7-c64a-4aaa-a25c-143aa14a5cec)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DarkOnesBlessing" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Fiend_3_FiendSpells;DarkOnesBlessing" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7900,7 +8107,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="UndeadPatron" />
         <field name="Level" type="ByteTableFieldDefinition" value="6" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UndeadPatron_6_GraveTouched" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UndeadPatron_6_GraveTouched;UndeadPatron_6_ArcaneNecrosis" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7986,7 +8193,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice06,1,0);ActionResource(SpellSlot,1,1);ActionResource(SpellSlot,2,2);ActionResource(ArcaneRecoveryPoint,1,0)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel2" />
-        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="e6a0eb75-7a01-4f40-8563-24ba2615e99b;8047cf29-2c79-4f12-a4bf-d965a023be63;7a3feb8d-dda7-46ec-9029-1f302f537432;7577b0e1-a517-4f82-8f72-05a227dc5e88;46d31950-6917-444e-ac87-706702825215;c059dca1-c17d-4dce-8260-83ede5070eac;436c9e1a-3a39-48dd-b753-7cee1bd19c00;fbb8347b-20e3-4846-ba91-0552cd12fc5f;a12f2924-30b4-4185-9db9-2c5b383ff449" />
+        <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="e6a0eb75-7a01-4f40-8563-24ba2615e99b;8047cf29-2c79-4f12-a4bf-d965a023be63;7a3feb8d-dda7-46ec-9029-1f302f537432;7577b0e1-a517-4f82-8f72-05a227dc5e88;46d31950-6917-444e-ac87-706702825215;c059dca1-c17d-4dce-8260-83ede5070eac;436c9e1a-3a39-48dd-b753-7cee1bd19c00;fbb8347b-20e3-4846-ba91-0552cd12fc5f;1afe7574-c6e2-4f11-83e0-146e81685efb;a12f2924-30b4-4185-9db9-2c5b383ff449" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(80c6b070-c3a6-4864-84ca-e78626784eb4,2,0)" />
       </fields>
     </stat_object>
@@ -9172,6 +9379,124 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
       </fields>
     </stat_object>
+    <stat_object color="#FF0000FF" is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1052" />
+        <field name="UUID" type="IdTableFieldDefinition" value="234566b5-9ed6-43d5-b48c-5f3cf594db02" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="3" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,4,0)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Sangromancer_3_FullBlooded" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(398d9fdb-0101-4226-b2eb-08a2dae9accb,2,0,Wizard_3_Savant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1053" />
+        <field name="UUID" type="IdTableFieldDefinition" value="3616323d-7c63-4cf3-be33-1f096fbeabda" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="4" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1054" />
+        <field name="UUID" type="IdTableFieldDefinition" value="dedc8fff-5ecd-4348-9b9c-2d7af6d13530" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="5" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(398d9fdb-0101-4226-b2eb-08a2dae9accb,1,0,Wizard_3_Savant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1055" />
+        <field name="UUID" type="IdTableFieldDefinition" value="6f5bd422-9886-442c-bc57-734a40fad7f3" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="6" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Sangromancer_6_SanguineVigor" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1056" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ff563e2b-029c-4733-90e4-edd8e8f0093a" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="7" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(398d9fdb-0101-4226-b2eb-08a2dae9accb,1,0,Wizard_3_Savant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1057" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f13300fd-a301-41cc-b9a8-2fc3551a2f68" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="8" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1058" />
+        <field name="UUID" type="IdTableFieldDefinition" value="67757b93-726c-4259-813b-e88f95cfae2b" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="9" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(398d9fdb-0101-4226-b2eb-08a2dae9accb,1,0,Wizard_3_Savant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1059" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d5135dfb-0dd6-49e9-a9eb-241d73c49559" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="10" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Sangromancer_10_BloodForBlood" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1060" />
+        <field name="UUID" type="IdTableFieldDefinition" value="92ec03ac-5f88-43f4-855b-563df7bcd6df" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="11" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(398d9fdb-0101-4226-b2eb-08a2dae9accb,1,0,Wizard_3_Savant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1061" />
+        <field name="UUID" type="IdTableFieldDefinition" value="8b39d11c-d839-46ef-8eaf-5996c58c6edf" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="bd5f7880-233d-4ce5-8833-636988444183" />
+        <field name="FSName" type="StringTableFieldDefinition" value="Sangromancer" />
+        <field name="Level" type="ByteTableFieldDefinition" value="12" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF1E90FF" is_substat="false">
       <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_793" />
@@ -9189,6 +9514,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ProficiencyBonus(SavingThrow,Constitution);ProficiencyBonus(SavingThrow,Intelligence);Proficiency(SimpleWeapons);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(d5f17616-b3cf-47ff-b898-3e37c3961034,2,0,,,,AlwaysPrepared);SelectSkills(365fb93e-1e01-431e-b98b-30e8a326f42a,2);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_1_TinkersMagic" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9202,6 +9528,7 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(d5f17616-b3cf-47ff-b898-3e37c3961034,2,0,,,,AlwaysPrepared);SelectSkills(365fb93e-1e01-431e-b98b-30e8a326f42a,1);" />
         <field name="IsMulticlass" type="BoolTableFieldDefinition" value="True" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_1_TinkersMagic" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10166,7 +10493,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="11" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(1dbdafe6-448d-4226-98a1-9007650a995f,1);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(1dbdafe6-448d-4226-98a1-9007650a995f,1,Illrigger_11_TerrorizingForce);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11187,7 +11514,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_FaerieFire" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11199,7 +11525,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_MistyStep" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11224,7 +11549,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Longstrider" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11236,7 +11560,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_PassWithoutTrace" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11260,7 +11583,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_IceKnife" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11272,7 +11594,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_GustOfWind" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11328,7 +11649,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_FaerieFire" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11340,7 +11660,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Darkness" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11364,7 +11683,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_FaerieFire" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11376,7 +11694,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Darkness" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11515,7 +11832,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_RayOfSickness" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11527,7 +11843,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_HoldPerson" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11551,7 +11866,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_FalseLife" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11563,7 +11877,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_RayOfEnfeeblement" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11587,7 +11900,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_HellishRebuke" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11598,8 +11910,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ZarielTiefling" />
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Darkness" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Darkness_FiendishLegacy" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11634,7 +11945,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_FaerieFire" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11646,7 +11956,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_MistyStep" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11669,7 +11978,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Longstrider" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11681,7 +11989,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_PassWithoutTrace" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11704,7 +12011,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_FaerieFire" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11716,7 +12022,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Darkness" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11741,7 +12046,6 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_Jump" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11752,8 +12056,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Githyanki" />
         <field name="Level" type="ByteTableFieldDefinition" value="5" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_MistyStep" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2);" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="RaceSpell_MistyStep_GithyankiPsionics" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11974,6 +12277,126 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Dhampir_1_TraceOfUndeath;Dhampir_1_VampiricBite" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement,1.5,0)" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF483D8B" is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1062" />
+        <field name="UUID" type="IdTableFieldDefinition" value="1b22cc54-905c-4184-abed-da550bd14f79" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="3" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY);ActionResource(HitPointDice08,2,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,3,0,,,,AlwaysPrepared);SelectSpells(22a5a7dd-b869-4b58-812c-74344a0df44e,3,0,SanguineThiefSpells)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel1;SanguineThief_3_StolenPower;SanguineThief_3_StealBlood" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1063" />
+        <field name="UUID" type="IdTableFieldDefinition" value="16e35d1d-6eca-4cbd-9ec6-bb705224a397" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="4" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(22a5a7dd-b869-4b58-812c-74344a0df44e,1,1,SanguineThiefSpells)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1064" />
+        <field name="UUID" type="IdTableFieldDefinition" value="b92d912c-8f54-4f40-8a01-fa1af467f801" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="5" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(22a5a7dd-b869-4b58-812c-74344a0df44e,0,1,SanguineThiefSpells)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1065" />
+        <field name="UUID" type="IdTableFieldDefinition" value="3a428a9e-5f89-4aac-8697-866a027c3f1c" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="6" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(22a5a7dd-b869-4b58-812c-74344a0df44e,0,1,SanguineThiefSpells)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1066" />
+        <field name="UUID" type="IdTableFieldDefinition" value="420da5e4-0d24-465e-b4e0-eeca48cd67f0" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="7" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,1);ActionResource(SpellSlot,2,2);ActionResource(HitPointDice08,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6fa0def5-0a99-4c43-bea1-215d54a21558,1,1,SanguineThiefSpells)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1067" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c0006a90-62e7-4436-b07e-3f69cc1c0ec1" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="8" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6fa0def5-0a99-4c43-bea1-215d54a21558,1,1,SanguineThiefSpells)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1068" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c750d360-a706-49c5-a064-4093d6032c70" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="9" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6fa0def5-0a99-4c43-bea1-215d54a21558,0,1,SanguineThiefSpells)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="SanguineThief_9_BloodyBlades" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1069" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c45a5a02-6389-4ba5-8dba-a4befbbe5ab5" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="10" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,2)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6fa0def5-0a99-4c43-bea1-215d54a21558,1,1,SanguineThiefSpells);SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,1,0,,,,AlwaysPrepared)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1070" />
+        <field name="UUID" type="IdTableFieldDefinition" value="27f78c71-fb8c-4382-a08a-c6dc33b477e8" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="11" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6fa0def5-0a99-4c43-bea1-215d54a21558,1,1,SanguineThiefSpells)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_1071" />
+        <field name="UUID" type="IdTableFieldDefinition" value="852a9218-b8d3-49ed-8929-6d7ae1dfbccd" />
+        <field name="TableUUID" type="GuidTableFieldDefinition" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9" />
+        <field name="FSName" type="StringTableFieldDefinition" value="SanguineThief" />
+        <field name="Level" type="ByteTableFieldDefinition" value="12" />
+        <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6fa0def5-0a99-4c43-bea1-215d54a21558,0,1,SanguineThiefSpells)" />
       </fields>
     </stat_object>
   </stat_objects>

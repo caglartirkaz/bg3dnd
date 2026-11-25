@@ -27,7 +27,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="beb90e41-bdda-4a05-966a-d792fb0eb618" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HitPointDice06" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he7cabbf1ge807gac91g4abcgfb35ab2c9647" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8bfb7f80g721ag09e2gdb7dg65a174f7dcc5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hccd9a187g5ef0g2ac6g358dg004b907a372c" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -38,7 +38,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="aa73a714-2d60-4c9a-be53-029a56c4de69" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HitPointDice08" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5ef2c7b9g9a55g39f5g3136gac436a7a1d84" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h67791a1age70fg0b79gb82fgb57afe86a787" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hccd9a187g5ef0g2ac6g358dg004b907a372c" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -49,7 +49,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="8ac19d26-b815-4b92-a2e8-ae255ec5d47f" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HitPointDice10" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc0a574f2g927fg6104gda6dg115f48564c90" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9d8184d6gf0c0ga54fg90cdgd24b60276c11" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hccd9a187g5ef0g2ac6g358dg004b907a372c" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -83,6 +83,27 @@
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_133" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a8f1bd6a-4852-4380-94df-c804c2c7296c" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="BloodWisp" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6cfafd49g4db7g407ag83e5g60a9a685bef1" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_134" />
+        <field name="UUID" type="IdTableFieldDefinition" value="dc5d7f06-92fd-454b-9ebe-116d1504b5de" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="BloodWispTurn" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA52A2A" is_substat="false">
       <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_25" />
@@ -92,23 +113,45 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
-        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_127" />
-        <field name="UUID" type="IdTableFieldDefinition" value="81c91b5d-1f84-4f3d-839e-3a02e31ec75e" />
-        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RecklessAttack" />
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_26" />
+        <field name="UUID" type="IdTableFieldDefinition" value="20256438-c967-424c-bd65-3d91ea98f229" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="WarriorOfTheGods" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8561dec8g58feg3afcgc909g7b495a11aeec" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5059c8f8g9435g5e50g19c7g899613e62b54" version="1" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_146" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a7d66caf-12c0-4173-9562-b97f9ff96830" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="ConsumeDarkness" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he97e3b0fg6f9cg22aag0fc7gb7945f9ceb17" version="2" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_147" />
+        <field name="UUID" type="IdTableFieldDefinition" value="17bddf71-35cd-4b42-bf7a-48f07df35441" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="MuscleWizardCantrip" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
         <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
-        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_26" />
-        <field name="UUID" type="IdTableFieldDefinition" value="20256438-c967-424c-bd65-3d91ea98f229" />
-        <field name="NameFS" type="FixedStringTableFieldDefinition" value="WarriorOfTheGods" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9ae5d499g6937g51d5g2d3eg9854133655cd" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5059c8f8g9435g5e50g19c7g899613e62b54" version="1" />
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_148" />
+        <field name="UUID" type="IdTableFieldDefinition" value="cc3f28a5-931b-4d4c-a55d-9af87c3696c5" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="MuscleWizardShield" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
-        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
       </fields>
     </stat_object>
     <stat_object color="#FFEE82EE" is_substat="false">
@@ -122,9 +165,9 @@
       <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_57" />
         <field name="UUID" type="IdTableFieldDefinition" value="707b34bf-aa14-461c-8a38-19bd0ee9b76e" />
-        <field name="NameFS" type="FixedStringTableFieldDefinition" value="LunarVitality" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc939b12eg2ee5g197bgc522ga5abc592a4b0" version="1" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="LunarVitalityTurn" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
       </fields>
     </stat_object>
     <stat_object color="#FFFFD700" is_substat="false">
@@ -142,8 +185,8 @@
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h12e63398gc863ged08g09d8g9e2fffc91af3" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h62870381g3b8dgbb2cgfc78gf6ba26bd778f" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2830ddb0g6112g4557gb701gaaa65998837b" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdfa5c2e4ge64ag4e66g8c04gd211d1e1762f" version="3" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -151,7 +194,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_2" />
         <field name="UUID" type="IdTableFieldDefinition" value="556776f2-e8ef-44e4-8f9d-12098c0da6f5" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="WardingFlare" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h772e3772g49fdg8cf4g0f02g893153584b30" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1ae0fb50ge66ag446cg93aegca2fafe166e1" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c1ab5a0g8a40g1755g2eacg01f53db2903f" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
@@ -163,8 +206,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_4" />
         <field name="UUID" type="IdTableFieldDefinition" value="30cca4c5-a808-4c96-bd1c-f57bbb92dc1d" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="WarPriestActionPoint" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7ea2f219gec23g1a96ga5efgce5d1bc88951" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha96c97feg6fd1gc562g799fgde13a4800459" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8cc0935fg68b5g47f8ga3b5gca464609021c" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1839885agdd92g42a6gac45gf96f9ea0eda0" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -175,7 +218,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_74" />
         <field name="UUID" type="IdTableFieldDefinition" value="9a8fa384-30b8-4c08-a731-6fa41ed7dac9" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="PlanarReach" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9ce455eag578bgd8baged3cg2295ac52dd7b" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2358cb4g9ac5g070fg4962g945473af7540" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -186,7 +229,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_92" />
         <field name="UUID" type="IdTableFieldDefinition" value="3681bdb6-affb-4c73-88e8-5aa904fb1b48" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="VisionsOfAnnihilation" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h35cd62dfga45eg5034g1f95gaecba58e13b1" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h28e871c2gfcbag2b14g8a07g144683a3a46e" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -197,7 +240,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_93" />
         <field name="UUID" type="IdTableFieldDefinition" value="c0fda9c8-a148-4863-b1ad-04f20f83441f" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="SentinelAtDeathsDoor" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h75e81993g498fgad1ag49c0g16b6f5c596f1" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h345ec71fg8b14gc4a2ge4f4g2ae275d3a891" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -208,7 +251,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_98" />
         <field name="UUID" type="IdTableFieldDefinition" value="b6f7d2e0-96fd-47c5-a876-38cd6550974a" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="FadeToBlack" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7eca827eg60a1g2e15ga615g5750ad9f5621" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc2dd73deg615cg8bd1g4aeagcf05e9e5d0ff" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -230,7 +273,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_119" />
         <field name="UUID" type="IdTableFieldDefinition" value="ff37894d-a30e-4e9d-b815-d71fff5cb84a" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ChromaticAffinity" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4b5feaf6g9b01g5ee4gd966g55a524693904" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h917c7e4ag19b5g9911g778dgac0c75a9bba9" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -257,8 +300,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_19" />
         <field name="UUID" type="IdTableFieldDefinition" value="68542019-178b-4f43-b9d3-51ab8e7b286b" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="WildShape" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb670c3bdg0b18g5834g24e2gce9406adf925" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e2c2a49gb8a7g78d8gf687gb0cdc6987be7" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h45705dcag8d68g4422gbc7bg84c727aaf1b7" version="3" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha585d015g08f6g4c58ga0cdg5770377eb7e8" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -281,7 +324,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_85" />
         <field name="UUID" type="IdTableFieldDefinition" value="378af9c4-9b0d-44e4-a789-29f1673d22f3" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="Balm" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2871d8a1gc38dg55beg842agaf4d3298bdd3" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8ae6911fg454ag4837gb124g3854cf3dde9a" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -291,7 +334,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_86" />
         <field name="UUID" type="IdTableFieldDefinition" value="8045b053-783c-41e8-8d7c-e4afa80b839a" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HiddenPaths" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h90bafc33g2849g9ffbg6757g0471be69d9b7" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h447397a3g875fgc842g106dg4b2c03ef1b5b" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -320,7 +363,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_9" />
         <field name="UUID" type="IdTableFieldDefinition" value="d0c61397-2468-474a-ad28-de2dec6f7a72" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HeroicWarrior" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h40d89fa7ga96bgd2a5g9917g93f8ac20286b" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hee930e39g569egbf9bgf8d4gce1dcff3b5cd" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
         <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
@@ -331,7 +374,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_30" />
         <field name="UUID" type="IdTableFieldDefinition" value="8d4780d4-b24c-4d03-b5c2-612a4e4f2605" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="PsiWarrior" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h50cf5378ga381gc18fg0f16g6bba3d2edf30" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h00d90ea3g3a77g156ege571g7795f88dc0b3" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -350,9 +393,69 @@
     <stat_object is_substat="false">
       <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_67" />
-        <field name="UUID" type="IdTableFieldDefinition" value="1fa11c9b-ab06-41ab-b404-92cb4dc27830" />
-        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Rune" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h59e2bd3dg4c8fgb3e9g4be1g17c0354f71d2" version="1" />
+        <field name="UUID" type="IdTableFieldDefinition" value="34d749af-e793-4ad2-ba4f-6b35ec43148a" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="GiantsMight" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha4dc5a17g4a69gb755g889cg187ead2dfb7f" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_149" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d29701f6-6a9e-4b36-8e6c-4e6aef15ec75" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneKnight_Cloud" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hee38303dg6245g8ae7gacaegab26a9db9d7e" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_127" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e6291d03-72bc-4665-a2f1-b8f37af77a9c" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneKnight_Fire" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h06dee418g7023gcae2g1dd4g7246a7a21faf" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_150" />
+        <field name="UUID" type="IdTableFieldDefinition" value="3611c325-0de4-4e85-af1b-a02d821080eb" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneKnight_Frost" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h99fb6d15gdad4gf9ebgb1f5gfc423b34bdf4" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_151" />
+        <field name="UUID" type="IdTableFieldDefinition" value="2cafc299-9313-440d-bbe5-2087ec3e2627" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneKnight_Stone" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf38075b4gdadag2724gb8e9g2335567b5d4b" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_152" />
+        <field name="UUID" type="IdTableFieldDefinition" value="74ac04a1-6b39-46b1-87b0-6964d602721c" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneKnight_Hill" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8dba15a1g192ege646ge38fg51559f39db73" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_153" />
+        <field name="UUID" type="IdTableFieldDefinition" value="2b25b072-a711-4a72-a50a-38904a25abb2" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneKnight_Storm" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3d68e61ag18degff1egcb3cg93abd525a72f" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -363,6 +466,37 @@
         <field name="UUID" type="IdTableFieldDefinition" value="4ae560b0-c5a0-4bf9-829a-f813993aebd7" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="RunicShield" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hffe0a439g2edag0f4bg85dbg933db0b1a8b0" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_144" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e5cd29ca-d2e4-43de-9c4e-dc06bc05d3ce" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="SorrowKnight" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6a7d9af1g8b17g80b3g8939g045e8abab508" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_157" />
+        <field name="UUID" type="IdTableFieldDefinition" value="2f3ed415-36a8-414d-8095-36c2fab01230" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="EmpatheticInquiry" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h21355af6g8e57g4f05gaaafg8360ff7b6cce" version="1" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_160" />
+        <field name="UUID" type="IdTableFieldDefinition" value="075a9e27-c43a-454f-8d3d-3d36e02813ca" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="FightingSpirit" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0b793cd8g0f83g4f2dg9f33g691fbf68deef" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -379,7 +513,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_11" />
         <field name="UUID" type="IdTableFieldDefinition" value="d2a63444-2f8d-42bb-89f1-2fe6efea1536" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="WholenessOfBody" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbe92a07bg1800gd2e8g079fg1e0f39ce73ce" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h74568d66g69ffg454bga0e4gfee4722858d9" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -419,6 +553,23 @@
     </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_155" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d5fe4538-fb43-49d5-b706-497276388786" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="__PALADIN__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_156" />
+        <field name="UUID" type="IdTableFieldDefinition" value="dfe9276d-3045-4028-8fd8-6607db896aed" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="PaladinsSmite" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF006400" is_substat="false">
+      <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_13" />
         <field name="UUID" type="IdTableFieldDefinition" value="4c3ed561-7036-4a6b-aa01-1e1c2174f186" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="__RANGER__" />
@@ -441,7 +592,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_15" />
         <field name="UUID" type="IdTableFieldDefinition" value="8cbbc134-b358-4e45-96b2-77df1e340be8" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="Tireless" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3229a845gf19dg1318g1141gf2138b76791c" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h18c4df3eg4eabg12a1gbab7g044c7be445a5" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h304ba6eegcc14g44c6g7640g0b3b0cf81a62" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
@@ -475,7 +626,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_34" />
         <field name="UUID" type="IdTableFieldDefinition" value="e73a6a89-0730-40fd-80b7-43059406383a" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="MistyStep" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hca8dab54g1bbegcd4bg350agf4c1e9eb7523" version="2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3b2b5d8agc531g4cb9g98b4g63c0e56320a9" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
@@ -486,7 +637,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_58" />
         <field name="UUID" type="IdTableFieldDefinition" value="95ea1262-7759-475b-84e1-7a57d6e51799" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ChillingRetribution" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2dc72da7geb6fg6757g65b9g28c64f77f068" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd373a822gfb21g38dfge5a8g77c001185e3a" version="2" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -496,7 +647,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_108" />
         <field name="UUID" type="IdTableFieldDefinition" value="b1a4d984-63a8-46df-ba4a-2fb5193eb356" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="RangersCompanion" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4bde7d56g0a2fg316bgdb44gef6cda0de1b1" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5feecb41gdbe1gef09gb9dbg3d32f331a0f6" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h72243c73g089cge11bg923dgf4b6e05bcaf5" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -525,7 +676,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_59" />
         <field name="UUID" type="IdTableFieldDefinition" value="d12ddb57-7213-411d-9053-52200293e1fc" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="Bloodthirst" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha452dc39g9152gfd66g823bg912ea1d1d763" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2079af54g4157g4073g9d29g852270793d60" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -547,8 +698,19 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_102" />
         <field name="UUID" type="IdTableFieldDefinition" value="7f987cdb-844d-46af-b521-142b6e03f477" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="Web_ArachnoidStalker" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h926cffe9g58dage0bfge255g5763afb48ab1" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5afda7bdg9878g4dbcgbc7bg34808bf52d36" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7cc9c7a3g7fbcga1fbg2066g70dad117ebee" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_136" />
+        <field name="UUID" type="IdTableFieldDefinition" value="77fd4b90-31ed-4ada-95ff-2ba739aab878" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="StealBlood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdabc148bg5d98g401fg8800g10a80074789e" version="1" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -568,8 +730,8 @@
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf7441cebg5087gb813g35d8g6732e3fae8e6" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8b175862g0d58g482ag2d06g7b4654769d66" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb4557cd6g4b5bg494fgbaeag88df26416060" version="3" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc3cb9a24g2714g46f1gb026g3cf7426738b5" version="2" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -577,7 +739,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_20" />
         <field name="UUID" type="IdTableFieldDefinition" value="00a07211-42df-43a6-b6e3-de597b6f18c1" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="InnateSorcery" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h59e594d8g8dd2ga3b4gd22fgc151ebfb31cd" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h82f19e57gbf88g3a8bg03e7g5886ec5f6ac0" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5c2324bag11d4g3d36g7a4eg5a90c1b041a2" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -589,7 +751,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_37" />
         <field name="UUID" type="IdTableFieldDefinition" value="2aee1bed-8a99-4cdb-abcf-873257f0c2ab" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="RestoreBalance" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdcacc812gc374g969dg7744ge4d90251ef2c" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfd40eb1dg31b8ge687g72f6g0d0e8189a3d0" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -600,8 +762,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_38" />
         <field name="UUID" type="IdTableFieldDefinition" value="733e3365-082c-4a0a-8df9-98273c23186e" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="TidesOfChaos" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h244e3990gdb04g5925g28c5g71c83b2f29f9" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h552c9325gee4bg961cg2d50g7acb0983f1ce" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h907d7df1gad07g417agaa01gee71c256fa1c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h054d7417g8e5dg4e3ag83fdga6d9e2de4bab" version="1" />
         <field name="MaxValue" type="IntegerTableFieldDefinition" value="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -612,7 +774,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_101" />
         <field name="UUID" type="IdTableFieldDefinition" value="25f3581d-9883-4f4f-890d-8ad89f6fa557" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="FavoredByTheGods" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2ceb783bg27f3gbe5bg3040gf2bed484fd0e" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc42ce789g281bg29d8gca00g60263a259a8c" version="2" />
         <field name="MaxValue" type="IntegerTableFieldDefinition" value="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
       </fields>
@@ -649,7 +811,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_41" />
         <field name="UUID" type="IdTableFieldDefinition" value="b968883a-cfcd-480f-a72e-d25ec58312b0" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HealingLight" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h58ef9ee0gc980ga2beg9382g25dbf67b4b32" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf6fabff6g83a2gbd76gb861g272a6aa3b80c" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -673,7 +835,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="20bd66e3-ef8e-4fc0-af79-7fc5aa766a46" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ArmorOfHexes" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h338cdd4dg57cdg382agd382g6e2930e3713f" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h16aa8ef8g9057g8804g10e3g6c754af3589d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf03aeb95g5dbbg3147g324cg388502cbfe2e" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -684,7 +846,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_96" />
         <field name="UUID" type="IdTableFieldDefinition" value="04fc5f5d-7230-4061-8a17-cc72c445d8af" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="DarkOnesOwnLuck" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8b958c8ag5476g5bd5g1951gae850853f115" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h88ac333cg0390g4061gb418gf4d65dd1fa6d" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c5d2c6egd7c2gfb23g896eg360dd2c50b66" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -695,7 +857,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_106" />
         <field name="UUID" type="IdTableFieldDefinition" value="ff45922b-9cc8-41fa-ac02-0d65175f5a49" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="FormOfDread" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb37581e4g1f18gd1e2g5637g4da5058b4ddc" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0451ea4dg8653g4068g9484gd06df6ef2e54" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h790e3622gdcc2g6592g9c95g8de8f0b70afa" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -713,11 +875,11 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_105" />
         <field name="UUID" type="IdTableFieldDefinition" value="84b10157-a982-4588-9920-ad9c9e5a9670" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ArcaneWard" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb93f37d6g6f2dga4d4ga8a2g7f92495d2388" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb2f999b5g584fg44d2g9751g5bb661be55d9" version="3" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9ecd6711g2397g780fgf43bg3fef96b7272b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2a374b86g81f6g7146ga72ag43246ef53813" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -737,7 +899,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_123" />
         <field name="UUID" type="IdTableFieldDefinition" value="30cbebae-0fe1-4e1b-8a59-f0c5710f86ce" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HypnoticPresence" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h41be3339gff95gfe41g8417g1c4c7af89f07" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb8b45ed8gd527g7604ge1c1g6df8c0481f88" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he44f5a5ag8903g58a8g0e1cg2ea347073734" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
@@ -749,7 +911,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_124" />
         <field name="UUID" type="IdTableFieldDefinition" value="334814f7-c72e-422d-a752-3c7a12cdee7e" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="SplitEnchantment" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h11957647g4276gb09ag4435g42f5fce38d74" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h52e90f2bg528dg4f76g9e07gdb387013d756" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha516d403gf15cgb9d8ga87dgc79c55b2ab57" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
@@ -761,7 +923,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_125" />
         <field name="UUID" type="IdTableFieldDefinition" value="e8d0016e-a9c1-4eb6-a64f-123fcfbf5133" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="InstinctiveCharm" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0005f137g771bg2b3cg5627g7a45c18cdc2f" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="had78fae4g283dg4f5fgb85eg3b902f7d7eca" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha168556fge640g4803ge1f6g5b1181795ede" version="2" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
@@ -795,7 +957,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_131" />
         <field name="UUID" type="IdTableFieldDefinition" value="423005c9-8b20-47ab-a38c-c6f0441bd816" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="EmpoweredTransmutation" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8adaf8f4g1cb0g4570gbf36g3c8aab4a6d8b" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb8ae5762g6803g76f5g55ccg1109ad8941db" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb2019138ge371ga0e0g2a82g1670d92db796" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
@@ -811,6 +973,16 @@
         <field name="MaxValue" type="IntegerTableFieldDefinition" value="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_135" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e75eb4e2-03bb-417a-b92f-258830888549" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="BloodForBloodTurn" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
       </fields>
     </stat_object>
     <stat_object color="#FF800000" is_substat="false">
@@ -864,7 +1036,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_63" />
         <field name="UUID" type="IdTableFieldDefinition" value="739bc404-8849-4cf1-bd95-4d8d7b1aa03a" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="RiskyBusiness" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h43421e50g805fg598bg75d5g05e5b202e34a" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0602a34cg6491g63b2g1d28g66f745219e94" version="2" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
         <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -901,7 +1073,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_71" />
         <field name="UUID" type="IdTableFieldDefinition" value="0767cb4e-eb96-4036-8d93-ce913f5fb2be" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HoneySweetBlades" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="haaa5a699g83efg4475gf3ccge6f351a2d6a3" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2cf5b57fgaa9bg9d02g3619g774b755bf5d6" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
       </fields>
     </stat_object>
@@ -910,7 +1082,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_72" />
         <field name="UUID" type="IdTableFieldDefinition" value="e4893ffa-28cf-47c3-b985-fddb087d4bb5" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="YouDieOnMyCommand" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h744333c6g715ag75dcgbd4dg06fc4b9c2830" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8fa05c7bg2b56g954cgddfag9aa1c78d686f" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
       </fields>
     </stat_object>
@@ -929,7 +1101,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_109" />
         <field name="UUID" type="IdTableFieldDefinition" value="6748ad84-962f-4b3f-ba93-034b0db5954e" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="StrikeFromTheDark" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf7851a9dg2c90ga420g9853gd855b8d447bc" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h474f2848gc11cga707gce0ag47a7c29bf27f" version="3" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
       </fields>
     </stat_object>
@@ -945,7 +1117,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_77" />
         <field name="UUID" type="IdTableFieldDefinition" value="ace76169-4d4f-4c3a-823e-55d960dfbca7" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ReplicateMagicItem" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5c3ca15ege3b3ga7adg9a8fg26776947cb0a" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hde22d914g9417gd953g3098g37bd1907e34c" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -955,7 +1127,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_76" />
         <field name="UUID" type="IdTableFieldDefinition" value="67ebc1d0-0edf-4a26-9248-8dc58beffad8" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="FlashOfGenius" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h01a7e7b1gea71g6833g6445g5ed1f1a2308b" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h80f08a5dg837cg81beg15d7g69a6566d7630" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -965,7 +1137,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_78" />
         <field name="UUID" type="IdTableFieldDefinition" value="175faf01-7994-4a56-951e-1e9908656a09" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ExperimentalElixir" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha14eccefg494ag0cf0g8dfbg968982d24b28" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8311da6cg85dcge0b9g13bage6ae62239bea" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -985,7 +1157,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_83" />
         <field name="UUID" type="IdTableFieldDefinition" value="a290abe8-0a78-4f85-895e-59ce202369b3" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ExplosiveCannon" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd790e5deg5793ge1d8gfbc7gad8509c9beea" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3b11a6dfg7408ga680gbdf9g27b20bb02003" version="2" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
       </fields>
     </stat_object>
@@ -994,7 +1166,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_89" />
         <field name="UUID" type="IdTableFieldDefinition" value="82693afa-9760-4271-8c1e-9c2f49403e30" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="ArcaneJolt" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h10e88f31ga340g7220g57cagf79b60b98df3" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6d2cfddegb7bag99e2g6ffbg6a101cdf219d" version="2" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -1020,7 +1192,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_91" />
         <field name="UUID" type="IdTableFieldDefinition" value="c32f211e-5645-4bfe-a7f1-b98ed91b8350" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="TransmutingMetabolism" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0cb6fe74ga523ge60dgf112g667d31b003f8" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3fd3cd39g82cdg6ea4gad4age341508f8cce" version="2" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -1048,10 +1220,20 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_29" />
         <field name="UUID" type="IdTableFieldDefinition" value="c7175970-634d-4d7e-81d0-0ce5f93adca8" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="Poisoner" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7617ab21g9a01g5fbcg9493ga7c3ac3dc194" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5236871g90b2g4f18gab29g0a0a8f3fbdce" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_139" />
+        <field name="UUID" type="IdTableFieldDefinition" value="94625bae-f107-4c28-9748-02338cd07a9d" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="MagicInitiateLevel1" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -1092,6 +1274,77 @@
         <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_140" />
+        <field name="UUID" type="IdTableFieldDefinition" value="73651570-a90c-4ffd-a7c7-1458ced9c7c0" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="FeyTouchedLevel1" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_141" />
+        <field name="UUID" type="IdTableFieldDefinition" value="a6ef933c-2ffd-4cec-b295-b93b8e464847" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="FeyTouchedLevel2" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_142" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f0554885-f5ec-4779-bdf1-00a87c906e79" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="ShadowTouchedLevel1" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_143" />
+        <field name="UUID" type="IdTableFieldDefinition" value="4d912c96-8e8e-4d2d-9034-54414a1931a4" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="ShadowTouchedLevel2" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_145" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ab363490-3d99-40c3-9ae6-2690e3f32b99" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="CharmTwisterSpell" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_158" />
+        <field name="UUID" type="IdTableFieldDefinition" value="7aa67ac7-85a9-4c82-8e20-553f34248174" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="EvocationAdeptTurn" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_159" />
+        <field name="UUID" type="IdTableFieldDefinition" value="97c2507b-66d1-45be-ac63-5898bbdfc502" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="SpellResistant" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd72e6d45g2cdeg4c78gb240g4ba70e3f9c8c" version="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+        <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_115" />
@@ -1104,7 +1357,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_110" />
         <field name="UUID" type="IdTableFieldDefinition" value="022ce202-1e6f-435c-a8fd-519d72c5fb59" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="StrikeOfTheGiants" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0c00cb46g9e39gb8e6g91aagdf1ada85a3fc" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7161b496g15eeg82f5gd23agbcddcc7ddb56" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -1143,7 +1396,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_114" />
         <field name="UUID" type="IdTableFieldDefinition" value="4f50c9cc-caf4-498a-b893-cb11a98818ef" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="CloudyEscape" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc03bb68cg5b81gdc85ga99cg0c1d3dbff581" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hee2315d9g1b06g48c6g2394gbe6914d928f1" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -1163,9 +1416,139 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_118" />
         <field name="UUID" type="IdTableFieldDefinition" value="d05446cf-e1b7-4016-88c8-55967c0d2144" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="MaelstromAura" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h135cc22fg7bf6geac7ga8eeg0ae4644a1b15" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfacb6d8fgcc5bgc1e7g41fbgc29515fea1f9" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_CLOUD" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c8eebb65-c52e-42a1-b44f-64c5224e4f51" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_CLOUD" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_DEATH" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c17ed132-0c41-4d61-9dbd-07ce02ff51aa" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_DEATH" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_DRAGON" />
+        <field name="UUID" type="IdTableFieldDefinition" value="5d33f3f4-48bf-4184-996f-6a4c0e21cfe4" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_DRAGON" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_ENEMY" />
+        <field name="UUID" type="IdTableFieldDefinition" value="d171eb00-0b4c-4b01-8072-02d0f94aaeed" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_ENEMY" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_FIRE" />
+        <field name="UUID" type="IdTableFieldDefinition" value="14c00da3-728f-4c11-a83e-c7579450ad0a" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_FIRE" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_FRIEND" />
+        <field name="UUID" type="IdTableFieldDefinition" value="b5cf5c71-1790-4f8d-99ab-401bfc72d9f6" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_FRIEND" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_FROST" />
+        <field name="UUID" type="IdTableFieldDefinition" value="931ff489-4274-4c1a-aede-2090f36c4515" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_FROST" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_HILL" />
+        <field name="UUID" type="IdTableFieldDefinition" value="00027811-14c7-42e8-bd98-7bb8d1ef243a" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_HILL" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_JOURNEY" />
+        <field name="UUID" type="IdTableFieldDefinition" value="daad795a-b868-412c-b871-4222850205b4" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_JOURNEY" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_KING" />
+        <field name="UUID" type="IdTableFieldDefinition" value="c7d8a4c0-0a02-4f5b-af16-1fb5a137e41a" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_KING" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_MOUNTAIN" />
+        <field name="UUID" type="IdTableFieldDefinition" value="9e6bef0d-5d28-422e-82d1-160fbec9c187" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_MOUNTAIN" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_STONE" />
+        <field name="UUID" type="IdTableFieldDefinition" value="ac13a86b-fc86-4a16-9f45-19af57f59436" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_STONE" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="RuneShaperSpell_STORM" />
+        <field name="UUID" type="IdTableFieldDefinition" value="077ad9e2-b128-4a82-a265-470e7bbd4fd7" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RuneShaperSpell_STORM" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -1180,7 +1563,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_50" />
         <field name="UUID" type="IdTableFieldDefinition" value="d9f8521e-1bd2-435d-aebd-3e0a1a847308" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="FadeAway" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h533e7ae0g8d45gc06bg5b2dg17156082d092" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he5681483gc147g2847g3d00g9d1fbf8ceb55" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="ShortRest" />
       </fields>
@@ -1209,7 +1592,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="bfb62029-8c64-4c96-ab75-5000447ddf62" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="SpellfireSpark" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h55a0b294g7523g791cgb041gfe4ae841cef0" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7b8e3a06gdde1gc2ecgce15ga5797c09467a" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h11f2c0a6g0e9cg591agcdd9g71cba221f057" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
       </fields>
     </stat_object>
@@ -1218,7 +1601,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_54" />
         <field name="UUID" type="IdTableFieldDefinition" value="85d3737e-010c-4ba9-baf2-e5561156354c" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="FairyTrickster" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5f50ef61g2ff2g155dg73ecgcdb03dd1d00d" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6546b917g1c6dg4ca0g0808g9c4689c5032e" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -1228,9 +1611,19 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_55" />
         <field name="UUID" type="IdTableFieldDefinition" value="b55e618d-78af-4920-b7ae-9a82f0a04327" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="EncourageAlly" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2c67fd73g9c3bg2dc8gf508gba72fd03b787" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h11b2630egba57g41bfg86afga1a03173230e" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_154" />
+        <field name="UUID" type="IdTableFieldDefinition" value="316e14a5-4d66-48fa-878e-16a79f21bad5" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="SpellfireAdeptTurn" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Turn" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -1245,7 +1638,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_43" />
         <field name="UUID" type="IdTableFieldDefinition" value="25962008-3c74-4bd6-b3e5-e29f08df3302" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="BreathWeapon" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2959b164gbec0g86fag029fgac4b296abbc5" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5de1336geb7cg937fg5ba9g13226b34f6df" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -1256,7 +1649,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_44" />
         <field name="UUID" type="IdTableFieldDefinition" value="cab54f89-f8bf-4f78-a512-5327880c6a65" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="HeroicInspiration" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd3b6f9bdga558g9498gb53egf8707edcbf80" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hee930e39g569egbf9bgf8d4gce1dcff3b5cd" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h43bcb1b9g7661gd847g5c69g16cf92019e88" version="1" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -1269,7 +1662,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="e6681241-1b8c-4098-b58f-cc4e1b77f1e0" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="Goliath" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc7fb5801ga410g0b94g4884g81b249ee370c" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3f95591ag3b57ge6b7g67dag6b78011d07e5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbfc7d66dgd649g2d81g9f50ga79cce5da957" version="1" />
         <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
@@ -1280,7 +1673,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="New_Stat_82" />
         <field name="UUID" type="IdTableFieldDefinition" value="1e4fc9f1-8706-413b-b889-b36184e4ee69" />
         <field name="NameFS" type="FixedStringTableFieldDefinition" value="AdrenalineRush" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h90cf192bga720g4832g6e4dg0c99af7066d2" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h50236966g3c25g443fgbf7dg4fec2e748697" version="2" />
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
       </fields>
@@ -1305,6 +1698,28 @@
         <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
         <field name="ShowOnActionResourcePanel" type="BoolTableFieldDefinition" value="True" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h690f28c7gad03g1cdbgd8fegfb090b06f3dd" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_137" />
+        <field name="UUID" type="IdTableFieldDefinition" value="543d2d85-b858-40d4-a0b9-a5b0b57edbb9" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RaceSpellLevel1" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="MaxValue" type="IntegerTableFieldDefinition" value="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_138" />
+        <field name="UUID" type="IdTableFieldDefinition" value="70619d70-46c4-4b4a-a009-5c0785a1cff1" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="RaceSpellLevel2" />
+        <field name="IsHidden" type="BoolTableFieldDefinition" value="True" />
+        <field name="MaxLevel" type="IntegerTableFieldDefinition" value="0" />
+        <field name="MaxValue" type="IntegerTableFieldDefinition" value="1" />
+        <field name="ReplenishType" type="FixedStringTableFieldDefinition" value="Rest" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">

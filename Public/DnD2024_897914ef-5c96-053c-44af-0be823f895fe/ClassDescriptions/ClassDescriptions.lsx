@@ -10,8 +10,8 @@
                     <attribute id="ClassEquipment" type="FixedString" value="EQP_CC_Ranger"/>
                     <attribute id="ClassHotbarColumns" type="int32" value="5"/>
                     <attribute id="CommonHotbarColumns" type="int32" value="9"/>
-                    <attribute id="Description" type="TranslatedString" handle="hbd354410g485cg7eb3gce6cg2beae2ab9c6b" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hcff76038gf183g3e0cg380cgd7a4d9b485d4" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h5a520d9dgf491g4ea9ga373gfd82077f2e4f" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h02550c44g3239g4901ga3f8gd92c541819e6" version="1"/>
                     <attribute id="HpPerLevel" type="int32" value="6"/>
                     <attribute id="ItemsHotbarColumns" type="int32" value="2"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
@@ -34,8 +34,8 @@
                     <attribute id="BaseHp" type="int32" value="10"/>
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
                     <attribute id="ClassEquipment" type="FixedString" value="EQP_CC_Paladin_Devotion"/>
-                    <attribute id="Description" type="TranslatedString" handle="h3bda8161g54fbg0765gf90ag164a1cc634ba" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h60ea26b2gbcebg085dg4445g8f07a9d3ff4c" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h9fca63d9gfc1fg48c3g8ae9g01bbddae1ec3" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3a4466ddg3d09g4ee0g90f1g914a56d03213" version="1"/>
                     <attribute id="HasGod" type="bool" value="false"/>
                     <attribute id="HpPerLevel" type="int32" value="6"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
@@ -170,6 +170,19 @@
                 </node>
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="hbbc1d125g606ag29a6g3e99g096d3b2e0497" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd1e62f2cg1c83g641ag7ce7g363ee59427b3" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="MuscleWizard"/>
+                    <attribute id="ParentGuid" type="guid" value="d8cadb42-0ff9-4049-afaf-e5d78d06a399"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="eaf4acf0-4799-4c8d-8a30-8c5a2aa990e7"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Barbarian"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="6"/>
+                    <attribute id="UUID" type="guid" value="676f7e88-e51e-48b0-8bac-ec69cd1a031c"/>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
                     <attribute id="Description" type="TranslatedString" handle="hf0b95e32g4ebbg93cdgf26eg83a31fd8654e" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="heb20c7adg4399g29d8g90d1g05ee938a1427" version="1"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
@@ -261,7 +274,7 @@
                     <attribute id="ParentGuid" type="guid" value="114e7aee-d1d4-4371-8d90-8a2080592faf"/>
                     <attribute id="PrimaryAbility" type="uint8" value="5"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="cb54a940-71a1-49bc-a317-c046517fc298"/>
-                    <attribute id="ShortName" type="TranslatedString" handle="h526ff611g11bfg567cg8e51gf38acce5196d" version="1"/>
+                    <attribute id="ShortName" type="TranslatedString" handle="h12381da0g559eg4fb8gba2bgb4bab2f99fcb" version="1"/>
                     <attribute id="SoundClassType" type="FixedString" value="Cleric"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="5"/>
                     <attribute id="UUID" type="guid" value="aa644f08-d368-40d3-802a-b3bce31cd4e8"/>
@@ -291,7 +304,7 @@
                     <attribute id="ParentGuid" type="guid" value="114e7aee-d1d4-4371-8d90-8a2080592faf"/>
                     <attribute id="PrimaryAbility" type="uint8" value="5"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="976b6b96-3c5a-4d06-86ee-c2a809bdb3e8"/>
-                    <attribute id="ShortName" type="TranslatedString" handle="h904f48b3g5c0bg6e25g75bcg2b014d46c23f" version="2"/>
+                    <attribute id="ShortName" type="TranslatedString" handle="h1525f2adgf069g470fg9f99g032e3e45a3ed" version="2"/>
                     <attribute id="SoundClassType" type="FixedString" value="Cleric"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="5"/>
                     <attribute id="UUID" type="guid" value="926bed98-903f-45db-8df1-b8a57742c622"/>
@@ -306,7 +319,7 @@
                     <attribute id="ParentGuid" type="guid" value="114e7aee-d1d4-4371-8d90-8a2080592faf"/>
                     <attribute id="PrimaryAbility" type="uint8" value="5"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="defe59d4-62be-4428-80cd-c34a10a4cb0d"/>
-                    <attribute id="ShortName" type="TranslatedString" handle="hd68e0b12g6c5dg2499gb79dgb0bef0d97bfe" version="1"/>
+                    <attribute id="ShortName" type="TranslatedString" handle="hec0babf1g98dfg4ad0gbb15gabad41082820" version="2"/>
                     <attribute id="SoundClassType" type="FixedString" value="Cleric"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="5"/>
                     <attribute id="UUID" type="guid" value="47bb5544-fcd6-4187-81b8-6616ce07b028"/>
@@ -336,7 +349,7 @@
                     <attribute id="ParentGuid" type="guid" value="114e7aee-d1d4-4371-8d90-8a2080592faf"/>
                     <attribute id="PrimaryAbility" type="uint8" value="5"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="8c4f7e8a-2e36-4ece-9327-ca309b45617b"/>
-                    <attribute id="ShortName" type="TranslatedString" handle="h50808f80gb6f2g1d53g8967g175e0d38d55f" version="1"/>
+                    <attribute id="ShortName" type="TranslatedString" handle="h05c1539dg2e5cg43d5g9f9ag96d2a06f7abd" version="1"/>
                     <attribute id="SoundClassType" type="FixedString" value="Cleric"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="5"/>
                     <attribute id="UUID" type="guid" value="7fb5b4be-5fb3-4a1e-af7a-458598e57940"/>
@@ -402,14 +415,12 @@
                     <attribute id="Description" type="TranslatedString" handle="h59454ac0g0de7g8defg7a22g0fd1397b1f85" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h7f73ecccg72adgef93gb362g40f93abb7b1c" version="1"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
-                    <attribute id="MulticlassSpellcasterModifier" type="double" value="0.34000000000000002"/>
                     <attribute id="Name" type="FixedString" value="PsiWarrior"/>
                     <attribute id="ParentGuid" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
                     <attribute id="PrimaryAbility" type="uint8" value="1"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="df42bb97-2d97-44f0-8cb2-379e83208408"/>
                     <attribute id="SoundClassType" type="FixedString" value="Fighter"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="4"/>
-                    <attribute id="SpellList" type="guid" value="0e33c4d4-d784-4cfb-852e-e510dd100ef2"/>
                     <attribute id="UUID" type="guid" value="1d23232f-cafb-4162-ac2a-a926fd6f734f"/>
                 </node>
                 <node id="ClassDescription">
@@ -448,7 +459,7 @@
                     <attribute id="PrimaryAbility" type="uint8" value="1"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="b8a2b9b8-8c2e-47bd-aae9-35e191ec1162"/>
                     <attribute id="SoundClassType" type="FixedString" value="Fighter"/>
-                    <attribute id="SpellCastingAbility" type="uint8" value="3"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
                     <attribute id="UUID" type="guid" value="3d9e9113-46c7-4c81-bb20-93ad097588bc"/>
                 </node>
                 <node id="ClassDescription">
@@ -529,6 +540,32 @@
                     <attribute id="SoundClassType" type="FixedString" value="Monk"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="5"/>
                     <attribute id="UUID" type="guid" value="e4ff8e22-91fb-45bc-98a6-30eff8ca794d"/>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="hb37a4a5ag9015g410ag85acg28a3a5e44026" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e2f39c1ge362g49a6ga997g2dbdcd2de32e" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Pride"/>
+                    <attribute id="ParentGuid" type="guid" value="c4598bdb-fc07-40dd-a62c-90cc138bd76f"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="4911b216-1c38-4537-bf32-13c41c14406b"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Monk"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="5"/>
+                    <attribute id="UUID" type="guid" value="104c3a5e-294d-4a0e-8c17-974403a0d4ae"/>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="hca811246g62bbg4c39g9f3fg9abcfa4caa75" version="2"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd7b3cc90g33b2g453aga78bgeb5db0093e19" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="FourElements"/>
+                    <attribute id="ParentGuid" type="guid" value="c4598bdb-fc07-40dd-a62c-90cc138bd76f"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="6c9fac23-d01a-4e0d-bfb1-28bed5581ee2"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Monk"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="5"/>
+                    <attribute id="UUID" type="guid" value="22894c32-54cf-49ea-b366-44bfcf01bb2a"/>
                 </node>
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
@@ -713,8 +750,23 @@
                     <attribute id="PrimaryAbility" type="uint8" value="2"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="d69b2fcd-c3e9-40c7-b857-23c9c5dcd668"/>
                     <attribute id="SoundClassType" type="FixedString" value="Rogue"/>
-                    <attribute id="SpellCastingAbility" type="uint8" value="2"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
                     <attribute id="UUID" type="guid" value="a8000751-dadf-4c82-8273-ff5b00e28cdc"/>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="h820edb6agec80g4205g8503g7b9d625ee615" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="had568b5dgb89bg45e1g8bf4g0339f9e749da" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="MulticlassSpellcasterModifier" type="double" value="0.34000000000000002"/>
+                    <attribute id="Name" type="FixedString" value="SanguineThief"/>
+                    <attribute id="ParentGuid" type="guid" value="e8b1eab0-ef11-40a2-8a0b-cee8d062bf2a"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="0d7fc95e-bc63-4f54-b839-307f5266a5b9"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Rogue"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
+                    <attribute id="SpellList" type="guid" value="c3a861a2-6bbc-4ff6-96e4-a4accf10d957"/>
+                    <attribute id="UUID" type="guid" value="f6a59c66-01a0-4ed1-9dae-f0e5e11681a0"/>
                 </node>
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
@@ -871,7 +923,7 @@
                 </node>
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
-                    <attribute id="Description" type="TranslatedString" handle="h52d5cbc0g4e75gc1bfgaf8egc799b8481188" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h77ad8d20g255bg475egbfcfgf3a5ea0dc4d0" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hd55742dag24b8g9010g614cg8ff311ddd61a" version="1"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
                     <attribute id="Name" type="FixedString" value="Fiend"/>
@@ -1027,7 +1079,7 @@
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
                     <attribute id="Description" type="TranslatedString" handle="h48a3b2cbg2facg6002g5b8dg5c82e9409cce" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h44bfb5fbg7283ge9e1ga520g223f8d74c6a9" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc93e316eg762fg4028g9924g1ebda90dc4d6" version="1"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
                     <attribute id="MustPrepareSpells" type="bool" value="true"/>
                     <attribute id="Name" type="FixedString" value="NecromancySchool"/>
@@ -1042,6 +1094,20 @@
                             <attribute id="Object" type="guid" value="90d7fbd5-1264-4bd6-93ba-67c2116e6ab0"/>
                         </node>
                     </children>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="h1c629e3dge0cag17c6gaec3gad20de81b0e6" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5a951ce1ge723g15ccg495fgdd9ba9973390" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="MustPrepareSpells" type="bool" value="true"/>
+                    <attribute id="Name" type="FixedString" value="TransmutationSchool"/>
+                    <attribute id="ParentGuid" type="guid" value="a865965f-501b-46e9-9eaa-7748e8c04d09"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="4"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="0bf3a1fe-f4e0-4bd3-aa97-ceec14afa407"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Wizard"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
+                    <attribute id="UUID" type="guid" value="a12f2924-30b4-4185-9db9-2c5b383ff449"/>
                 </node>
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
@@ -1062,6 +1128,20 @@
                             <attribute id="Object" type="guid" value="bc52a699-cf55-4dad-9710-927e655910fd"/>
                         </node>
                     </children>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="hf1b92570g558cg1b80gf616g89d6dc285ccb" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcfa2facdg4c3cg1021gfd3eg30a73f3d1d9e" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="MustPrepareSpells" type="bool" value="true"/>
+                    <attribute id="Name" type="FixedString" value="Sangromancer"/>
+                    <attribute id="ParentGuid" type="guid" value="a865965f-501b-46e9-9eaa-7748e8c04d09"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="4"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="bd5f7880-233d-4ce5-8833-636988444183"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Wizard"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
+                    <attribute id="UUID" type="guid" value="1afe7574-c6e2-4f11-83e0-146e81685efb"/>
                 </node>
                 <node id="ClassDescription">
                     <attribute id="BaseHp" type="int32" value="8"/>
@@ -1261,7 +1341,7 @@
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
                     <attribute id="Name" type="FixedString" value="Shadowmaster"/>
                     <attribute id="ParentGuid" type="guid" value="33bd368d-2ff4-4add-8692-66d87372053a"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="4e800d7d-f45c-4258-a475-85452c8c615d"/>
                     <attribute id="SoundClassType" type="FixedString" value="Illrigger"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="6"/>
@@ -1272,9 +1352,10 @@
                     <attribute id="Description" type="TranslatedString" handle="h7dfa2a4bg13bfg7ea9g611cgc213f4b0ba43" version="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hfd5e585egb97dg0f1dg5612g9096a1551c2e" version="1"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="MulticlassSpellcasterModifier" type="double" value="0.34000000000000002"/>
                     <attribute id="Name" type="FixedString" value="ArchitectOfRuin"/>
                     <attribute id="ParentGuid" type="guid" value="33bd368d-2ff4-4add-8692-66d87372053a"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="6"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="80e66947-21f9-49d5-b295-e3c97511f1b0"/>
                     <attribute id="SoundClassType" type="FixedString" value="Illrigger"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="6"/>
@@ -1292,7 +1373,7 @@
                     <attribute id="ItemsHotbarColumns" type="int32" value="2"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
                     <attribute id="Name" type="FixedString" value="MonsterHunter"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="0c093c1c-6b57-4a80-aab5-bb0b552260b8"/>
                     <attribute id="SoundClassType" type="FixedString" value="MonsterHunter"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="4"/>
@@ -1305,7 +1386,7 @@
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
                     <attribute id="Name" type="FixedString" value="CarverGuild"/>
                     <attribute id="ParentGuid" type="guid" value="e137179a-0c6f-4608-837a-322c13403943"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="0f496902-a151-45db-80f7-a8b361aaa66c"/>
                     <attribute id="SoundClassType" type="FixedString" value="MonsterHunter"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="4"/>
@@ -1318,7 +1399,7 @@
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
                     <attribute id="Name" type="FixedString" value="DevourerGuild"/>
                     <attribute id="ParentGuid" type="guid" value="e137179a-0c6f-4608-837a-322c13403943"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="784b2099-da2e-463b-9542-2457f3c836a5"/>
                     <attribute id="SoundClassType" type="FixedString" value="MonsterHunter"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="4"/>
@@ -1332,7 +1413,7 @@
                     <attribute id="MulticlassSpellcasterModifier" type="double" value="0.34000000000000002"/>
                     <attribute id="Name" type="FixedString" value="OccultistGuild"/>
                     <attribute id="ParentGuid" type="guid" value="e137179a-0c6f-4608-837a-322c13403943"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="2"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="a46829d3-05ba-406a-ba82-e8685cf4640d"/>
                     <attribute id="SoundClassType" type="FixedString" value="MonsterHunter"/>
                     <attribute id="SpellCastingAbility" type="uint8" value="4"/>
@@ -1340,17 +1421,29 @@
                 </node>
                 <node id="ClassDescription">
                     <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
-                    <attribute id="Description" type="TranslatedString" handle="h1c629e3dge0cag17c6gaec3gad20de81b0e6" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="h5a951ce1ge723g15ccg495fgdd9ba9973390" version="1"/>
+                    <attribute id="Description" type="TranslatedString" handle="h179d452dg6120gaebagc64bg36166cb7a0f8" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h863233feg9d84g86b9g4cb4g5e37b214b862" version="1"/>
                     <attribute id="LearningStrategy" type="uint8" value="1"/>
-                    <attribute id="MustPrepareSpells" type="bool" value="true"/>
-                    <attribute id="Name" type="FixedString" value="TransmutationSchool"/>
-                    <attribute id="ParentGuid" type="guid" value="a865965f-501b-46e9-9eaa-7748e8c04d09"/>
-                    <attribute id="PrimaryAbility" type="uint8" value="4"/>
-                    <attribute id="ProgressionTableUUID" type="guid" value="0bf3a1fe-f4e0-4bd3-aa97-ceec14afa407"/>
-                    <attribute id="SoundClassType" type="FixedString" value="Wizard"/>
-                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
-                    <attribute id="UUID" type="guid" value="a12f2924-30b4-4185-9db9-2c5b383ff449"/>
+                    <attribute id="Name" type="FixedString" value="SorrowKnight"/>
+                    <attribute id="ParentGuid" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="72d65cb1-8990-44be-b88c-af732b831bf6"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Fighter"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="5"/>
+                    <attribute id="UUID" type="guid" value="8bd1da7b-9959-416d-b725-3837997285c0"/>
+                </node>
+                <node id="ClassDescription">
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="he41d3e82g9b31g4516g900bg123a42f892ff" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h68e705f7g5971g438agb583gd6e7451fa7a7" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Samurai"/>
+                    <attribute id="ParentGuid" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="ba0802bc-4196-4ff6-99f5-c46147a9a712"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Fighter"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="5"/>
+                    <attribute id="UUID" type="guid" value="659446a1-0ee1-4ed9-9cdb-7f85a6048fca"/>
                 </node>
             </children>
         </node>

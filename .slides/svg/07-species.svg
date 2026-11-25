@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="24%" r="80%">
+      <stop offset="0%" stop-color="#241c3f"/>
+      <stop offset="55%" stop-color="#14101f"/>
+      <stop offset="100%" stop-color="#09070f"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7dd97"/>
+      <stop offset="50%" stop-color="#e8b84b"/>
+      <stop offset="100%" stop-color="#c98f2c"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8b84b" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#e8b84b" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#e8b84b" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="face0"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face1"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face2"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face3"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face4"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face5"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face6"><rect width="96" height="96" rx="12"/></clipPath>
+    <clipPath id="face7"><rect width="96" height="96" rx="12"/></clipPath>
+</defs>
+
+  <image xlink:href="assets/image.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#09070f" fill-opacity="0.7"/>
+  
+  <g fill="#f7dd97" opacity="0.28">
+    <circle cx="110" cy="70" r="1.5"/>
+    <circle cx="1180" cy="80" r="1.5"/>
+    <circle cx="60" cy="360" r="1.2"/>
+    <circle cx="1225" cy="360" r="1.2"/>
+    <circle cx="110" cy="655" r="1.4"/>
+    <circle cx="1180" cy="650" r="1.4"/>
+  </g>
+
+  <rect x="18" y="18" width="1244" height="684" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+  <rect x="30" y="30" width="1220" height="660" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.16" stroke-width="1"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="5" fill="#c9a45c">D&amp;D 5.5e ALL-IN-ONE BEYOND</text>
+  <text x="1210" y="62" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#8f88a3">07 / 14</text>
+  <text x="70" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" fill="url(#goldGrad)">Species</text>
+  <text x="1210" y="128" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="800" fill="url(#goldGrad)">46</text>
+  <text x="1210" y="160" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#9089a8">total subspecies</text>
+  <line x1="70" y1="185" x2="1210" y2="185" stroke="#e8b84b" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="70" y="206" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#9089a8">Subspecies added by the mod — the eight Dhampir lineages share one card.</text>
+  <rect x="70" y="224" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(84,238)"><image xlink:href="assets/species_faces/Race_HumanAasimar_Female.png" width="96" height="96" clip-path="url(#face0)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="194" y="276" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Aasimar</text>
+  <text x="194" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Human subspecies</text>
+  <text x="86" y="360" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Celestial Resistance and a</text>
+  <text x="86" y="379" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Bonus Action transformation.</text>
+  <rect x="360" y="224" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(374,238)"><image xlink:href="assets/species_faces/Race_HumanChangeling_Male.png" width="96" height="96" clip-path="url(#face1)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="484" y="276" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Changeling</text>
+  <text x="484" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Human subspecies</text>
+  <text x="376" y="360" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Shape-shift at will for Advantage</text>
+  <text x="376" y="379" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">on Charisma checks, plus two</text>
+  <text x="376" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">social skills.</text>
+  <rect x="650" y="224" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(664,238)"><image xlink:href="assets/species_faces/Race_HumanDhampir_Female.png" width="96" height="96" clip-path="url(#face2)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="774" y="276" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Dhampir</text>
+  <text x="774" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">8 host lineages</text>
+  <text x="666" y="360" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Vampiric Bite lifesteal and</text>
+  <text x="666" y="379" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Necrotic Resistance. Human, Elf,</text>
+  <text x="666" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Drow, Tiefling, Dwarf, Halfling,</text>
+  <text x="666" y="417" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Gnome, Orc.</text>
+  <rect x="940" y="224" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(954,238)"><image xlink:href="assets/species_faces/Race_ElfEladrin_Male.png" width="96" height="96" clip-path="url(#face3)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="1064" y="276" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Eladrin</text>
+  <text x="1064" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Elven Lineage</text>
+  <text x="956" y="360" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Fey Step teleport that gains</text>
+  <text x="956" y="379" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">four seasonal riders at Level 3.</text>
+  <rect x="70" y="462" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(84,476)"><image xlink:href="assets/species_faces/Race_HumanGoliath_Male.png" width="96" height="96" clip-path="url(#face4)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="194" y="514" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Goliath</text>
+  <text x="194" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Human subspecies</text>
+  <text x="86" y="598" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Giant Ancestry powers and a</text>
+  <text x="86" y="617" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Large-size transformation.</text>
+  <rect x="360" y="462" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(374,476)"><image xlink:href="assets/species_faces/Race_ElfIce_Female.png" width="96" height="96" clip-path="url(#face5)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="484" y="514" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Ice Elf</text>
+  <text x="484" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Elven Lineage</text>
+  <text x="376" y="598" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">A frost-touched Elf lineage:</text>
+  <text x="376" y="617" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Ray of Frost, Ice Knife,</text>
+  <text x="376" y="636" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Gust of Wind.</text>
+  <rect x="650" y="462" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(664,476)"><image xlink:href="assets/species_faces/Race_HumanKalashtar_Female.png" width="96" height="96" clip-path="url(#face6)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="774" y="514" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Kalashtar</text>
+  <text x="774" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Human subspecies</text>
+  <text x="666" y="598" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Psychic Resistance and a</text>
+  <text x="666" y="617" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">shifting pool of skills.</text>
+  <rect x="940" y="462" width="270" height="220" rx="14" fill="#1c1730" fill-opacity="0.72" stroke="#e8b84b" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(954,476)"><image xlink:href="assets/species_faces/Race_ElfShadarKai_Male.png" width="96" height="96" clip-path="url(#face7)"/><rect width="96" height="96" rx="12" fill="none" stroke="#e8b84b" stroke-opacity="0.6"/></g>
+  <text x="1064" y="514" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="url(#goldGrad)">Shadar-kai</text>
+  <text x="1064" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#a59dbd">Elven Lineage</text>
+  <text x="956" y="598" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Necrotic Resistance and a Bonus</text>
+  <text x="956" y="617" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Action teleport that grants</text>
+  <text x="956" y="636" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Resistance to all damage at</text>
+  <text x="956" y="655" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e3dcf2">Level 3.</text>
+</svg>
