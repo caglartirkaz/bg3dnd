@@ -38,6 +38,12 @@ using "Target_Sentinel_AttackOfOpportunity"
 data "SpellSuccess" "RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
 data "SpellFail" ""
 
+new entry "Target_Riposte"
+type "SpellData"
+data "SpellType" "Target"
+using "Target_Riposte"
+data "SpellSuccess" "RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(MainMeleeWeapon + LevelMapValue(SuperiorityDie), MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand)"
+
 new entry "Target_MainHandAttack_OnlyNick"
 type "SpellData"
 data "SpellType" "Target"
