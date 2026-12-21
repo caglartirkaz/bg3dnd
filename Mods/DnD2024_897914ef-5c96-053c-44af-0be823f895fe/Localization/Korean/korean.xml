@@ -263,7 +263,7 @@
   <content contentuid="h8d9bb995gd364g7b4fgd6f8gb78ed0bdda9b" version="1">이계의 탈것에게 도움을 청할 수 있습니다. 항상 탈것 소환 주문이 준비된 상태가 됩니다.&lt;br&gt;&lt;br&gt;또한 주문 슬롯을 소모하지 않고 이 주문을 한 번 시전할 수 있으며, 긴 휴식을 마치면 그 능력을 회복합니다.</content>
   <content contentuid="h1e887af9gf132g931bgf5ffgfd331943059d" version="1">충직한 탈것</content>
   <content contentuid="h0aaffea6g03a3g6185g2b3eg67a082d34700" version="1">주문 슬롯을 소모하지 않고 탈것 소환을 한 번 시전할 수 있으며, 긴 휴식을 마치면 그 능력을 회복합니다.</content>
-  <content contentuid="hca271062g4f0eg4316gc46ag52e3d54b2851" version="3">이계의 탈것을 소환해 즉시 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피, 공격.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 됩니다.&lt;br&gt;&lt;br&gt;&lt;br&gt;순수한 마음을 가진 플레이어만 탈것을 볼 수 있습니다.</content>
+  <content contentuid="hca271062g4f0eg4316gc46ag52e3d54b2851" version="3">이계의 탈것을 소환해 즉시 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피, 공격.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 됩니다.</content>
   <content contentuid="h969b831eg23d1g5115g756bg2f5d95f425ab" version="1">탈것 소환</content>
   <content contentuid="h2e3d13a5gdd90g80a4g970dg3282a7a7bfa9" version="1">이계의 탈것을 소환해 즉시 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피, 공격.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 됩니다.</content>
   <content contentuid="h1a6f7528gc5efg5c9bge4f9gf7eb55315d54" version="1">탈것의 행동력</content>
@@ -640,9 +640,9 @@
   <content contentuid="hc07eac86g7983g1b9eg4f6bg629a0e86b214" version="1">3~5레벨 주문 슬롯을 사용하면 보너스가 +2로 증가합니다. 6레벨 이상의 주문 슬롯을 사용하면 보너스가 +3으로 증가합니다.</content>
   <content contentuid="hfa97514cg1b62ge708ge36dg6b7323d4da3e" version="1">비마법적 무기 하나를 만집니다. 주문이 끝날 때까지, 그 무기는 명중 굴림과 피해 굴림에 +[1] 보너스를 받는 마법 무기가 됩니다. 이 주문을 다시 시전하면 조기에 종료됩니다.</content>
   <content contentuid="h32d2aff6ga0b0g13a1g550dgd7e4309b96fb" version="1">크리처를 최악의 악몽으로 사로잡습니다. 대상은 턴마다 [1]의 피해를 입으며, &lt;LSTag Tooltip="AbilityCheck"&gt;능력 판정&lt;/LSTag&gt;과 &lt;LSTag Tooltip="AttackRoll"&gt;명중 굴림&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Disadvantage"&gt;불리 보정&lt;/LSTag&gt;을 받습니다.</content>
-  <content contentuid="h7d1b5755g3943g8854gdc14g83c3921a9c89" version="2">대상 근처의 빈 공간에 환영 탈것을 소환하며, 대상은 즉시 그 위에 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 되며, 주문이 종료됩니다.&lt;br&gt;&lt;br&gt;&lt;br&gt;순수한 마음을 가진 플레이어만 탈것을 볼 수 있습니다.</content>
+  <content contentuid="h7d1b5755g3943g8854gdc14g83c3921a9c89" version="2">대상 근처의 빈 공간에 환영 탈것을 소환하며, 대상은 즉시 그 위에 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 되며, 주문이 종료됩니다.</content>
   <content contentuid="h0f489216gb640gb35fg24f2ge484d18842ab" version="1">환영 탈것</content>
-  <content contentuid="he5f0f47cg9e31g78f9g3de0gbcdc5fe67dd8" version="1">대상 근처의 빈 공간에 환영 탈것을 소환하며, 대상은 즉시 그 위에 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 됩니다.&lt;br&gt;&lt;br&gt;&lt;br&gt;순수한 마음을 가진 플레이어만 탈것을 볼 수 있습니다.</content>
+  <content contentuid="he5f0f47cg9e31g78f9g3de0gbcdc5fe67dd8" version="1">대상 근처의 빈 공간에 환영 탈것을 소환하며, 대상은 즉시 그 위에 올라탑니다.&lt;br&gt;&lt;br&gt;탈것은 자신의 턴마다 다음 행동 중 원하는 하나를 취할 수 있습니다: &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;달리기&lt;/LSTag&gt;, 철수, 회피.&lt;br&gt;&lt;br&gt;탈것에 타고 있는 동안 4 이상의 피해를 입으면, 난이도 8의 민첩 내성 굴림을 해야 합니다. 실패하면 탈것에서 떨어져 1턴 동안 넘어짐 상태가 됩니다.</content>
   <content contentuid="h5f226a79g1b15g405cgf870gf64805e10151" version="2">쇠약하게 만드는 에너지 광선이 자신으로부터 사거리 내의 크리처를 향해 발사됩니다. 대상은 건강 내성 굴림을 해야 합니다. 내성 굴림에 성공하면, 대상은 다음 자신의 턴이 시작될 때까지 다음 명중 굴림에 불리 보정을 받습니다.&lt;br&gt;&lt;br&gt;내성 굴림에 실패하면, 대상은 지속시간 동안 근력 기반 D20 판정에 불리 보정을 받습니다. 그동안 모든 피해 굴림에서도 1d8을 뺍니다. 대상은 자신의 턴이 끝날 때마다 내성 굴림을 반복하며, 성공하면 주문이 종료됩니다.</content>
   <content contentuid="h204f9579g57ceg19e1g0cd5g863a58542053" version="2">쇠약하게 만드는 에너지 광선이 자신으로부터 사거리 내의 크리처를 향해 발사됩니다. 대상은 건강 내성 굴림을 해야 합니다. 내성 굴림에 성공하면, 대상은 다음 자신의 턴이 시작될 때까지 다음 명중 굴림에 불리 보정을 받습니다.</content>
   <content contentuid="h6f9f97e3gf464g5501g588eg5db8ef9b538f" version="1">지속시간 동안 근력 기반 D20 판정에 불리 보정을 받습니다. 그동안 모든 피해 굴림에서도 1d8을 뺍니다. 대상은 자신의 턴이 끝날 때마다 내성 굴림을 반복하며, 성공하면 주문이 종료됩니다.</content>
@@ -1297,7 +1297,7 @@
   <content contentuid="h7d983a4eg695fg923dg4a7fg825cd8f6143f" version="2">위험</content>
   <content contentuid="hc954e882g16cegbaa5geb0bgf93add6a9f64" version="1">위험 주사위는 처음에 d8 네 개로 시작합니다. 위험 주사위는 사용하면 소모되며, 짧은 휴식이나 긴 휴식을 마치면 소모한 위험 주사위를 모두 회복합니다.&lt;br&gt;&lt;br&gt;레벨이 오르면 주사위의 개수와 크기가 모두 증가합니다. 레벨 2부터 5까지는 d8 네 개를 가집니다. 레벨 6부터 9까지는 d8 다섯 개를 가집니다. 레벨 10부터 12까지는 d10 다섯 개를 가집니다.</content>
   <content contentuid="he5fbff85g7fc3g5a80ge481g51072629781a" version="2">복부 사격</content>
-  <content contentuid="h9ce3665eg2bb4g9141g98d5ged02bb1becb1" version="2">무기를 사용한 원거리 공격으로 대형 이하의 크리처에게 치명타를 성공시키면, 발사체가 대상에게 박힙니다. 3턴 동안 대상의 이동 속도가 절반이 되고 명중 굴림에 불리 보정을 받습니다.</content>
+  <content contentuid="h9ce3665eg2bb4g9141g98d5ged02bb1becb1" version="2">무기를 사용한 원거리 공격으로 대형 이하의 크리처에게 치명타를 성공시키면, 발사체가 대상에게 박힙니다. 2턴 동안 대상의 이동 속도가 절반이 되고 명중 굴림에 불리 보정을 받습니다.</content>
   <content contentuid="hdcd6979dg2bd0g509ega76dgb581147ab1b4" version="1">이동 속도가 절반이 되고 명중 굴림에 불리 보정을 받습니다.</content>
   <content contentuid="hf4d391c4gb00agbe23gc911g1d8d9c6ca9ec" version="2">과잉 살상</content>
   <content contentuid="hc87bcd1cg1649gb998g7e26g83dd5ad52f38" version="1">능력 보정치를 굴림에 더하지 않는 원거리 무기로 피해를 입힐 때도, 능력 보정치를 더합니다. 이미 피해 굴림에 보정치를 더하고 있다면, 대상은 추가로 [1]를 입습니다.</content>
@@ -1323,10 +1323,10 @@
   <content contentuid="h955ac611g781fg6ebfge3d7gd118e6f415a5" version="1">대형 형상</content>
   <content contentuid="hb1577082gdd8ag5ff6g60bcgd99dc936bbc9" version="1">캐릭터 레벨 5부터, 충분히 넓은 공간에 있다면 보조 행동으로 크기를 대형으로 바꿀 수 있습니다. 이 변신은 10분간 지속됩니다.</content>
   <content contentuid="hb1ace68ega6a4gd1e5g3bb4g470b754bbd3b" version="1">이 악물기</content>
-  <content contentuid="h5c32e99cgde90g115cgb925g8d1863515d98" version="2">위험 주사위 하나를 소모해, 그 주사위를 굴린 값에 건슬링어 레벨을 더한 만큼의 임시 생명력을 얻을 수 있습니다.</content>
-  <content contentuid="h133443e3g83d1g23b9gaa79g6afa4fd2cc92" version="2">위험 주사위 하나를 소모해, 현재 턴이 끝날 때까지 [1] 범위의 맹시를 얻을 수 있습니다.</content>
+  <content contentuid="h5c32e99cgde90g115cgb925g8d1863515d98" version="2">보조 행동으로 위험 주사위 하나를 소모해, 그 주사위를 굴린 값에 건슬링어 레벨을 더한 만큼의 임시 생명력을 얻을 수 있습니다.</content>
+  <content contentuid="h133443e3g83d1g23b9gaa79g6afa4fd2cc92" version="2">보조 행동으로 위험 주사위 하나를 소모해, 현재 턴이 끝날 때까지 [1] 범위의 맹시를 얻을 수 있습니다.</content>
   <content contentuid="h6aee83f0gafd8gb807g3a1bg78fbd25f3f9b" version="1">회피 구르기</content>
-  <content contentuid="h811be34fge8e2ga406g6b57gb6eda91fa978" version="2">위험 주사위 하나를 소모해 [1]까지 이동할 수 있습니다. 이 이동은 허점 공격을 유발하지 않으며 험지의 영향을 받지 않습니다.</content>
+  <content contentuid="h811be34fge8e2ga406g6b57gb6eda91fa978" version="2">보조 행동으로 위험 주사위 하나를 소모해 [1]까지 이동할 수 있습니다. 이 이동은 허점 공격을 유발하지 않으며 험지의 영향을 받지 않습니다.</content>
   <content contentuid="h1e6725ecg25f9g4965g6e7dg3fb50e04d1db" version="2">위험 주사위를 굴린 값에 건슬링어 레벨을 더한 만큼의 임시 생명력을 얻습니다.</content>
   <content contentuid="h86d52560g0e7fga4d6g37b2gbf26b4ebf7bc" version="1">맹목 사격</content>
   <content contentuid="h3f23c59cg5062g7897g047dg8aa2c35442a2" version="1">보조 행동을 취하고 위험 주사위 하나를 소모해, 현재 턴이 끝날 때까지 [1] 범위의 맹시를 얻을 수 있습니다.</content>
@@ -1337,13 +1337,13 @@
   <content contentuid="hfa0d0b7bg176fg70c4g5fd6gdcbb10cd700b" version="1">이단아의 기질</content>
   <content contentuid="h7ac87358g45e1g10c6ga7c3g85b624d04c91" version="2">지능, 지혜, 매력 능력 판정이나 내성 굴림에 실패하면, 위험 주사위 하나를 소모해 그 굴림에 더할 수 있으며, 이를 통해 실패를 성공으로 바꿀 수 있습니다. 이 기동은 턴당 한 번만 사용할 수 있습니다.</content>
   <content contentuid="h6da5659ag3c1cg9cb9g8b92g4c66945a42fc" version="1">구사일생</content>
-  <content contentuid="h2efd301eg6691g78bfg2023g744d09c12743" version="2">보이는 크리처가 명중 굴림으로 자신을 적중시키면, 대응을 사용하고 위험 주사위 하나를 소모해 피해를 피할 수 있습니다. 주사위를 굴려 나온 값을 이 공격에 대한 자신의 방어도에 더해, 공격이 빗나가게 할 수 있습니다. 이 기동은 턴당 한 번만 사용할 수 있습니다.</content>
+  <content contentuid="h2efd301eg6691g78bfg2023g744d09c12743" version="2">보이는 크리처가 명중 굴림으로 자신을 적중시키면, 대응을 사용하고 위험 주사위 하나를 소모해 피해를 피할 수 있습니다. 주사위를 굴려 나온 값을 이 공격에 대한 자신의 방어도에 더해, 공격이 빗나가게 할 수 있습니다.</content>
   <content contentuid="h92d115e1gde3cg3ce4g07ebg1a8454c06194" version="2">모험을 즐기는 자</content>
   <content contentuid="ha818ea6cg6ab5g343dga9bag8a6101e2e6ac" version="2">포커페이스</content>
   <content contentuid="h9fff4318g1d24gfe2bgf7a2g1e0bcaa80c6d" version="1">모든 게임 도구에 대한 숙련을 얻으며, 다음 기술 중 원하는 하나에 숙련을 얻습니다: &lt;LSTag Type="Skills" Tooltip="Deception"&gt;기만&lt;/LSTag&gt;, &lt;LSTag Type="Skills" Tooltip="Insight"&gt;통찰&lt;/LSTag&gt;, &lt;LSTag Type="Skills" Tooltip="Perception"&gt;포착&lt;/LSTag&gt;.</content>
   <content contentuid="h0602a34cg6491g63b2g1d28g66f745219e94" version="2">위험한 도박</content>
   <content contentuid="hb4e272e9gcca8g7303g07c8g417f217bf042" version="1">위험 주사위를 소모하지 않고 이단아의 기질과 구사일생 기동을 사용할 수 있습니다. 이렇게 하면 위험 주사위 대신 d6을 굴립니다.</content>
-  <content contentuid="h86505f38g7a8bgd372ge5ebg631424f992ff" version="2">위험 주사위 하나를 소모해 d20을 굴립니다. 결과가 10 이상이면, 다음 원거리 무기 공격의 피해가 두 배가 됩니다. 결과가 10 미만이면, 이번 턴의 원거리 무기 공격 피해가 절반이 됩니다.</content>
+  <content contentuid="h86505f38g7a8bgd372ge5ebg631424f992ff" version="2">보조 행동으로 위험 주사위 하나를 소모해 d20을 굴립니다. 결과가 10 이상이면, 다음 원거리 무기 공격의 피해가 두 배가 됩니다. 결과가 10 미만이면, 이번 턴의 원거리 무기 공격 피해가 절반이 됩니다.</content>
   <content contentuid="h50a60375g5ff1gecd3g534eg1d38083f84f2" version="1">자신의 턴마다 한 번, 적에게 명중 굴림을 하고 그 굴림이 불리 보정을 받지 않는다면, 그 굴림을 불리 보정을 받은 상태로 할 수 있습니다. 이렇게 하면 소모한 위험 주사위 하나를 회복합니다.</content>
   <content contentuid="h8416536fg8e84gf01eg11c4g49188075bb83" version="1">거짓말쟁이 주사위</content>
   <content contentuid="hb4ca4223gcc87g7a48g70f8ge8b72f98226f" version="1">잭팟</content>
@@ -1451,9 +1451,9 @@
   <content contentuid="h9f0fbf45g41d6gb607g5104g558e4732b4de" version="1">적에게 &lt;LSTag Type="Spell" Tooltip="Target_Web_Spider"&gt;그물치기&lt;/LSTag&gt;가 가능한 거대 거미의 모습을 취합니다.</content>
   <content contentuid="hc4d3f811g2a89g0e6dg5219gcf3bfa3167c3" version="1">아군을 &lt;LSTag Type="Spell" Tooltip="Shout_PackHowl_Wolf_Dire"&gt;부추기고&lt;/LSTag&gt; 적의 &lt;LSTag Type="Spell" Tooltip="Target_Bite_Wolf_Dire_Wildshape"&gt;주의를 분산&lt;/LSTag&gt;시킬 수 있는 광포한 늑대의 모습을 취합니다.</content>
   <content contentuid="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1">동물 형태인 동안에는 말을 하거나 주문을 시전할 수 없습니다. &lt;LSTag Tooltip="Intelligence"&gt;지능&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;지혜&lt;/LSTag&gt;, &lt;LSTag Tooltip="Charisma"&gt;매력&lt;/LSTag&gt; 점수를 제외한 야수 형태의 특성을 갖게 됩니다.</content>
-  <content contentuid="hcb4e031eg6175g6174g6466gcc87b839601d" version="1">손가락 총 공격으로 대상을 적중시키면, 위험 주사위 하나를 소모해 피해 굴림에 더할 수 있습니다.</content>
+  <content contentuid="hcb4e031eg6175g6174g6466gcc87b839601d" version="1">손가락 총 공격으로 대상을 적중시키면, 보조 행동으로 위험 주사위 하나를 소모해 피해 굴림에 더할 수 있습니다.</content>
   <content contentuid="h4afbde24g3b4ag6245gdfc5gf40fbb6dd7b9" version="2">빵, 넌 죽었어!</content>
-  <content contentuid="hf051b82fgb193ga37bg540ege6200dcbd93e" version="1">마법을 총과 같이 사용할 수 있습니다.&lt;br&gt;&lt;br&gt;손가락 총. 손가락 총 소마법을 배웁니다.&lt;br&gt;&lt;br&gt;비전 사격. 손가락 총 공격으로 대상을 적중시키면, 위험 주사위 하나를 소모해 피해 굴림에 더할 수 있습니다.</content>
+  <content contentuid="hf051b82fgb193ga37bg540ege6200dcbd93e" version="1">마법을 총과 같이 사용할 수 있습니다.&lt;br&gt;&lt;br&gt;손가락 총. 손가락 총 소마법을 배웁니다.&lt;br&gt;&lt;br&gt;비전 사격. 손가락 총 공격으로 대상을 적중시키면, 보조 행동으로 위험 주사위 하나를 소모해 피해 굴림에 더할 수 있습니다.</content>
   <content contentuid="h368dfb6eg54d1g9117gae02g8877cb540a10" version="2">주문사격</content>
   <content contentuid="hd3836cebg50efg96d2g4884gc1006821d8ef" version="1">자신의 턴에 공격 행동을 취할 때, 그 공격 중 하나를 시전 시간이 1행동인 위저드 소마법 시전으로 대체할 수 있습니다.</content>
   <content contentuid="ha7014351gc454g307agb356g37500f5752d7" version="2">반마법 사수</content>
@@ -1465,11 +1465,11 @@
   <content contentuid="h8b3f5c04g14b9gb9e9ga359g59e1d9f1e059" version="1">관통 사격</content>
   <content contentuid="hcf85f5ddg214egc39bga0e8g7ee910e3ffec" version="2">법의 집행</content>
   <content contentuid="h2139a63fg2249g7d98g6477g5d54183f38fa" version="2">강철 같은 눈빛</content>
-  <content contentuid="h6630050ag4420g70e6g6f4fg79b677ca4518" version="1">결의를 북돋는 의연한 자신감을 얻습니다. 겁에 질림 상태에 면역이 됩니다. 이 이점은 행동불능 상태인 동안 비활성화됩니다.</content>
+  <content contentuid="h6630050ag4420g70e6g6f4fg79b677ca4518" version="1">자신을 중심으로 [1] 방사 범위에 의연한 자신감의 오라가 퍼집니다. 자신과 방사 안의 아군은 겁에 질림 상태를 피하거나 끝내기 위한 내성 굴림에 유리 보정을 받습니다. 행동불능 상태인 동안에는 오라가 비활성화됩니다.</content>
   <content contentuid="h407e34cdg1410g60d5g4b25g40b46482b638" version="2">손 들어</content>
   <content contentuid="hd43fb4c9g35d7g9ab6g9cc2g37fbd18e9590" version="1">크리처에게 치명타를 성공시키면, 대상에게 항복을 요구할 수 있습니다. 대상은 자신의 기동 내성 난이도에 대항하는 지혜 내성 굴림에 성공하지 못하면 1분 동안 겁에 질림 상태가 됩니다. 크리처는 자신의 턴이 끝날 때마다 지혜 내성 굴림을 반복할 수 있으며, 성공하면 그 상태가 끝납니다.</content>
   <content contentuid="h7390394ag82b5g779agf749ga74a63ce3d77" version="2">법의 긴 팔</content>
-  <content contentuid="h72f4b7bfg9dc1g5310g811agafb995e4a1c4" version="1">자신의 턴마다 한 번, 원거리 무기 공격으로 크리처를 적중시키면, 대상에게 근력 내성 굴림을 강제할 수 있습니다. 내성 굴림에 실패하면, 대상은 2턴 동안 구속 상태가 됩니다.</content>
+  <content contentuid="h72f4b7bfg9dc1g5310g811agafb995e4a1c4" version="1">자신의 턴마다 한 번, 무기를 사용한 원거리 공격으로 대형 이하의 크리처를 적중시키면, 대상의 발을 묶을 수 있습니다. 대상은 먼저 철수 행동을 하지 않으면 다음 턴에 이동할 수 없습니다.</content>
   <content contentuid="hc1e53854g0170gb211geca0geb2971202e92" version="1">자신으로부터 [1] 이내에 있는 보이는 아군이 공격에 적중당하면, 대응을 취할 수 있습니다. 위험 주사위 하나를 소모해 공격자에게 원거리 무기 공격을 가하십시오. 이를 사용하면, 그 아군은 위험 주사위를 굴린 값만큼의 임시 생명력을 얻습니다.</content>
   <content contentuid="hb2138320gcf6dg81c1g3662ge3c4c690607b" version="1">위험 주사위를 굴린 값만큼의 임시 생명력을 얻습니다.</content>
   <content contentuid="h99d927b5gafddg8654g1453g82bbe0c6e89f" version="3">일리거</content>
@@ -4692,4 +4692,37 @@
   <content contentuid="h616157acg7a4cg44dfg8737gcae5f9a734ad" version="1">마법 입문: 타샤의 부식성 혼합물</content>
   <content contentuid="hdc24e91cg7039g48bcg879dg3910df5bdb83" version="1">타샤의 부식성 혼합물 두루마리</content>
   <content contentuid="h0f25a75cg6a34g42dcga1ebg74e94c42ba6b" version="1">사용 가능한 직업: 아티피서, 소서러, 위저드</content>
+  <content contentuid="h6a1c8bd8g8524g4462gb714g9a514053e807" version="1">&lt;LSTag Tooltip="Athletics"&gt;운동&lt;/LSTag&gt;과 &lt;LSTag Tooltip="SleightOfHand"&gt;손재주&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="heb08a8efge4b5g49e7g9aa4g364f5adb1af3" version="1">&lt;LSTag Tooltip="Stealth"&gt;은신&lt;/LSTag&gt;과 &lt;LSTag Tooltip="SleightOfHand"&gt;손재주&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h788b07d5g70eeg48a3g8d14gd6a8a23687c0" version="1">&lt;LSTag Tooltip="Medicine"&gt;의학&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Survival"&gt;생존&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h05fdc6c2g0f5bg465bg854fg4fbb2f828dd6" version="1">&lt;LSTag Tooltip="Deception"&gt;기만&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Stealth"&gt;은신&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="hc56db866gdd25g4314g975ag6e56552b0121" version="1">&lt;LSTag Tooltip="Nature"&gt;자연&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Survival"&gt;생존&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h5b84981dg778bg4945g95a6gbbf752e0e9af" version="1">&lt;LSTag Tooltip="Intimidation"&gt;협박&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Medicine"&gt;의학&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="hc96842c1gfa79g4706ga914gc2321608571b" version="1">&lt;LSTag Tooltip="AnimalHandling"&gt;동물 조련&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Nature"&gt;자연&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="hd188309dgb0b1g469eg9f89g5a8e7611ccbf" version="1">&lt;LSTag Tooltip="Intimidation"&gt;협박&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Perception"&gt;포착&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h9ddbf610gb666g408ega354g9a77969393bc" version="1">&lt;LSTag Tooltip="Perception"&gt;포착&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Persuasion"&gt;설득&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h642feb10gf4d2g4e48g9311g02b5817c8363" version="1">&lt;LSTag Tooltip="Intimidation"&gt;협박&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Survival"&gt;생존&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h5a3c099bg13dfg4a22g8590g29a4908a1717" version="1">&lt;LSTag Tooltip="Stealth"&gt;은신&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Survival"&gt;생존&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h133c8e30g7985g4c0cg8f8bg0d23462ec9d0" version="1">&lt;LSTag Tooltip="Performance"&gt;공연&lt;/LSTag&gt;과 &lt;LSTag Tooltip="SleightOfHand"&gt;손재주&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h515c6bb7gb006g4977g83dbg16c91fff8589" version="1">&lt;LSTag Tooltip="Medicine"&gt;의학&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Religion"&gt;종교&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h69eff4bdg792cg429agbae5ga108cb275058" version="1">&lt;LSTag Tooltip="AnimalHandling"&gt;동물 조련&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Athletics"&gt;운동&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h734b892dg134fg4f72gaf4ag08921f6c2d7d" version="1">&lt;LSTag Tooltip="Athletics"&gt;운동&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Medicine"&gt;의학&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h30e34b1bg109fg494fga648gf7e90fa8c2c1" version="1">&lt;LSTag Tooltip="Insight"&gt;통찰&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Persuasion"&gt;설득&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h7ed1ff94g1b03g4c0aga20egfbe2493e9e51" version="1">&lt;LSTag Tooltip="AnimalHandling"&gt;동물 조련&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Persuasion"&gt;설득&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h0d3c9062gd2fdg408agbd74ge299cbee6e6a" version="1">&lt;LSTag Tooltip="Nature"&gt;자연&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Performance"&gt;공연&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h1dfba0fdga188g4891ga8e6g5652eaa3b247" version="1">&lt;LSTag Tooltip="Investigation"&gt;조사&lt;/LSTag&gt;와 &lt;LSTag Tooltip="Religion"&gt;종교&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h3d89c269g63f1g4b35gbbcbgcd674af1ec6b" version="1">&lt;LSTag Tooltip="Arcana"&gt;비전&lt;/LSTag&gt;과 &lt;LSTag Tooltip="History"&gt;역사&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h8d3aec8dgcd57g45d2g8c19gd0bc6e986976" version="1">&lt;LSTag Tooltip="AnimalHandling"&gt;동물 조련&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Insight"&gt;통찰&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h4e8c7095g6cdfg4bb6g8b9fg142ff6dfab65" version="1">&lt;LSTag Tooltip="Religion"&gt;종교&lt;/LSTag&gt;와 &lt;LSTag Tooltip="Survival"&gt;생존&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h290ea902g6141g4787g9805gb27975840b10" version="1">&lt;LSTag Tooltip="Acrobatics"&gt;곡예&lt;/LSTag&gt;와 &lt;LSTag Tooltip="Perception"&gt;포착&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h802e3a3cgd4ccg48a1g8ddbg67f094532018" version="1">&lt;LSTag Tooltip="Investigation"&gt;조사&lt;/LSTag&gt;와 &lt;LSTag Tooltip="Perception"&gt;포착&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="hec07f9ceg6f7eg4318g80e2gcfd447bd0199" version="1">&lt;LSTag Tooltip="Acrobatics"&gt;곡예&lt;/LSTag&gt;와 &lt;LSTag Tooltip="Stealth"&gt;은신&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h2f3add5ag75dcg4ef1gba54g0bca8ea897fe" version="1">&lt;LSTag Tooltip="Arcana"&gt;비전&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Perception"&gt;포착&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="h370491a2g2232g4306g8c82gc9802fe74cd7" version="1">&lt;LSTag Tooltip="Insight"&gt;통찰&lt;/LSTag&gt;과 &lt;LSTag Tooltip="Stealth"&gt;은신&lt;/LSTag&gt;에 &lt;LSTag Tooltip="Proficiency"&gt;숙련&lt;/LSTag&gt;됐습니다.</content>
+  <content contentuid="heb4e69ffge8f4g4962gab9cgf21492fb74a9" version="1">투사체 빼내기</content>
+  <content contentuid="ha0764af7g7630g44c1g9dacgba1fc565d17c" version="1">몸에 박힌 투사체를 빼내 &lt;LSTag Type="Status" Tooltip="GUT_SHOT"&gt;복부 사격&lt;/LSTag&gt;과 &lt;LSTag Type="Status" Tooltip="ANTIMAGIC_SHOT"&gt;반마법 사격&lt;/LSTag&gt;을 끝냅니다. 이 행동은 공격 하나를 대신합니다.</content>
+  <content contentuid="ha7192367g7269g461cga315g51d14589c0df" version="1">보이는 크리처가 명중 굴림으로 자신을 적중시키면, 대응을 사용해 피해를 피할 수 있습니다. d6을 굴려 나온 값을 이 공격에 대한 자신의 방어도에 더해, 공격이 빗나가게 할 수 있습니다.</content>
+  <content contentuid="h09bf08b9g59d6g4e49gb3f9gc43b2e8b6bd2" version="1">먼저 철수 행동을 하지 않으면 이동할 수 없습니다.</content>
+  <content contentuid="h1eefa69agebefg406dg9f2fgc3e19762c0e2" version="1">지능, 지혜, 매력 능력 판정이나 내성 굴림에 실패하면, d6을 굴려 나온 값을 그 굴림에 더할 수 있으며, 이를 통해 실패를 성공으로 바꿀 수 있습니다. 이 기동은 턴당 한 번만 사용할 수 있습니다.</content>
+  <content contentuid="h6b14d05eg74c5g4a2cg99f3gdffd4ffabac7" version="1">겁에 질림 상태를 피하거나 끝내기 위한 내성 굴림에 유리 보정을 받습니다.</content>
 </contentList>

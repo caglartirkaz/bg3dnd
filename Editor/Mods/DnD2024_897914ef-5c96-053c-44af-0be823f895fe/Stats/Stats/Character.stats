@@ -7,6 +7,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Wolf_Test" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="837f1eea-cf81-4d8a-a22f-7dc78a5f0926" />
         <field name="Vitality" type="IntegerTableFieldDefinition" value="1000" />
+        <field name="Passives" type="StringTableFieldDefinition" value="PackTactics;AttackOfOpportunity;DarknessRules;ExtraAttack" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -329,7 +330,7 @@
         <field name="XPReward" type="GuidObjectTableFieldDefinition" value="40806669-8c6b-4068-8bc4-07e4981bb020" />
         <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="SG_Poisoned;BLEEDING;SLEEPING;GAPING_WOUND;CHEST_TRAUMA;DAZED;SCL_SHADOW_CURSE;SCL_SHADOW_CURSE_1;SCL_SHADOW_CURSE_2;SCL_SHADOW_CURSE_3;SCL_SHADOW_CURSE_4" />
         <field name="ActionResources" type="StringTableFieldDefinition" value="ActionPoint:1;BonusActionPoint:1;Movement:9;ReactionActionPoint:1" />
-        <field name="Passives" type="StringTableFieldDefinition" value="ImmuneToDisarm;SkeletonDeath_Check;AttackOfOpportunity;DarknessRules;DispelEvilAndGood_Charm_Check;DispelEvilAndGood_Frightened_Check;DispelEvilAndGood_Possessed_Check;ShortResting" />
+        <field name="Passives" type="StringTableFieldDefinition" value="ImmuneToDisarm;SkeletonDeath_Check;AttackOfOpportunity;DarknessRules;DispelEvilAndGood_Charm_Check;DispelEvilAndGood_Frightened_Check;DispelEvilAndGood_Possessed_Check;ShortResting;AnimateDead_LongRest" />
         <field name="DifficultyStatuses" type="StringTableFieldDefinition" value="STATUS_EASY:PLAYER_BONUSES_EASYMODE" />
         <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="Longbows;Shortbows;LightArmor;SimpleWeapons" enumeration_type_name="ProficiencyGroupFlags" version="1" />
         <field name="Strength" type="IntegerTableFieldDefinition" value="10" />
@@ -365,7 +366,7 @@
         <field name="ActionResources" type="StringTableFieldDefinition" value="ActionPoint:1;BonusActionPoint:1;Movement:6;ReactionActionPoint:1" />
         <field name="XPReward" type="GuidObjectTableFieldDefinition" value="40806669-8c6b-4068-8bc4-07e4981bb020" />
         <field name="PersonalStatusImmunities" type="StatusIdsTableFieldDefinition" value="SG_Poisoned;BLEEDING;GAPING_WOUND;CHEST_TRAUMA;DAZED;SCL_SHADOW_CURSE;SCL_SHADOW_CURSE_1;SCL_SHADOW_CURSE_2;SCL_SHADOW_CURSE_3;SCL_SHADOW_CURSE_4" />
-        <field name="Passives" type="StringTableFieldDefinition" value="AttackOfOpportunity;DarknessRules;DispelEvilAndGood_Charm_Check;DispelEvilAndGood_Frightened_Check;DispelEvilAndGood_Possessed_Check;ShortResting" />
+        <field name="Passives" type="StringTableFieldDefinition" value="AttackOfOpportunity;DarknessRules;DispelEvilAndGood_Charm_Check;DispelEvilAndGood_Frightened_Check;DispelEvilAndGood_Possessed_Check;ShortResting;AnimateDead_LongRest" />
         <field name="DifficultyStatuses" type="StringTableFieldDefinition" value="STATUS_EASY:PLAYER_BONUSES_EASYMODE" />
         <field name="Dexterity" type="IntegerTableFieldDefinition" value="6" />
         <field name="Constitution" type="IntegerTableFieldDefinition" value="16" />
@@ -560,7 +561,7 @@
         <field name="ArmorType" type="EnumerationTableFieldDefinition" value="Plate" enumeration_type_name="ArmorType" version="1" />
         <field name="Proficiency Group" type="EnumerationListTableFieldDefinition" value="HeavyCrossbows;HeavyArmor;MartialWeapons;SimpleWeapons;MediumArmor;Shields;LightArmor" enumeration_type_name="ProficiencyGroupFlags" version="1" />
         <field name="DefaultBoosts" type="StringTableFieldDefinition" value="BlockRegainHP(Undead;Living)" />
-        <field name="Class" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="Class" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Hearing" type="IntegerTableFieldDefinition" value="1100" />
         <field name="FOV" type="IntegerTableFieldDefinition" value="90" />
         <field name="PathInfluence" type="StringTableFieldDefinition" value="BloodElectrified,100;BloodFrozen,30;Lava,700;Fire,40;HolyFire,40;Hellfire,100;PoisonCloud,70;WyvernPoison,70;DrowPoisonCloud,70;PurpleWormPoison,70;SerpentVenom,70;InvisibleGithAcid,70;CloudkillCloud,70;MaliceCloud,70;CrawlerMucusCloud,70;WaterElectrified,100;WaterFrozen,30;Grease,30;Web,30;Vines,40;SporeBlackCloud,100;WaterCloudElectrified,40;SporeGreenCloud,40;Acid,30;CausticBrine,40;DarknessCloud,30;FogCloud,30;Mud,30;Oil,30;Poison,30;SpikeGrowth,40;SporePinkCloud,40;StinkingCloud,40" />
@@ -1611,7 +1612,7 @@
         <field name="DifficultyStatuses" type="StringTableFieldDefinition" value="STATUS_EASY:PLAYER_BONUSES_EASYMODE" />
         <field name="Level" type="IntegerTableFieldDefinition" value="9" />
         <field name="XPReward" type="GuidObjectTableFieldDefinition" value="40806669-8c6b-4068-8bc4-07e4981bb020" />
-        <field name="ProficiencyBonus" type="IntegerTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ProficiencyBonus" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Weight" type="FloatTableFieldDefinition" value="75" />
         <field name="RadiantResistance" type="EnumerationListTableFieldDefinition" value="Resistant" enumeration_type_name="ResistanceFlags" version="1" />
         <field name="Sight" type="IntegerTableFieldDefinition" value="1600" />
